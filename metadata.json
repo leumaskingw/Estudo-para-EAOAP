@@ -1,0 +1,6 @@
+{
+  "name": "Mentor EAOAP 2027",
+  "description": "Plataforma de estudo de alta retenção para o concurso EAOAP 2027 da FAB (Análise de Sistemas — CIAAR) com prova completa, revisão espaçada SM-2, cronômetro por questão, diagnóstico Tempo x Acerto e redação oficial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

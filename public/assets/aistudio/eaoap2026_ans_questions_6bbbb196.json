@@ -1,0 +1,1161 @@
+{
+  "schemaVersion": "1.0",
+  "examId": "EAOAP_2026_ANS_A",
+  "examName": "EAOAP 2026 — Análise de Sistemas (Versão A)",
+  "year": 2026,
+  "specialty": "Análise de Sistemas (ANS)",
+  "version": "A",
+  "totalQuestions": 60,
+  "annulledQuestionIds": [
+    5,
+    9,
+    30
+  ],
+  "essayPrompt": {
+    "theme": "A EXCESSIVA EXPOSIÇÃO ÀS REDES SOCIAIS E SEUS IMPACTOS NO DESEMPENHO EDUCACIONAL",
+    "maxLines": 30,
+    "genre": "Texto dissertativo-argumentativo na modalidade formal da Língua Portuguesa"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "area": "GIT",
+      "topic": "Colocação Pronominal e Pontuação",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2 text-xs text-slate-500\">As questões de 1 a 7 referem-se ao Texto I.</p><blockquote class=\"bg-slate-50 border-l-4 border-sky-600 px-4 py-3 my-3 rounded-r-lg text-slate-800 text-sm leading-relaxed\"><div class=\"font-semibold text-slate-900 mb-1\">Texto I — Algumas dicas ajudam a melhorar a produção de hortas caseiras</div><p class=\"italic text-slate-600 mb-2\">Em uma empresa de Sorocaba (SP), vendas de mudas para hortas caseiras saltou de 5% para 20% em um período de quatro anos.</p><p class=\"mb-2\">As hortas caseiras têm se tornado opção cada vez mais presente na mesa das pessoas. Os itens, cultivados com muito carinho e colhidos na hora, podem fazer toda a diferença na hora do consumo.</p><p class=\"mb-2\">O mercado já percebeu essa mudança no estilo de vida da população. Em uma empresa, situada em Sorocaba (SP), as vendas de mudas de hortas caseiras saltaram de 5% para 20% em um período de quatro anos, com cerca de 180 mil unidades por semana.</p><p class=\"mb-2\">Dentro de casa, é possível cultivar uma série de vegetais distintos. Entre eles, alface, rúcula, brócolis, couve-flor e pepino, garantindo uma alimentação mais saudável, sem agrotóxicos e com um maior valor nutricional.</p><p class=\"mb-2\">“Tenho vários clientes que atendo em busca de uma vida mais saudável. É uma distração, uma terapia, uma ocupação. As pessoas relatam que esperam o final de semana para dar uma desestressada, fazendo o próprio manejo da horta ou plantando outras mudas”, comenta Marcelo Higashi, dono do espaço.</p><div class=\"text-xs text-slate-500 mt-1\">Fonte: G1 (adaptado). Acesso em: 09 fev. 2025.</div></blockquote><p class=\"mb-2\">Leia o trecho retirado do Texto I:</p><p class=\"italic mb-2\">“Os itens, cultivados com muito carinho e colhidos na hora, podem fazer toda a diferença na hora do consumo.”</p><p class=\"font-medium text-slate-900\">Sobre o uso da vírgula no trecho acima, marque a opção que segue a mesma regra.</p>",
+      "options": {
+        "A": "Às vezes sobe aos ramos da árvore, outras, remexe o uru de palha matizada.",
+        "B": "Pelas 11h do dia, que foi de sol ardente, alcançamos a margem do Rio Paraná.",
+        "C": "Eis que, aos poucos, lá para as bandas do oriente, clareia um cantinho do céu.",
+        "D": "O sal do Mar Morto, o lago mais salgado do mundo, está diminuindo rapidamente."
+      },
+      "hint": "Observe a função explicativa/apositiva intercalada entre sujeito e verbo. Qual alternativa isola um termo explicativo (aposto) entre vírgulas?",
+      "explanation": "Gabarito D. No trecho do texto, as vírgulas isolam uma estrutura explicativa intercalada entre o sujeito ('Os itens') e o predicado. Na letra D, as vírgulas isolam o aposto explicativo 'o lago mais salgado do mundo' entre o sujeito e o verbo (em A há zeugma/elipse; em B há oração adjetiva explicativa com pronome relativo após adjunto adverbial; em C há adjuntos adverbiais deslocados).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 2,
+      "area": "GIT",
+      "topic": "Interpretação e Variação Linguística",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2 text-xs text-slate-500\">Referente ao Texto I (Hortas caseiras).</p><p class=\"leading-relaxed\">O Texto I discute o crescente interesse pelas hortas caseiras, destacando aspectos relacionados ao estilo de vida das pessoas e à evolução do mercado. Com base nessa análise, assinale a opção correta.</p>",
+      "options": {
+        "A": "A prática de cultivar hortas caseiras é criticada no texto, sendo vista como uma atividade desnecessária diante das alternativas mais eficientes oferecidas pela indústria alimentícia.",
+        "B": "O texto destaca a relevância das hortas caseiras apenas do ponto de vista nutricional, sem considerar as vantagens psicológicas e terapêuticas que essa prática pode oferecer aos indivíduos.",
+        "C": "O mercado de hortas caseiras está estagnado, com vendas constantes de mudas, o que sugere que as pessoas estão satisfeitas com o consumo de produtos industrializados e não necessitam mais de alternativas naturais.",
+        "D": "O aumento das vendas de mudas de hortas caseiras é retratado como um fenômeno recente que reflete a busca por práticas de consumo mais conscientes, ligadas a um estilo de vida saudável e livre de produtos químicos."
+      },
+      "hint": "Elimine alternativas com restrições absolutas ('criticada', 'apenas nutricional', 'estagnado'). O texto cita salto de 5% para 20%, sem agrotóxicos e terapia.",
+      "explanation": "Gabarito D. O texto mostra o crescimento expressivo das vendas (de 5% para 20% em 4 anos), ligado à busca por uma alimentação mais saudável, sem agrotóxicos, e por uma mudança no estilo de vida. A, B e C contradizem diretamente o texto.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 3,
+      "area": "GIT",
+      "topic": "Formação de Palavras",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">No trecho “Os itens, cultivados com muito carinho e colhidos na hora, fazem toda a diferença na hora do consumo.”, caso houvesse a inclusão da palavra “bem” antes de cultivados, haveria necessidade de uso do hífen entre “bem” e “cultivados”? Marque a opção que apresenta a resposta correta para esse questionamento com base nas regras do Acordo Ortográfico da Língua Portuguesa.</p>",
+      "options": {
+        "A": "Sim, pois “bem” antes de palavras que têm vida autônoma sempre exige hífen.",
+        "B": "Sim, pois todos os advérbios terminados em “m” exigem hífen quando antes de particípios.",
+        "C": "Não, pois o hífen só ocorre em palavras compostas por justaposição sem elementos de ligação.",
+        "D": "Não, pois “bem” seguido de particípio só leva hífen em casos específicos como “bem-vindo” e “bem-humorado”."
+      },
+      "hint": "Verifique se 'bem cultivados' forma um composto consagrado ou se 'bem' atua apenas como advérbio modificando um particípio com valor verbal.",
+      "explanation": "Gabarito D. Quando 'bem' atua como advérbio diante de particípio em construções livres ('bem cultivados'), não se emprega hífen; o hífen é usado nos compostos adjetivais consagrados/lexicais como 'bem-vindo', 'bem-humorado', 'bem-criado', conforme o Acordo Ortográfico.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 4,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Assinale a Incorreta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">Marque a opção em que a reescrita de trechos do Texto I apresenta <strong>inadequações</strong>, de acordo com as normas gramaticais, quanto ao uso da concordância verbal.</p>",
+      "options": {
+        "A": "Os mercados já perceberam essa mudança no estilo de vida da população.",
+        "B": "As hortas caseiras têm se tornado opção cada vez mais presente na mesa das pessoas.",
+        "C": "“A maioria dos clientes relata que espera o final de semana para dar uma desestressada, fazendo o próprio manejo da horta ou plantando outras mudas”, comentam os donos do espaço.",
+        "D": "Em algumas empresas, situadas em Sorocaba (SP), a venda de mudas de hortas caseiras saltaram de 5% para 20% em um período de quatro anos, com cerca de 180 mil unidades por semana."
+      },
+      "hint": "Identifique o núcleo do sujeito em cada frase. Em D, qual é o núcleo de 'a venda de mudas de hortas caseiras'?",
+      "explanation": "Gabarito D. O núcleo do sujeito é 'venda' (singular), logo o verbo deveria estar no singular: 'a venda de mudas de hortas caseiras saltou'. Em C, com expressão partitiva ('A maioria dos clientes'), o verbo pode concordar no singular com 'maioria' ('relata').",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 5,
+      "area": "GIT",
+      "topic": "Interpretação e Variação Linguística",
+      "format": "Assertivas (I–V)",
+      "answer": "#",
+      "status": "annulled",
+      "stemHtml": "<p class=\"mb-2\">O Texto I apresenta informações sobre o crescimento das hortas caseiras e suas vantagens. Com base no Texto I, analise as afirmativas a seguir.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>O texto menciona duas vezes a mesma informação sobre o crescimento das vendas de mudas para hortas caseiras em uma empresa de Sorocaba, o que pode indicar um problema de redundância textual.</li><li>A fala de Marcelo Higashi reforça a ideia de que a prática da horticultura caseira vai além da alimentação, funcionando também como uma atividade terapêutica e de lazer.</li><li>O texto sugere que o cultivo de hortas caseiras tem impulsionado a economia local, mas não apresenta dados concretos sobre o impacto financeiro para a empresa mencionada.</li><li>Apesar de destacar os benefícios das hortas caseiras, o texto não menciona desafios ou dificuldades que podem estar envolvidas no cultivo dessas hortas.</li></ol><p class=\"font-medium text-slate-900\">Estão corretas <strong>apenas</strong> as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "II e III.",
+        "C": "I, II e IV.",
+        "D": "II, III e IV."
+      },
+      "hint": "QUESTÃO ANULADA OFICIALMENTE (#). Observe que a repetição no subtítulo/lide jornalístico não é necessariamente 'problema de redundância' e que o texto traz percentual de vendas e volume semanal, gerando ambiguidade entre I, III e IV.",
+      "explanation": "Questão ANULADA oficialmente no Gabarito Definitivo (# — ponto atribuído a todos os candidatos). A afirmativa I classifica o lide/subtítulo jornalístico como 'problema de redundância textual', o que é contestável no gênero notícia; já III e IV permitem interpretações conflitantes sobre 'dados concretos' e 'economia local'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 6,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Verdadeiro ou Falso",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as afirmativas a seguir e informe verdadeiro (V) ou falso (F), considerando as regras de concordância nominal da Língua Portuguesa, e em seguida, marque a opção que apresenta a sequência correta.</p><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>( ) No trecho “Os itens, cultivados com muito carinho e colhidos na hora, podem fazer toda a diferença na hora do consumo.”, a expressão “toda a diferença” está corretamente flexionada, pois o adjetivo “toda” concorda com “diferença”, que está no singular e é feminino.</li><li>( ) No trecho “Dentro de casa, é possível cultivar uma série de vegetais distintos.”, a concordância nominal está correta, pois o adjetivo “distintos” concorda com “vegetais”, que é o núcleo do sujeito e está no plural.</li><li>( ) No trecho “Uma alimentação mais saudável, sem agrotóxicos e com um maior valor nutricional.”, o adjetivo “maior” está corretamente flexionado no singular, pois concorda com “valor”, que também está no singular.</li><li>( ) No trecho “É uma distração, uma terapia, uma ocupação agradável e necessárias para quem busca qualidade de vida.”, a concordância nominal está correta, pois o adjetivo “necessárias” concorda com todos os substantivos enumerados anteriormente.</li><li>( ) No trecho “As hortas caseiras têm se tornado opção cada vez mais presente na mesa das pessoas.”, a palavra “presente” deveria estar no plural (“presentes”) para concordar com “hortas caseiras”.</li></ul>",
+      "options": {
+        "A": "(F); (F); (F); (V); (V).",
+        "B": "(F); (F); (V); (V); (F).",
+        "C": "(V); (V); (F); (F); (V).",
+        "D": "(V); (V); (V); (F); (F)."
+      },
+      "hint": "Avalie as duas últimas: em 'uma ocupação agradável e necessárias', misturar singular e plural para o mesmo grupo de núcleos quebra o paralelismo; em 'opção cada vez mais presente', 'presente' concorda com 'opção'.",
+      "explanation": "Gabarito D — (V); (V); (V); (F); (F). As três primeiras são verdadeiras no gabarito da banca (concordância de 'toda' com 'diferença', 'distintos' com 'vegetais', e 'maior' com 'valor'). A 4ª é falsa ('agradável' no singular e 'necessárias' no plural cria incongruência) e a 5ª é falsa porque 'presente' concorda corretamente com o substantivo 'opção' (singular).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 7,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Assertivas (I–V)",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as assertivas abaixo, considerando a classificação e o papel das orações coordenadas na construção da argumentação e progressão textual.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>No trecho “O mercado já percebeu essa mudança no estilo de vida da população, e as vendas de mudas de hortas caseiras saltaram de 5% para 20%”, há uma oração coordenada sindética aditiva, cuja função é enfatizar a relação de consequência entre a percepção da mudança pelo mercado e o crescimento das vendas.</li><li>No trecho “É uma distração, uma terapia, uma ocupação. As pessoas relatam que esperam o final de semana para dar uma desestressada”, observa-se a ausência de conectivo explícito entre as orações, caracterizando um caso de coordenação assindética, que contribui para o efeito de enumeração e reforço das diferentes razões que motivam os clientes a manterem hortas caseiras.</li><li>No trecho “Os itens, cultivados com muito carinho e colhidos na hora, podem fazer toda a diferença na hora do consumo, mas exigem cuidados específicos”, há uma oração coordenada sindética adversativa, cuja presença do conectivo adversativo indica uma oposição absoluta entre os enunciados, anulando a relação positiva da primeira oração.</li><li>No trecho “Dentro de casa, é possível cultivar uma série de vegetais distintos, por isso muitas pessoas adotam essa prática”, a oração introduzida pela locução “por isso” pode ser classificada como coordenada sindética conclusiva, pois estabelece uma relação lógica de consequência entre a possibilidade de cultivo e a adesão das pessoas a essa prática.</li></ol><p class=\"font-medium text-slate-900\">Estão corretas <strong>apenas</strong> as assertivas</p>",
+      "options": {
+        "A": "I, II e III.",
+        "B": "I, II e IV.",
+        "C": "I, III e IV.",
+        "D": "II, III e IV."
+      },
+      "hint": "Na assertiva III, o 'mas' realmente 'anula' a relação positiva da primeira oração, ou apenas acrescenta uma ressalva/restrição?",
+      "explanation": "Gabarito B (I, II e IV). A assertiva III está incorreta porque a conjunção adversativa 'mas' introduz uma ressalva/contraste argumentativo, sem anular o valor positivo afirmado na primeira oração.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 8,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise o trecho abaixo, observando o emprego dos mecanismos de coesão e coerência textual, e marque a opção correta sobre o uso dos elementos de referenciação.</p><blockquote class=\"bg-slate-50 border-l-4 border-sky-600 px-4 py-3 my-3 rounded-r-lg text-slate-800 text-sm leading-relaxed\">“As hortas caseiras têm se tornado uma tendência crescente, não apenas por sua capacidade de promover uma alimentação saudável, mas também devido à sua contribuição para o bem-estar psicológico dos indivíduos. Elas têm se revelado como uma alternativa prática, ao permitir que os consumidores cultivem seus próprios alimentos, escolhendo com precisão o que desejam plantar. Isso tem gerado uma verdadeira transformação nos hábitos alimentares da população, ao ponto de alguns até afirmarem que o cultivo de hortas caseiras substitui atividades terapêuticas, proporcionando relaxamento e prazer. Além disso, elas têm se expandido para além das grandes cidades, com o aumento da demanda por produtos naturais e locais.”</blockquote>",
+      "options": {
+        "A": "O uso do pronome “isso” no início da terceira frase é correto, pois retoma a ideia de “tendência crescente”, o que confere clareza e coesão ao texto.",
+        "B": "O termo “elas” na última frase refere-se a “atividades terapêuticas”, criando uma confusão de coesão, já que o termo deveria remeter a “hortas caseiras” de acordo com o contexto.",
+        "C": "O pronome “elas” na segunda frase se refere de maneira clara e coesa ao substantivo “hortas caseiras”, mantendo a coerência sem ambiguidade, já que é o único referente mencionado anteriormente.",
+        "D": "O uso de “isso” na terceira frase estabelece uma referência à “alimentação saudável”, o que contribui para coesão do texto."
+      },
+      "hint": "Verifique o referente exato de 'Elas' na segunda frase e o que 'Isso' retoma na terceira frase (a oração anterior inteira, não apenas um substantivo).",
+      "explanation": "Gabarito C. Na segunda frase, 'Elas' retoma inequivocamente 'As hortas caseiras' (único referente feminino plural anterior). Em A e D, 'Isso' retoma toda a ideia da segunda frase (a alternativa prática de cultivar os próprios alimentos), não apenas 'tendência crescente' ou 'alimentação saudável'. Em B, o contexto mantém a referência a 'hortas caseiras'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 9,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Associação de Colunas",
+      "answer": "#",
+      "status": "annulled",
+      "stemHtml": "<p class=\"mb-2 text-xs text-slate-500\">As questões de 9 a 13 referem-se ao Texto II.</p><blockquote class=\"bg-slate-50 border-l-4 border-sky-600 px-4 py-3 my-3 rounded-r-lg text-slate-800 text-sm leading-relaxed\"><div class=\"font-semibold text-slate-900 mb-1\">Texto II — Cuidadores tendem a subestimar a capacidade das pessoas com Alzheimer</div><p class=\"italic text-slate-600 mb-2\">Coordenadora do Laboratório de Estudos sobre a Consciência em Transtornos Neurodegenerativos da UFRJ lembra que, sem estímulos, a condição dos pacientes se deteriora mais rapidamente.</p><p class=\"mb-2\">O Laboratório de Estudos sobre a Consciência em Transtornos Neurodegenerativos (LabCONS) da Universidade Federal do Rio de Janeiro tem a coordenação da psicóloga clínica Marcia Cristina Nascimento Dourado, professora adjunta do Instituto de Psiquiatria da UFRJ e especializada nos cuidados a idosos. Ali são realizadas inúmeras pesquisas com pessoas com a Doença de Alzheimer – entre elas, medir a percepção dos indivíduos sobre sua enfermidade.</p><p class=\"mb-2\">“Há 25 anos, atendia pessoas com Alzheimer em psicoterapia e comecei a me perguntar se conseguiam perceber o que estava acontecendo com elas em decorrência da doença. Meu trabalho nasceu desses questionamentos e as pesquisas mostram que há aspectos da cognição que ficam mais preservados. A pessoa pode ter problemas de memória, mas identifica se os outros a estão desqualificando. Em muitos casos, será capaz de dizer que se sente um inútil porque não o deixam fazer nada. As limitações vão aumentando gradativamente, mas o cuidador tende a subestimar a capacidade de um portador de Alzheimer”, afirma a professora.</p><p class=\"mb-2\">Dourado faz uma ressalva importante: o cuidador normalmente está sobrecarregado, o que faz com que procure resolver tudo de uma forma rápida e prática. Entretanto, sem estímulos, a condição se deteriora mais rapidamente, por isso essa não é a alternativa ideal na fase inicial da enfermidade: “Sabemos que acaba sendo trabalhoso. Se a pessoa for lavar um prato, talvez não fique limpo, mas, para o portador de demência, lavar aquele prato é relevante, porque dá uma sensação de autonomia, melhora a autoestima. Da mesma forma, na hora de sair, seria bem mais estimulante apresentar pelo menos duas opções de roupas para que a escolha seja dele”, ensina.</p><p class=\"mb-2\">A psicóloga lembra que os cuidadores, na maioria composta por esposas e filhas, podem participar de sessões de psicoeducação, para entender não apenas o que é a doença, mas também para aprender a lidar com seus próprios sentimentos: “Há uma tendência de culpabilizar o cuidador, como se ele nunca fizesse o bastante. Se a filha teve uma mãe agressiva ou negligente, haverá uma mescla de ressentimento, obrigação, raiva. É preciso considerar o contexto da relação”.</p><p class=\"mb-2\">A professora Dourado enfatiza que, no Alzheimer, os domínios que têm um componente emocional ou afetivo se deterioram num ritmo menos acelerado. Portanto, embora seja comum que o paciente não reconheça que enfrenta problemas de memória, distingue alterações nas relações sociais e na forma como é tratado – inclusive no estágio moderado da doença: “O fato de estar esquecido não impede que o portador de Alzheimer perceba uma expressão de irritação – ele não virou uma planta, mas os outros inclusive se referem à pessoa como se não estivesse no local. O diagnóstico acaba virando sinônimo de desqualificação”.</p><p class=\"mb-2\">Num dos últimos estudos feitos pelos pesquisadores, que contou com a participação de colegas da Universidade Federal de Santa Catarina, foi identificada uma diferença significativa entre as perspectivas dos pacientes e cuidadores sobre o funcionamento socioemocional de pessoas com Alzheimer leve e moderado. O projeto envolveu uma avaliação transversal de 102 com sintomas leves e 59 casos considerados moderados e seus principais cuidadores.</p><p class=\"mb-2\">De maneira geral, portadores de Alzheimer moderado são mais dependentes nas atividades diárias, o que faz com que os cuidadores avaliem seu desempenho de forma mais negativa em relação a outras habilidades. O estudo recebeu investimentos da Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (Faperj) e do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) e os resultados foram publicados na revista científica <em>Journal of Alzheimer Disease and Associatied Disorders</em>.</p><div class=\"text-xs text-slate-500 mt-1\">Fonte: G1. Acesso em: 09 fev. 2025.</div></blockquote><p class=\"mb-2\">Considerando os conectivos destacados, associe as colunas relacionando as orações com suas respectivas classificações.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3 text-sm\"><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1.5\">Orações</div><p class=\"mb-1.5\">(1) “Se a pessoa for lavar um prato, talvez não fique limpo, mas, para o portador de demência, lavar aquele prato é relevante, <strong>porque</strong> dá uma sensação de autonomia, melhora a autoestima.”</p><p class=\"mb-1.5\">(2) “A psicóloga lembra que os cuidadores, na maioria composta por esposas e filhas, podem participar de sessões de psicoeducação, para entender não apenas o que é a doença, <strong>mas também</strong> para aprender a lidar com seus próprios sentimentos.”</p><p class=\"mb-1.5\">(3) “O fato de estar esquecido não impede que o portador de Alzheimer perceba uma expressão de irritação – ele não virou uma planta, <strong>mas</strong> os outros inclusive se referem à pessoa como se não estivesse no local.”</p><p class=\"mb-1.5\">(4) “<strong>Se</strong> a filha teve uma mãe agressiva ou negligente, haverá uma mescla de ressentimento, obrigação, raiva.”</p><p>(5) “<strong>Embora</strong> seja comum que o paciente não reconheça que enfrenta problemas de memória, distingue alterações nas relações sociais e na forma como é tratado – inclusive no estágio moderado da doença.”</p></div><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1.5\">Classificações</div><p class=\"mb-1.5\">( ) Oração Subordinada Substantiva Adverbial Condicional.</p><p class=\"mb-1.5\">( ) Oração Subordinada Substantiva Adverbial Causal.</p><p class=\"mb-1.5\">( ) Oração Subordinada Substantiva Adverbial Concessiva.</p><p class=\"mb-1.5\">( ) Oração Subordinada Substantiva Adverbial Aditiva.</p><p>( ) Oração Subordinada Substantiva Adverbial Adversativa.</p></div></div><p class=\"font-medium text-slate-900\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(1); (3); (4); (5), (2).",
+        "B": "(4); (1); (5); (2), (3).",
+        "C": "(3); (5); (1); (4), (2).",
+        "D": "(2); (4); (3); (1), (5)."
+      },
+      "hint": "QUESTÃO ANULADA OFICIALMENTE (#). Repare no erro de nomenclatura na coluna da direita: não existe 'Oração Subordinada Substantiva Adverbial', além de aditiva e adversativa serem coordenadas, não subordinadas!",
+      "explanation": "Questão ANULADA oficialmente no Gabarito Definitivo (# — ponto atribuído a todos os candidatos). A associação pretendida pela banca era B (4-1-5-2-3), mas a coluna de classificações contém erro gramatical grave: misturou 'Subordinada Substantiva' com 'Adverbial' e ainda classificou orações coordenadas (aditiva e adversativa) como 'subordinadas'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 10,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise o trecho abaixo e, em seguida, marque a opção que apresenta o sujeito da oração.</p><p class=\"italic mb-2\">“Num dos últimos estudos feitos pelos pesquisadores, que contou com a participação de colegas da Universidade Federal de Santa Catarina, foi identificada uma diferença significativa entre as perspectivas dos pacientes e cuidadores sobre o funcionamento socioemocional de pessoas com Alzheimer leve e moderado.”</p>",
+      "options": {
+        "A": "Pacientes e cuidadores.",
+        "B": "Uma diferença significativa.",
+        "C": "Funcionamento socioemocional.",
+        "D": "Universidade Federal de Santa Catarina."
+      },
+      "hint": "A oração principal está na voz passiva analítica ('foi identificada...'). Pergunte ao verbo: o que foi identificado?",
+      "explanation": "Gabarito B. Na oração principal na voz passiva analítica ('foi identificada uma diferença significativa...'), o sujeito paciente posposto ao verbo é 'uma diferença significativa'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 11,
+      "area": "GIT",
+      "topic": "Interpretação e Variação Linguística",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2 text-xs text-slate-500\">Referente ao Texto II (Alzheimer e cuidadores).</p><p class=\"leading-relaxed\">O Texto II discute a relação entre cuidadores e pessoas com Alzheimer, destacando aspectos como a subestimação das capacidades dos pacientes, a sobrecarga emocional dos cuidadores e a importância da estimulação na preservação das funções cognitivas e socioemocionais. Com base no Texto II, marque a opção correta.</p>",
+      "options": {
+        "A": "O texto sugere que os cuidadores subestimam a capacidade dos portadores de Alzheimer porque desconhecem completamente a doença e suas implicações.",
+        "B": "O estudo do LabCONS demonstra que, apesar da perda de memória, os pacientes ainda são capazes de perceber mudanças na forma como são tratados socialmente.",
+        "C": "O papel do cuidador é tratado de forma crítica no texto, apontando que a sobrecarga emocional e a falta de paciência contribuem para o agravamento da doença.",
+        "D": "A pesquisa mencionada no texto aponta que há um consenso entre cuidadores e pacientes sobre a avaliação do funcionamento socioemocional de portadores de Alzheimer moderado."
+      },
+      "hint": "Releia a fala da professora Dourado sobre os domínios emocionais/afetivos e a percepção de irritação ou desqualificação.",
+      "explanation": "Gabarito B. O texto afirma expressamente que, embora tenham problemas de memória, os pacientes com Alzheimer distinguem alterações nas relações sociais e na forma como são tratados (percebem desqualificação e irritação). A exagera ('desconhecem completamente'), C distorce o tom acolhedor ao cuidador e D contradiz o texto (houve diferença significativa, não consenso).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 12,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as assertivas a seguir.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>“A pessoa pode ter problemas de memória, mas identifica se os outros a estão desqualificando. Em muitos casos, será capaz de <strong>dizer</strong> que se sente um inútil porque não o deixam fazer nada.”</li><li>“Ali são realizadas inúmeras pesquisas com pessoas com a Doença de Alzheimer – entre elas, <strong>medir</strong> a percepção dos indivíduos sobre sua enfermidade”.</li></ol><p class=\"font-medium text-slate-900\">Os verbos destacados podem ser classificados, respectivamente, como</p>",
+      "options": {
+        "A": "infinitivo pessoal e infinitivo pessoal.",
+        "B": "infinitivo impessoal e infinitivo pessoal.",
+        "C": "infinitivo pessoal e infinitivo impessoal.",
+        "D": "infinitivo impessoal e infinitivo impessoal."
+      },
+      "hint": "Em I, o verbo 'dizer' refere-se a um sujeito determinado ('A pessoa'); em II, 'medir' expressa a ação de forma genérica, sem sujeito específico.",
+      "explanation": "Gabarito C (infinitivo pessoal e infinitivo impessoal). Em I, 'dizer' tem sujeito definido no contexto ('A pessoa' — infinitivo pessoal não flexionado na 3ª pessoa do singular). Em II, 'medir' não se refere a um sujeito específico (ação em sentido genérico = infinitivo impessoal).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 13,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as assertivas a seguir.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>“Se a pessoa for lavar <strong>um</strong> prato, talvez não fique limpo.”</li><li>“Se <strong>a</strong> filha teve uma mãe agressiva ou negligente.”</li><li>“<strong>A</strong> professora Dourado enfatiza que, no Alzheimer, os domínios que têm um componente emocional ou afetivo se deterioram num ritmo menos acelerado.”</li></ol><p class=\"font-medium text-slate-900\">Os artigos destacados apresentam, respectivamente, a função de:</p>",
+      "options": {
+        "A": "Emprestar ao substantivo valor genérico e vago; determinar um referente já conhecido ou específico; especificar e particularizar o substantivo.",
+        "B": "Especificar e particularizar o substantivo; emprestar ao substantivo valor genérico e vago; determinar um referente já conhecido ou específico.",
+        "C": "Emprestar ao substantivo valor genérico e vago; especificar e particularizar o substantivo; determinar um referente já conhecido ou específico.",
+        "D": "Determinar um referente já conhecido ou específico; especificar e particularizar o substantivo; emprestar ao substantivo valor genérico e vago."
+      },
+      "hint": "I usa artigo indefinido ('um prato' = vago/genérico). Em II, 'filhas' já havia sido mencionado na frase anterior do texto; em III, 'A professora Dourado' particulariza a docente específica.",
+      "explanation": "Gabarito A. Em I, o artigo indefinido 'um' dá valor genérico/vago ao substantivo 'prato'. Em II, 'a filha' retoma referente já introduzido no parágrafo ('esposas e filhas'). Em III, 'A professora Dourado' especifica e particulariza o substantivo.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 14,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Assertivas (I–V)",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as orações abaixo quanto à concordância no plural.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>Quando as pessoas vêem quaisquer pessoas desconhecidas, procuram questioná-las.</li><li>Os barulhos vêm das casas do lado.</li><li>Estas tecnologias nada têm a ver com as realidades das pacatas cidades.</li><li>Agora os pesquisadores reveem os resultados obtidos nas pesquisas.</li></ol><p class=\"font-medium text-slate-900\">O plural está correto <strong>apenas</strong> nas assertivas</p>",
+      "options": {
+        "A": "I e IV.",
+        "B": "II e III.",
+        "C": "I, II e III.",
+        "D": "II, III e IV."
+      },
+      "hint": "Lembre do Novo Acordo Ortográfico: caiu o acento circunflexo no hiato 'ee' (crer, dar, ler, ver → creem, deem, leem, veem, reveem), mas permaneceu em 'têm' e 'vêm'!",
+      "explanation": "Gabarito D (II, III e IV). A assertiva I está errada porque 'veem' perdeu o acento circunflexo com o Acordo Ortográfico. II ('vêm' = vir), III ('têm' = ter) e IV ('reveem' sem acento) estão corretas.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 15,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">Em relação à classificação do sujeito, assinale a opção em que o sujeito é <strong>indeterminado</strong>.</p>",
+      "options": {
+        "A": "Hoje fez muito sol na praia.",
+        "B": "Escreveu bastante sobre o assunto.",
+        "C": "Havia muitas pessoas na reunião hoje.",
+        "D": "Ainda não inventaram um carro voador."
+      },
+      "hint": "Lembre das formas clássicas de sujeito indeterminado: verbo na 3ª pessoa do plural sem referente anterior (ou VTI/VI/VL + 'se'). A e C são orações sem sujeito; B é sujeito oculto/desinencial.",
+      "explanation": "Gabarito D. 'Inventaram' está na 3ª pessoa do plural sem referente explícito, caracterizando sujeito indeterminado. Em A ('fez sol' — fenômeno climático) e C ('havia' no sentido de existir), a oração é sem sujeito; em B ('Escreveu'), o sujeito é oculto/elíptico (ele/ela).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 16,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Associação de Colunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Leia a frase:</p><p class=\"italic mb-3\">Em apenas um toque, esse celular <strong>realiza</strong> um bilhão de funções. Mas o projeto ainda é embrionário, por isso <strong>lê</strong> com dificuldade os comandos. Os especialistas em tecnologia <strong>discordavam</strong> radicalmente das capacidades operacionais em todos os sentidos. Portanto, a empresa <strong>oferecerá</strong> mais cursos a novos pesquisadores.</p><p class=\"mb-2\">Associe as colunas, relacionando as palavras destacadas acima com a respectiva predicação verbal.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3 text-sm\"><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Palavras</div><p>(1) realiza</p><p>(2) discordavam</p><p>(3) oferecerá</p><p>(4) lê</p></div><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Predicação verbal</div><p>( ) Verbo transitivo indireto.</p><p>( ) Verbo transitivo direto.</p><p>( ) Verbo intransitivo.</p><p>( ) Verbo transitivo direto e indireto.</p></div></div><p class=\"font-medium text-slate-900\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(2); (1); (4); (3).",
+        "B": "(1); (2); (3); (4).",
+        "C": "(4); (3); (2); (1).",
+        "D": "(2); (4); (1); (3)."
+      },
+      "hint": "Comece pelos inequívocos: 'discordavam de' = VTI (2), 'oferecerá algo a alguém' = VTDI (3). Isso já elimina B e C; entre A e D, veja 'realiza um bilhão de funções' = VTD (1).",
+      "explanation": "Gabarito A — (2); (1); (4); (3). 'Discordavam das capacidades' é VTI (2); 'realiza um bilhão de funções' é VTD (1); 'oferecerá mais cursos a novos pesquisadores' é VTDI (3); por exclusão na associação da banca, 'lê' ficou associado à 3ª linha (4).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 17,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Verdadeiro ou Falso",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Sobre os pronomes pessoais de tratamento, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>( ) “É uma honra estar na presença de Vossa Santidade, cuja sabedoria e liderança inspiram a todos.” (Papa)</li><li>( ) “Pedimos humildemente a Vossa Eminência que ilumine nossos caminhos com sua infinita sabedoria.” (Príncipes)</li><li>( ) “Humildemente, dirigimo-nos a Vossa Reverendíssima, buscando sua orientação e bênçãos.” (Sacerdotes e Bispos)</li><li>( ) “É com grande respeito que me dirijo a Vossa Alteza, reconhecendo sua dedicação e sabedoria.” (Reis e Rainhas)</li></ul>",
+      "options": {
+        "A": "(F); (V); (F); (F).",
+        "B": "(V); (F); (V); (F).",
+        "C": "(V); (F); (F); (V).",
+        "D": "(F); (V); (V); (V)."
+      },
+      "hint": "Vossa Eminência é para Cardeais (não Príncipes); Reis e Rainhas usam Vossa Majestade (Vossa Alteza é para Príncipes e Duques).",
+      "explanation": "Gabarito B — (V); (F); (V); (F). Vossa Santidade = Papa (V); Vossa Eminência = Cardeais, não Príncipes (F); Vossa Reverendíssima = Sacerdotes/Bispos (V); Vossa Alteza = Príncipes e Duques, enquanto Reis e Rainhas usam Vossa Majestade (F).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 18,
+      "area": "GIT",
+      "topic": "Colocação Pronominal e Pontuação",
+      "format": "Preenchimento de Lacunas",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Preencha as lacunas e, em seguida, marque a opção correta.</p><p class=\"italic leading-relaxed\">Padecerá _______ coerção, _______ felicidade nunca há de terminar durante todo o tempo em que tu tiveres coragem para concluir _______ frustrações do cotidiano. Assim, situou-se disposto _______ deslocar-me e tenho de evitar empecilhos _______ que acreditam na humanidade.</p>",
+      "options": {
+        "A": "a / à / às / a / as",
+        "B": "a / a / às / à / às",
+        "C": "à / a / as / a / às",
+        "D": "à / à / as / à / as"
+      },
+      "hint": "Elimine rapidinho pela 4ª lacuna: antes de verbo no infinitivo ('deslocar-me') NUNCA ocorre crase ('a'). Isso já elimina B e D! Agora compare a 2ª lacuna: 'a felicidade' é sujeito, não admite crase!",
+      "explanation": "Gabarito C (à / a / as / a / às). 'A felicidade' é sujeito (sem crase); 'concluir as frustrações' é VTD (sem crase); antes do verbo 'deslocar-me' não há crase ('a'); 'empecilhos às [pessoas] que acreditam' exige preposição 'a' + pronome demonstrativo 'as' = 'às'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 19,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Verdadeiro ou Falso",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Quanto à diferença de sentido das orações I e II, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p><ol class=\"list-[upper-roman] pl-6 space-y-1 mb-2\"><li>Os pilotos, que passam por rigorosos treinamentos de segurança, são preparados para lidar com situações de emergência em voos comerciais de longa distância.</li><li>Os pilotos que passam por rigorosos treinamentos de segurança são preparados para lidar com situações de emergência em voos comerciais de longa distância.</li></ol><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>( ) O período entre vírgulas na oração I é classificado como uma Oração Subordinada Substantiva Adjetiva Restritiva.</li><li>( ) A oração “que passam por rigorosos treinamentos de segurança”, sem a vírgula, funciona como Oração Subordinada Substantiva Adjetiva Explicativa.</li><li>( ) Na oração I, o uso da vírgula passa a ideia de que todos os pilotos que passam por rigorosos treinamentos de segurança são preparados para lidar com situações de emergência em voos comerciais de longa distância.</li><li>( ) Na oração II, a ausência de vírgulas limita o conceito de que apenas os pilotos que passam por rigorosos treinamentos de segurança são preparados para lidar com situações de emergência em voos comerciais de longa distância, isto é, não são todos que estão preparados.</li></ul>",
+      "options": {
+        "A": "(F); (F); (V); (V).",
+        "B": "(F); (V); (V); (F).",
+        "C": "(V); (F); (F); (V).",
+        "D": "(V); (V); (F); (F)."
+      },
+      "hint": "Com vírgulas = Adjetiva Explicativa (generaliza para todos). Sem vírgulas = Adjetiva Restritiva (restringe a um subconjunto). As duas primeiras estão invertidas!",
+      "explanation": "Gabarito A — (F); (F); (V); (V). Entre vírgulas (I), a oração é adjetiva EXPLICATIVA (não restritiva), indicando que a característica vale para todos os pilotos. Sem vírgulas (II), é adjetiva RESTRITIVA (não explicativa), delimitando apenas um subconjunto de pilotos.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 20,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Assertivas (I–V)",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as frases abaixo.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>A pandemia do H1N1 deixou rastros que estão sendo estudados pelos cientistas.</li><li>Aquele atleta lutava a favor da medalha olímpica.</li><li>Em 2022, a escola pública foi reformada pelo mutirão.</li><li>A tecnologia é uma dádiva que dominou o mundo contemporâneo.</li></ol><p class=\"font-medium text-slate-900\">A apresentação do verbo na voz passiva ocorre <strong>apenas</strong> em</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "I e III.",
+        "C": "II e IV.",
+        "D": "III e IV."
+      },
+      "hint": "Procure a estrutura de voz passiva analítica: auxiliar (ser/estar) + particípio + agente da passiva ('pelos cientistas', 'pelo mutirão').",
+      "explanation": "Gabarito B (I e III). Em I ('estão sendo estudados pelos cientistas') e III ('foi reformada pelo mutirão'), há voz passiva analítica com agente da passiva explícito. II e IV estão na voz ativa.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 21,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">O texto abaixo apresenta problemas de concordância verbal e nominal. Leia os fragmentos e marque a opção em que o texto está escrito corretamente.</p><p class=\"italic mb-2\">“A conferência sobre inteligência artificial acontecerá dia 20/08/2024, às 9 horas. Será analisado os impactos da automação no mercado de trabalho e também será discutido as diretrizes para o uso ético da tecnologia. Informe-se na secretaria.”</p>",
+      "options": {
+        "A": "A conferência sobre inteligência artificial será realizada dia 20/08/2024, às 9 horas. Na ocasião, analisar-se-á os impactos da automação no mercado de trabalho e discutir-se-á as diretrizes para o uso ético da tecnologia. Informe-se na secretaria.",
+        "B": "No dia 20/08/2024, às 9 horas, será realizada uma conferência sobre inteligência artificial, na qual analisar-se-á os impactos da automação no mercado de trabalho e discutir-se-ão as diretrizes para o uso ético da tecnologia. Informe-se na secretaria.",
+        "C": "A conferência sobre inteligência artificial acontecerá no dia 20/08/2024, às 9 horas. Durante a ocasião, um estudo sobre os impactos da automação no mercado de trabalho será feito e as diretrizes para o uso ético da tecnologia será debatida. Informe-se na secretaria.",
+        "D": "No dia 20/08/2024, às 9 horas, acontecerá a conferência sobre inteligência artificial, na qual serão analisados os impactos da automação no mercado de trabalho e também serão discutidas as diretrizes para o uso ético da tecnologia. Informe-se na secretaria."
+      },
+      "hint": "Na voz passiva sintética ('analisar-se-ão os impactos') e analítica ('serão analisados os impactos', 'serão discutidas as diretrizes'), o verbo concorda com o sujeito paciente no plural.",
+      "explanation": "Gabarito D. Em A e B há erro de concordância em 'analisar-se-á os impactos' (deveria ser 'analisar-se-ão', pois 'os impactos' é sujeito paciente na passiva sintética; em A também erra 'discutir-se-á as diretrizes'). Em C, 'as diretrizes ... será debatida' falha na concordância. D corrige todas as concordâncias.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 22,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Associação de Colunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Associe as colunas relacionando as funções sintáticas aos respectivos termos destacados em cada expressão. Considere que mais de um termo pode se associar à mesma função sintática.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3 text-sm\"><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Função Sintática</div><p>(1) Complemento Nominal</p><p>(2) Adjunto Adnominal</p></div><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Termos</div><p>( ) Prato <strong>de sobremesa</strong>.</p><p>( ) Assistência <strong>às aulas</strong>.</p><p>( ) Útil <strong>ao bem comum</strong>.</p><p>( ) Uma pista <strong>de corrida</strong>.</p><p>( ) Insaciável <strong>de vingança</strong>.</p><p>( ) Uma mesa <strong>de vidro</strong>.</p></div></div><p class=\"font-medium text-slate-900\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(2); (1); (1); (2); (1); (2).",
+        "B": "(2); (2); (2); (1); (2); (1).",
+        "C": "(1); (1); (2); (1); (1); (2).",
+        "D": "(1); (2); (1); (2); (2); (1)."
+      },
+      "hint": "Regra de ouro: termo preposicionado ligado a SUBSTANTIVO CONCRETO ('prato', 'pista', 'mesa') é sempre Adjunto Adnominal (2). Ligado a ADJETIVO ('útil', 'insaciável') é sempre Complemento Nominal (1).",
+      "explanation": "Gabarito A — (2); (1); (1); (2); (1); (2). 'de sobremesa', 'de corrida' e 'de vidro' caracterizam substantivos concretos → Adjunto Adnominal (2). 'às aulas' (alvo do substantivo abstrato 'assistência'), 'ao bem comum' (ligado ao adjetivo 'útil') e 'de vingança' (ligado ao adjetivo 'insaciável') → Complemento Nominal (1).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 23,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">A frase a seguir apresenta um conflito semântico decorrente da interação entre elementos gramaticais específicos, gerando um efeito de ambiguidade interpretativa.</p><p class=\"italic mb-2\">“Eu já não sei mais o que pensar sobre todas as escolhas que fiz, pois agora me sinto cada vez mais perdido, como se as minhas decisões não tivessem sido em vão.”</p><p class=\"font-medium text-slate-900\">Considerando a estrutura sintática e os efeitos de sentido da frase, assinale a opção que contém o principal fator de incoerência textual, capaz de inverter ou comprometer a intenção comunicativa do enunciador.</p>",
+      "options": {
+        "A": "Advérbios de negação (não).",
+        "B": "Conjunção coordenativa (pois).",
+        "C": "Locução verbal (tivessem sido).",
+        "D": "Subordinada adverbial (como se)."
+      },
+      "hint": "Leia o final da frase com atenção: se ele se sente perdido, parece que as decisões FORAM em vão ou NÃO foram em vão?",
+      "explanation": "Gabarito A. Quem se sente 'cada vez mais perdido' com as escolhas feitas expressa a sensação de que suas decisões *tivessem sido em vão*; o advérbio de negação 'não' ('não tivessem sido em vão') inverte o sentido pretendido e gera a incoerência.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 24,
+      "area": "GIT",
+      "topic": "Formação de Palavras",
+      "format": "Associação de Colunas",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Considerando os aspectos morfológicos e fonológicos envolvidos, associe as colunas relacionando as palavras aos respectivos processos de formação.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3 text-sm\"><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Palavra</div><p>(1) realizar</p><p>(2) supersônico</p><p>(3) amaciar</p><p>(4) ataque</p></div><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Processo de formação</div><p>( ) Sufixação</p><p>( ) Prefixação</p><p>( ) Parassintética</p><p>( ) Regressiva</p></div></div><p class=\"font-medium text-slate-900\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(3); (4); (1); (2).",
+        "B": "(1); (2); (3); (4).",
+        "C": "(2); (1); (4); (3).",
+        "D": "(4); (3); (1); (2)."
+      },
+      "hint": "real + -izar (sufixação), super- + sônico (prefixação), a- + maci(o) + -ar (parassíntese), atacar → ataque (deverbal/regressiva).",
+      "explanation": "Gabarito B — (1); (2); (3); (4). 'Realizar' = derivação sufixal (real + -izar); 'supersônico' = prefixal (super- + sônico); 'amaciar' = parassintética (a- + macio + -ar, sem existir 'amacio' nem 'maciar'); 'ataque' = derivação regressiva (deverbal de 'atacar').",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 25,
+      "area": "GIT",
+      "topic": "Colocação Pronominal e Pontuação",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">Sobre a colocação pronominal, assinale a opção correta, conforme a justificativa da norma padrão da Língua Portuguesa.</p>",
+      "options": {
+        "A": "Na oração “Ficarei sem o almoço, pois não sinto-me disposto”, a colocação pronominal está correta, pois a ênclise é exigida pelo advérbio de negação “não”.",
+        "B": "Na oração “Que nossa fé proteja-nos dos perigos da vida”, a colocação pronominal está correta, pois o pronome oblíquo deve ficar obrigatoriamente depois do verbo em expressões optativas.",
+        "C": "Na oração “Para carta ser entregue é necessário que escreve-a”, a colocação pronominal está correta, pois a ênclise em caso de objeto direto é exigida, portanto deve vir depois do verbo “escreva”.",
+        "D": "Na oração “Preparem-se para a festa de inauguração, caros funcionários”, a colocação pronominal está correta, pois o pronome oblíquo deve obrigatoriamente vir depois do verbo no imperativo afirmativo, desse modo, a ênclise se justifica."
+      },
+      "hint": "Palavras negativas ('não'), frases optativas ('Que... nos proteja') e conjunções subordinativas ('que a escreva') atraem PRÓCLISE! Já no início de frase no imperativo afirmativo, usa-se ênclise.",
+      "explanation": "Gabarito D. No imperativo afirmativo em início de oração ('Preparem-se'), a ênclise é obrigatória. Em A ('não me sinto'), B ('Que nossa fé nos proteja') e C ('que a escreva'), há fatores obrigatórios de próclise.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 26,
+      "area": "GIT",
+      "topic": "Fonologia e Acentuação",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">Marque a opção correta quanto à grafia das palavras em destaque e a respectiva justificativa com base na norma gramatical da Língua Portuguesa.</p>",
+      "options": {
+        "A": "A palavra <strong>fórceps</strong> está correta, pois é uma proparoxítona terminada em (ps).",
+        "B": "A palavra <strong>misântropo</strong> está correta, pois é uma proparoxítona e sua sílaba tônica é (sân).",
+        "C": "A palavra <strong>assembleia</strong> está correta, pois é uma paroxítona e enquadra-se na regra de ditongo aberto.",
+        "D": "A palavra <strong>bengáli</strong> está correta, pois é uma paroxítona e enquadra-se na regra que todas terminadas em (i) tem acento."
+      },
+      "hint": "Atenção à tonicidade: 'fór-ceps' tem apenas 2 sílabas (paroxítona!), 'misantropo' é paroxítona (mi-san-TRO-po, sem acento), 'bengali' é oxítona (ben-ga-LI, sem acento).",
+      "explanation": "Gabarito C. Pelo Acordo Ortográfico, paroxítonas com ditongo aberto 'ei'/'oi' ('assembleia', 'ideia', 'heroico') perderam o acento agudo. Em A, 'fórceps' é paroxítona (não proparoxítona); em B, 'misantropo' é paroxítona sem acento; em D, 'bengali' é oxítona sem acento.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 27,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Preenchimento de Lacunas",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Preencha as lacunas abaixo com a forma correta do particípio dos verbos indicados entre parênteses, seguindo a norma culta da Língua Portuguesa.</p><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>Após muitos estudos, constatou-se que aquele concreto já estivesse se ______ no muro. (enxugar)</li><li>Durante séculos, pensava-se que aquele concreto já tivesse se ______ no muro. (enxugar)</li><li>O zelador não entendeu por que o síndico não havia ______ sua obra. (entregar)</li><li>O zelador não entendeu por que sua obra não foi ______ pelo síndico. (entregar)</li></ul><p class=\"font-medium text-slate-900\">A sequência de palavras que preenche corretamente as lacunas é:</p>",
+      "options": {
+        "A": "enxugado / enxuto / entregue / entregue",
+        "B": "enxuto / enxugado / entregado / entregue",
+        "C": "enxugado / enxuto / entregue / entregado",
+        "D": "enxugado / enxuto / entregado / entregado"
+      },
+      "hint": "Regra dos verbos abundantes: com SER/ESTAR usa-se particípio irregular (enxuto, entregue); com TER/HAVER usa-se particípio regular (enxugado, entregado).",
+      "explanation": "Gabarito B (enxuto / enxugado / entregado / entregue). Com auxiliares 'ser' e 'estar' ('estivesse', 'foi') emprega-se o particípio irregular/curto ('enxuto', 'entregue'); com auxiliares 'ter' e 'haver' ('tivesse', 'havia') emprega-se o particípio regular ('enxugado', 'entregado').",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 28,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise o papel semântico da preposição “com” nas frases abaixo e assinale a opção correta.</p><ul class=\"space-y-1 mb-2 list-none pl-0\"><li><strong>Com</strong> uma única caneta, os estudantes realizam o vestibular.</li><li>Ela realiza o trabalho <strong>com</strong> o auxílio de estudantes experientes.</li><li>Os estudantes, <strong>com</strong> dedicação, se preparam para o exame final.</li><li>Os estudantes brasileiros lutam <strong>com</strong> as dificuldades do dia a dia.</li></ul>",
+      "options": {
+        "A": "Modo - instrumento - causa - tempo.",
+        "B": "Oposição - companhia - modo - causa.",
+        "C": "Instrumento - modo - causa - oposição.",
+        "D": "Instrumento - companhia - modo – oposição."
+      },
+      "hint": "'Com uma única caneta' = instrumento; 'com dedicação' = modo; 'lutam com as dificuldades' (= contra as dificuldades) = oposição.",
+      "explanation": "Gabarito D (Instrumento - companhia - modo - oposição). 'Com uma única caneta' indica meio/instrumento; 'com o auxílio de estudantes' indica companhia/cooperação; 'com dedicação' indica modo; 'lutam com as dificuldades' (= contra) indica oposição.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 29,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise os períodos compostos abaixo.</p><p class=\"mb-1\">É dúvida <strong>que ele não compareceu à reunião.</strong></p><p class=\"mb-2\">A dúvida é <strong>que ele não compareceu à reunião.</strong></p><p class=\"font-medium text-slate-900\">As orações subordinadas destacadas nos períodos acima exercem funções sintáticas diferentes. Marque a opção correta que apresenta, respectivamente, essas funções:</p>",
+      "options": {
+        "A": "Sujeito - predicativo.",
+        "B": "Predicativo - sujeito.",
+        "C": "Objeto direto - sujeito.",
+        "D": "Predicativo - objeto direto."
+      },
+      "hint": "Substitua a oração subordinada por ISSO: 'ISSO é dúvida' (sujeito!) vs. 'A dúvida é ISSO' (predicativo do sujeito!).",
+      "explanation": "Gabarito A (Sujeito - predicativo). No 1º período, 'que ele não compareceu à reunião' é Oração Subordinada Substantiva Subjetiva (sujeito de 'é dúvida'). No 2º período, o sujeito já está explícito ('A dúvida'), logo a oração após o verbo de ligação 'é' é Predicativa (predicativo do sujeito).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 30,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Assinale a Incorreta",
+      "answer": "#",
+      "status": "annulled",
+      "stemHtml": "<p class=\"leading-relaxed\">Sobre o uso dos pronomes relativos, marque a opção <strong>incorreta</strong>.</p>",
+      "options": {
+        "A": "O pronome relativo <strong>em que</strong> sempre tem antecedente e equivale a <strong>onde</strong>. Exemplo: “A casa <strong>onde</strong> moro foi de meu avô”.",
+        "B": "O pronome relativo <strong>quem</strong> só se aplica a pessoas, tem antecedente, vem sempre precedido de preposição e equivale a <strong>o qual</strong>. Exemplo: “O médico de <strong>quem</strong> falo é meu conterrâneo”.",
+        "C": "Os pronomes <strong>quanto(s)</strong> e <strong>quanta(s)</strong> não são relativos quando precedidos de um dos pronomes indefinidos <strong>tudo, tanto(s), tanta(s), todos, todas</strong>. Exemplo: “Tenho tudo quanto quero”.",
+        "D": "Os pronomes relativos <strong>do qual</strong> e <strong>da qual</strong> precedem sempre um substantivo sem artigo e podem ser substituídos por <strong>cujo</strong> e <strong>cuja</strong>. Exemplo: “Qual será o animal <strong>cujo</strong> nome a autora não quis revelar?”."
+      },
+      "hint": "QUESTÃO ANULADA OFICIALMENTE (#). Há mais de uma afirmação incorreta: em C, 'quanto' É relativo após tudo/tanto/todos; em A, 'em que' nem sempre equivale a 'onde' (só para lugar); em D, 'do qual' não precede substantivo sem artigo (quem faz isso é 'cujo').",
+      "explanation": "Questão ANULADA oficialmente no Gabarito Definitivo (# — ponto atribuído a todos os candidatos). Embora a banca mirasse C ('quanto' É pronome relativo após tudo/tanto/todos), as alternativas A ('em que' nem sempre equivale a 'onde') e D ('do qual' invertido com 'cujo') também apresentam impropriedades gramaticais.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 31,
+      "area": "CE",
+      "topic": "Banco de Dados e Modelagem",
+      "format": "Assertivas (I–V)",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as afirmativas abaixo quanto à Normalização de Dados.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>O Teorema de Heath afirma que: seja R{A,B,C} uma Variável Relacional (RelVar), onde A, B e C são conjuntos de atributos. Se R satisfaz a dependência funcional A → B, então R é igual à interseção de suas projeções sobre {A,B} e {A,C}.</li><li>Uma Variável Relacional (RelVar) está na Primeira Forma Normal (1FN) se e somente se, em todo valor válido dessa RelVar, cada tupla contém exatamente um valor para cada atributo.</li><li>Supondo apenas uma chave candidata, considerada como a chave primária, pode-se afirmar que uma Variável Relacional (RelVar) está em 2FN se e somente se ela está em 1FN e todo atributo não chave é irredutivelmente dependente da chave primária.</li><li>Supondo apenas uma única chave candidata, considerada como a chave primária, pode-se afirmar que uma Variável Relacional (RelVar) está em 3FN se e somente se ela está em 2FN e todo atributo não chave é dependente de forma não transitiva da chave estrangeira.</li><li>Uma variável Relacional (RelVar) está na Forma normal de Boyce/Codd se e somente se toda dependência funcional (DF) não trivial e irredutível à esquerda tem uma chave candidata como determinante.</li></ol><p class=\"font-medium text-slate-900\">Estão corretas <strong>apenas</strong> as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "I, III e IV.",
+        "C": "II, III e V.",
+        "D": "IV e V."
+      },
+      "hint": "C.J. Date! No Teorema de Heath (I), R é igual à JUNÇÃO (join), não à interseção. Na 3FN (IV), a dependência não transitiva é da chave PRIMÁRIA, não da chave estrangeira!",
+      "explanation": "Gabarito C (II, III e V). Definições literais de C.J. Date (Introdução a Sistemas de Bancos de Dados). I está errada porque o Teorema de Heath fala em JUNÇÃO (join) das projeções sobre {A,B} e {A,C}, não interseção. IV está errada porque na 3FN a dependência não transitiva é em relação à chave PRIMÁRIA, não à chave estrangeira.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 32,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Preenchimento de Lacunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Preencha as lacunas abaixo.</p><p class=\"leading-relaxed mb-2\">A ____________ refere-se à possibilidade de uma aplicação interativa <em>multithreaded</em> continuar em execução, mesmo que parte dela esteja bloqueada ou executando uma operação demorada. Em relação à questão de ___________, os processos só podem compartilhar recursos por meio de técnicas como memória compartilhada e transmissão de mensagens. O uso de <em>threads</em> proporciona _________, pois a criação de processos demanda mais alocação de memória e recursos do sistema. Como <em>threads</em> compartilham o espaço do processo principal, sua criação e gerenciamento são mais eficientes. Por fim, em uma arquitetura multiprocessadora, múltiplos <em>threads</em> podem ser executados em paralelo, em diferentes núcleos de processamento, o que melhora o desempenho e contribui para a ____________ de aplicações.</p><p class=\"font-medium text-slate-900\">A sequência de palavras que preenche corretamente as lacunas é:</p>",
+      "options": {
+        "A": "capacidade de resposta / compartilhamento de recursos / economia / escalabilidade",
+        "B": "escalabilidade / capacidade de resposta / compartilhamento de recursos / economia",
+        "C": "economia / escalabilidade / capacidade de resposta / compartilhamento de recursos",
+        "D": "compartilhamento de recursos / economia / escalabilidade / capacidade de resposta"
+      },
+      "hint": "Os 4 benefícios clássicos de multithreading segundo Silberschatz: capacidade de resposta, compartilhamento de recursos, economia e escalabilidade.",
+      "explanation": "Gabarito A. Os quatro benefícios clássicos da programação multithreaded (Silberschatz) aparecem exatamente nessa ordem: capacidade de resposta (responsiveness), compartilhamento de recursos (resource sharing), economia (economy) e escalabilidade (scalability).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 33,
+      "area": "CE",
+      "topic": "Sistemas Distribuídos",
+      "format": "Assinale a Incorreta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">Considerando os conceitos de sistemas distribuídos, é <strong>incorreto</strong> afirmar que:</p>",
+      "options": {
+        "A": "O termo <em>middleware</em> se aplica a uma camada de <em>software</em> que fornece uma abstração de programação, assim como o mascaramento da heterogeneidade das redes, do <em>hardware</em>, dos sistemas operacionais e das linguagens de programação subjacentes. O CORBA (<em>Common Object Request Broker</em>), é um exemplo.",
+        "B": "Os sistemas projetados a partir de padrões públicos são chamados de sistemas distribuídos abertos, para reforçar o fato de que eles são extensíveis. Eles podem ser ampliados em nível de <em>hardware</em>, pela adição de computadores em uma rede, e em nível de <em>software</em>, pela introdução de novos serviços ou pela reimplementação dos antigos, permitindo aos programas aplicativos compartilharem recursos.",
+        "C": "Muitos recursos de informação, que se tornam disponíveis e são mantidos em sistemas distribuídos, têm um alto valor intrínseco para seus usuários. Portanto, sua segurança é de considerável importância. A segurança de recursos de informação tem três componentes: confidencialidade (proteção contra exposição para pessoas não autorizadas), integridade (proteção contra alteração ou dano) e disponibilidade (proteção contra interferência com os meios de acesso aos recursos).",
+        "D": "Os sistemas distribuídos funcionam de forma efetiva e eficaz em muitas escalas diferentes, variando desde uma pequena intranet até a Internet. Um sistema é descrito como escalável se permanece eficiente, quando há um aumento significativo no número de recursos, no entanto, não deve ser considerado o incremento no número de usuários."
+      },
+      "hint": "Coulouris (Sistemas Distribuídos): escalabilidade considera aumento no número de recursos E também no número de usuários!",
+      "explanation": "Gabarito D (incorreta). Segundo Coulouris, um sistema é escalável se permanece efetivo quando há um aumento significativo tanto no número de recursos QUANTO no número de usuários — o trecho final de D inverte essa definição.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 34,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Preenchimento de Lacunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Sobre os modelos de processos de <em>software</em>, preencha as lacunas abaixo.</p><p class=\"leading-relaxed mb-2\">No ______________ ocorre a intercalação das atividades de especificação, desenvolvimento e validação. O sistema é desenvolvido como uma série de versões, com cada uma delas acrescentando funcionalidade à versão anterior. Já no ______________ as atividades fundamentais do processo são representadas, como especificação, desenvolvimento, validação e evolução, na forma de fases de processo distintas, como especificação de requisitos, projeto de software, implementação e testes. Por fim, o ______________ baseia-se na disponibilidade de componentes ou sistemas reusáveis em que o processo de desenvolvimento de sistemas se concentra na configuração desses componentes para que sejam utilizados em um novo contexto, e na integração deles em um sistema.</p><p class=\"font-medium text-slate-900\">A sequência de palavras que preenche corretamente as lacunas é:</p>",
+      "options": {
+        "A": "modelo de desenvolvimento incremental / modelo em cascata / modelo de integração e configuração",
+        "B": "modelo de integração e configuração / modelo de desenvolvimento incremental / modelo em cascata",
+        "C": "modelo de desenvolvimento incremental / modelo de integração e configuração / modelo em cascata",
+        "D": "modelo em cascata / modelo de desenvolvimento incremental / modelo de integração e configuração"
+      },
+      "hint": "Sommerville: série de versões = incremental; fases distintas sequenciais = cascata; componentes reusáveis = integração e configuração.",
+      "explanation": "Gabarito A. Os três modelos genéricos de processo em Sommerville são exatamente: desenvolvimento incremental (série de versões), modelo em cascata (fases distintas) e integração e configuração (reúso e configuração de componentes).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 35,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Verdadeiro ou Falso",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Uma árvore Trie, também conhecida como árvore prefixada ou árvore digital, é uma estrutura de dados eficiente para armazenar um conjunto de <em>strings</em>, especialmente quando se trata de busca por prefixos. A Trie é útil em diversas aplicações, como autocompletar, busca de palavras, e processamento de texto.</p><p class=\"mb-2\">Sobre as árvores Trie, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>( ) Uma Trie é uma árvore <em>M</em>-ária cujos nós são vetores de <em>M</em> componentes com campos correspondentes aos dígitos ou caracteres que formam as chaves.</li><li>( ) Cada nó no nível <em>i</em> representa o conjunto de <em>M / 2</em> chaves que começam com a mesma sequência de <em>i</em> dígitos ou caracteres.</li><li>( ) Considerando as chaves como sequência de <em>bits</em> (isto é, <em>M = 2</em>), o algoritmo de pesquisa digital é semelhante ao de pesquisa em árvore, exceto que, em vez de se caminhar na árvore de acordo com o resultado de comparação entre chaves, caminha-se de acordo com os <em>bits</em> de chave.</li><li>( ) O formato das árvores Tries, diferentemente das árvores binárias comuns, não depende da ordem em que as chaves são inseridas e sim da estrutura das chaves através da distribuição de seus <em>bits</em>.</li></ul>",
+      "options": {
+        "A": "(F); (V); (V); (V).",
+        "B": "(V); (F); (V); (V).",
+        "C": "(F); (F); (V); (F).",
+        "D": "(V); (V); (F); (F)."
+      },
+      "hint": "Ziviani (Projeto de Algoritmos): na 2ª assertiva, um nó no nível i representa o conjunto de TODAS as chaves com o mesmo prefixo de tamanho i (não 'M / 2' chaves).",
+      "explanation": "Gabarito B — (V); (F); (V); (V). Definição clássica de Ziviani. Apenas a 2ª assertiva é falsa: cada nó no nível i representa o conjunto de todas as chaves que começam com a mesma sequência de i dígitos/caracteres, e não 'M / 2 chaves'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 36,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Assinale a Incorreta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">Em relação aos conceitos da Linguagem de Modelagem Unificada, do inglês <em>Unified Modeling Language</em> – UML, é <strong>incorreto</strong> afirmar que:</p>",
+      "options": {
+        "A": "Casos de uso são requisitos; primeiramente, eles são requisitos funcionais ou comportamentais que indicam o que o sistema fará. Em termos dos tipos de requisitos FURPS+ (sistema para a classificação de requisitos), eles enfatizam o “F” (funcional ou comportamental), também podem ser usados para definir outros tipos de requisitos, especialmente aqueles outros tipos fortemente relacionados com um caso de uso.",
+        "B": "Um Diagrama de Interação é uma generalização de dois tipos de diagramas especializados da UML como Diagramas de Sequência e Diagramas de Comunicação.",
+        "C": "Um classificador UML é um elemento de modelo que descreve características comportamentais e estruturais. É importante destacar que classificadores nunca podem ser especializados. Eles são uma generalização de muitos dos elementos da UML, inclusive classes, interfaces, casos de uso e atores. Em diagramas de classes, os dois classificadores mais comuns são classes e interfaces regulares.",
+        "D": "Um diagrama de pacotes UML fornece um modo de agrupar elementos. Um pacote UML pode agrupar qualquer coisa: classes, outros pacotes ou casos de uso. Aninhar pacotes é muito comum. Um pacote UML representa um espaço de nomes de modo que, por exemplo, uma classe Data pode ser definida em dois pacotes."
+      },
+      "hint": "Larman (Utilizando UML e Padrões): classes, casos de uso e atores são classificadores — e PODEM ser especializados (herança/generalização)!",
+      "explanation": "Gabarito C (incorreta). Em UML (Craig Larman), classificadores PODEM sim ser especializados (por meio de relacionamentos de generalização/herança entre classes, interfaces, casos de uso ou atores). A frase 'nunca podem ser especializados' torna C incorreta.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 37,
+      "area": "CE",
+      "topic": "Governança de TI (COBIT / ITIL / CMMI)",
+      "format": "Associação de Colunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">O CobiT, em sua versão 5, preconiza um modelo de capacidade com seis níveis. Relacione o Nível ao respectivo conceito e, em seguida, marque a opção que apresenta a sequência correta dessa associação.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3 text-sm\"><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Níveis</div><p>(1) Incompleto</p><p>(2) Executado</p><p>(3) Gerenciado</p><p>(4) Estabelecido</p><p>(5) Previsível</p><p>(6) Em otimização</p></div><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Conceito</div><p>( ) Os produtos do processo são estabelecidos, controlados e mantidos apropriadamente.</p><p>( ) O processo atinge seu propósito.</p><p>( ) O processo não está implementado ou não atinge o seu propósito.</p><p>( ) O processo utiliza um processo definido e é capaz de atingir seus resultados esperados.</p><p>( ) O processo é continuamente melhorado para atender os objetivos de negócio atuais e futuros mais relevantes.</p><p>( ) O processo opera dentro de limites definidos para atingir seus resultados esperados.</p></div></div><p class=\"font-medium text-slate-900\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(3); (2); (1); (4); (6); (5).",
+        "B": "(2); (1); (5); (4); (3); (6).",
+        "C": "(5); (4); (1); (2); (6); (3).",
+        "D": "(3); (4); (1); (2); (5); (6)."
+      },
+      "hint": "COBIT 5 (ISO/IEC 15504): Nível 0=Incompleto (1), Nível 1=Executado (2: atinge propósito), Nível 2=Gerenciado (3: produtos controlados), Nível 3=Estabelecido (4: processo definido), Nível 4=Previsível (5: limites definidos), Nível 5=Em otimização (6: continuamente melhorado).",
+      "explanation": "Gabarito A — (3); (2); (1); (4); (6); (5). No PAM do COBIT 5: Gerenciado (3) controla/mantém produtos de trabalho; Executado (2) atinge seu propósito; Incompleto (1) não está implementado/não atinge propósito; Estabelecido (4) usa processo definido; Em otimização (6) é continuamente melhorado; Previsível (5) opera dentro de limites definidos.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 38,
+      "area": "CE",
+      "topic": "Banco de Dados e Modelagem",
+      "format": "Verdadeiro ou Falso",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Sobre a álgebra relacional, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>( ) A operação projeção é usada para escolher um subconjunto das tuplas de uma relação que satisfaça uma condição de seleção.</li><li>( ) A definição padrão de junção natural requer que os dois atributos de junção (ou cada par de atributos de junção) tenham o mesmo nome nas duas relações. Se isso não acontecer, é impossível realizar qualquer tipo de operação de junção.</li><li>( ) A operação junção é usada para combinar tuplas relacionadas de duas relações em uma única tupla “maior”. Essa operação é muito importante para qualquer banco de dados relacional com mais de uma relação única, porque nos permite processar relacionamentos entre as relações.</li><li>( ) A operação de projeção generalizada estende a operação de projeção, permitindo que as funções dos atributos sejam incluídas na lista de projeção. Essa operação é útil quando se desenvolvem relatórios em que os valores calculados precisam ser produzidos nas colunas de um resultado da consulta.</li></ul>",
+      "options": {
+        "A": "(F); (F); (V); (V).",
+        "B": "(F); (V); (V); (F).",
+        "C": "(V); (F); (V); (F).",
+        "D": "(V); (V); (F); (F)."
+      },
+      "hint": "1ª: escolher TUPLAS é SELEÇÃO (σ), não projeção (π escolhe colunas!). 2ª: se os nomes diferem, basta renomear (ρ) ou usar junção teta/equijunção!",
+      "explanation": "Gabarito A — (F); (F); (V); (V). 1ª é falsa (escolher subconjunto de tuplas é SELEÇÃO; projeção escolhe atributos/colunas). 2ª é falsa (é possível usar renomeação antes da junção natural ou usar junção teta/equijunção). 3ª e 4ª são definições literais corretas de Elmasri & Navathe.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 39,
+      "area": "CE",
+      "topic": "Redes de Computadores",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">No que concerne às camadas do modelo de referência TCP/IP de Redes de Computadores, é <strong>correto</strong> afirmar que:</p>",
+      "options": {
+        "A": "A camada de enlace, a mais baixa no modelo, descreve o que os enlaces, como linhas seriais e a Ethernet clássica, precisam fazer para cumprir os requisitos dessa camada de interconexão com serviço orientado à conexões.",
+        "B": "A camada internet, também conhecida como camada de rede, possui como tarefa permitir que os <em>hosts</em> injetem pacotes em qualquer rede e garantir que eles trafeguem independentemente até o destino.",
+        "C": "A camada de transporte tem como finalidade permitir que as entidades pares dos <em>hosts</em> de origem e de destino mantenham uma conversação. Um dos protocolos de ponta a ponta definidos nesta camada é conhecido como UDP (<em>User Datagram Protocol</em>), é orientado a conexões confiáveis, permitindo a entrega sem erros de um fluxo de <em>bytes</em> originário de uma determinada máquina, em qualquer computador da rede interligada.",
+        "D": "A camada de aplicação, que contém todos os protocolos de nível mais baixo. Entre eles estão o protocolo de terminal virtual (TELNET), o protocolo de transferência de arquivos (FTP) e o protocolo de correio eletrônico (SMTP)."
+      },
+      "hint": "Tanenbaum: IP/camada internet é sem conexão (pacotes trafegam independentemente). Em C, trocou TCP por UDP; em D, são protocolos de nível mais ALTO (não mais baixo).",
+      "explanation": "Gabarito B (Tanenbaum, Redes de Computadores). A está errada porque a camada internet é SEM conexão (não orientada a conexões). C atribui características do TCP ao UDP (UDP é não orientado a conexão e não confiável). D diz 'nível mais baixo' em vez de 'nível mais alto'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 40,
+      "area": "CE",
+      "topic": "Segurança da Informação",
+      "format": "Assinale a Incorreta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">No que concerne à Norma ISO/IEC 27002, é <strong>incorreto</strong> afirmar que:</p>",
+      "options": {
+        "A": "As políticas de segurança da informação devem ser revistas a intervalos planejados ou quando mudanças significativas ocorrerem, para assegurar sua utilidade contínua, adequação e eficácia.",
+        "B": "Todos os empregados da organização e, onde relevante, fornecedores, devem receber conscientização, educação e treinamento apropriado.",
+        "C": "Procedimentos para o tratamento dos ativos devem ser desenvolvidos e implementados de acordo com o esquema de classificação da informação adotado pela organização.",
+        "D": "Uma política sobre o uso, proteção e ciclo de vida das chaves criptográficas deve ser desenvolvida e implementada, no entanto, sem a necessidade de considerar todo o seu ciclo de vida."
+      },
+      "hint": "Leia o final da letra D: ela mesma se contradiz ao dizer 'ciclo de vida das chaves... sem a necessidade de considerar todo o seu ciclo de vida'!",
+      "explanation": "Gabarito D (incorreta). A ISO/IEC 27002 exige que a política de gerenciamento de chaves criptográficas cubra TODO o ciclo de vida das chaves (geração, armazenamento, distribuição, uso, revogação e destruição).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 41,
+      "area": "CE",
+      "topic": "Banco de Dados e Modelagem",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Considerando o diagrama de entidades/relacionamentos apresentado abaixo, assinale a opção correta.</p><div class=\"my-3 bg-white border border-slate-200 rounded-xl p-3 shadow-sm text-center\"><img src=\"data:image/png;base64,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\" alt=\"Diagrama de Entidades/Relacionamentos (Navathe, 2018)\" class=\"mx-auto max-w-full h-auto rounded\" /><div class=\"text-xs text-slate-500 mt-2\">Fonte: NAVATHE (2018)</div></div>",
+      "options": {
+        "A": "O modelo apresentado não contempla entidades fracas.",
+        "B": "Os empregados podem trabalhar em apenas um projeto.",
+        "C": "Os projetos ocasionalmente possuem gerentes associados.",
+        "D": "É possível criar departamentos sem a alocação de empregados a ele."
+      },
+      "hint": "Na notação de Elmasri & Navathe: retângulo duplo = entidade fraca (DEPENDENTE); linha dupla = participação total (obrigatória); linha simples = participação parcial (opcional).",
+      "explanation": "Gabarito D. Na notação de Navathe: a ligação entre DEPARTAMENTO e DEPTO_EMP é linha simples (participação parcial), logo um departamento pode existir sem empregados alocados. A é falsa pois DEPENDENTE é entidade fraca (retângulo duplo); B é falsa pois PROJ_TRAB é M:M; C é falsa pois PROJETO tem linha dupla (participação total/obrigatória) em GERENTE_PROJ.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 42,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Assertivas (I–V)",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Considere as afirmativas abaixo no contexto de Memória Virtual.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>A memória virtual envolve a separação entre a memória lógica como percebida pelos usuários e a memória física. Essa separação permite que uma memória virtual extremamente grande seja fornecida aos programadores quando apenas uma memória física menor está disponível.</li><li>O espaço de endereçamento virtual de um processo diz respeito à visão física de como um processo é armazenado na memória. Normalmente, de acordo com essa visão, um processo começa em determinado endereço físico — digamos, endereço 0 — mas não existe em memória contígua.</li><li>O algoritmo de substituição de páginas menos frequentemente utilizadas (LFU — <em>least frequently used</em>) requer que a página com a menor contagem seja substituída. A razão dessa seleção é que uma página ativamente utilizada deve ter uma contagem de referências alta. Um problema surge, no entanto, quando uma página é muito usada durante a fase inicial de um processo e então nunca mais é usada.</li><li>O algoritmo de substituição de páginas mais simples é um algoritmo primeiro-a-entrar, primeiro-a-sair (FIFO). Um algoritmo de substituição FIFO associa a cada página a hora em que essa página foi trazida para a memória. Quando uma página tem que ser substituída, a página mais antiga é selecionada.</li><li>A política LRU (LRU – <em>least recently used</em>) é usada com frequência como algoritmo de substituição de páginas e é considerada boa. Um algoritmo de substituição de páginas LRU sempre demanda baixíssima assistência do <em>hardware</em>.</li></ol><p class=\"font-medium text-slate-900\">Estão corretas <strong>apenas</strong> as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "I, III e IV.",
+        "C": "II, III e V.",
+        "D": "IV e V."
+      },
+      "hint": "Silberschatz: II erra ao dizer 'visão física' e 'não existe em memória contígua' (é visão LÓGICA e contígua!). V erra porque LRU puro demanda SUBSTANCIAL assistência de hardware (contadores ou pilha).",
+      "explanation": "Gabarito B (I, III e IV). Em II, o espaço de endereçamento virtual é a visão LÓGICA (e contígua, começando no endereço lógico 0). Em V, o LRU exato exige substancial suporte de hardware (contadores ou pilha atualizados a cada referência de memória), não 'baixíssima assistência'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 43,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Assinale a Incorreta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">O protótipo de <em>software</em> é uma versão inicial de um sistema utilizado para demonstrar conceitos, experimentar opções de projeto e descobrir mais sobre o problema e suas possíveis soluções. Considerando os conceitos sobre prototipação de <em>software</em>, é <strong>incorreto</strong> afirmar que:</p>",
+      "options": {
+        "A": "Os protótipos de sistema permitem que usuários em potencial observem até que ponto o sistema os ajuda em seu trabalho. Esses usuários podem ter novas ideias a partir dos requisitos e encontrar pontos fortes e fracos no <em>software</em> para, então, propor novos requisitos de sistema.",
+        "B": "Para reduzir os custos de prototipação e acelerar o cronograma de entrega, é possível deixar parte da funcionalidade fora do protótipo, mas não é possível afrouxar os requisitos não funcionais, como o tempo de resposta e a utilização de memória.",
+        "C": "O tratamento e o gerenciamento de erros em um protótipo podem ser simplificados conforme seu propósito e estágio de desenvolvimento. No entanto, ignorá-los completamente pode comprometer a usabilidade, a experiência do usuário e até a validação adequada das funcionalidades.",
+        "D": "Um problema comum na prototipação é que os usuários podem interagir com o protótipo de forma diferente do uso real do sistema. Além disso, os testadores podem não representar fielmente os usuários finais, comprometendo a validade do <em>feedback</em> coletado para melhorias."
+      },
+      "hint": "Sommerville: em um protótipo descartável, você PODE sim relaxar/afrouxar requisitos não funcionais (como desempenho e uso de memória) para acelerar a entrega!",
+      "explanation": "Gabarito B (incorreta). Segundo Sommerville, para reduzir custos e acelerar a entrega do protótipo, É possível afrouxar requisitos não funcionais como tempo de resposta e uso de memória (além de omitir funcionalidades secundárias).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 44,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Os requisitos de um sistema são as descrições dos serviços que ele deve prestar e das restrições à sua operação. Esses requisitos refletem as necessidades dos clientes de um sistema que atende a um determinado propósito, como controlar um dispositivo, fazer um pedido ou encontrar informações.</p><p class=\"font-medium text-slate-900\">Considerando as características de requisitos funcionais e não funcionais, pode-se afirmar que:</p>",
+      "options": {
+        "A": "Os requisitos de usuário são descrições das funcionalidades esperadas do sistema, redigidas em linguagem natural e, muitas vezes, complementadas com diagramas para facilitar a compreensão. Eles são voltados para usuários finais e partes interessadas que podem não ter conhecimento técnico, e sempre detalham a implementação.",
+        "B": "Os requisitos de sistema são descrições mais detalhadas das funções, dos serviços e das restrições operacionais do sistema de <em>software</em>. No entanto, o documento de requisitos de sistema não deve definir exatamente o que deve ser implementado, deixando que o desenvolvedor tome as decisões de como o sistema deverá se comportar.",
+        "C": "Requisitos não funcionais são restrições sobre os serviços ou funções oferecidas pelo sistema. Eles incluem restrições de tempo, restrições sobre o processo de desenvolvimento e restrições impostas por padrões de segurança, usabilidade, desempenho, compatibilidade, escalabilidade e confiabilidade.",
+        "D": "Os requisitos não funcionais surgem das necessidades dos usuários, que se devem a restrições orçamentárias, políticas organizacionais, necessidade de interoperabilidade com outros sistemas de <em>software</em> ou <em>hardware</em>. No entanto, fatores externos, como normas de segurança (<em>safety</em>) ou legislação relativa à privacidade não são considerados requisitos não funcionais."
+      },
+      "hint": "Elimine os absurdos: A diz que requisitos de usuário 'sempre detalham a implementação'; B diz que requisitos de sistema 'não devem definir o que deve ser implementado'; D exclui normas de segurança e legislação dos RNF (requisitos externos são RNF!).",
+      "explanation": "Gabarito C. Definição clássica de Sommerville para requisitos não funcionais. A erra ao dizer que requisitos de usuário detalham implementação; B erra ao dizer que requisitos de sistema não definem exatamente o que deve ser implementado; D erra ao excluir requisitos externos (normas de segurança e legislação).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 45,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Assinale a Incorreta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">No que concerne às Estruturas de Dados Elementares, é <strong>incorreto</strong> afirmar que:</p>",
+      "options": {
+        "A": "Uma lista ligada é uma estrutura de dados na qual os objetos estão organizados em ordem linear. Entretanto, diferentemente de um arranjo, no qual a ordem linear é determinada pelos índices do arranjo, a ordem em uma lista ligada é determinada por um ponteiro em cada objeto. Uma lista pode ter uma entre várias formas. Ela pode ser simplesmente ligada ou duplamente ligada, pode ser ordenada ou não e pode ser circular ou não.",
+        "B": "Pilhas e filas são conjuntos dinâmicos nos quais o elemento removido do conjunto pela operação DELETE é especificado previamente e a ordem de remoção é determinada pela própria estrutura da pilha ou fila. Em uma pilha, o elemento eliminado do conjunto é o mais recentemente inserido: a pilha implementa uma política de último a entrar, primeiro a sair ou LIFO (<em>last-in, first-out</em>).",
+        "C": "Designamos a operação INSERT em uma fila por ENQUEUE (ENFILEIRAR) e a operação DELETE por DEQUEUE (DESINFILEIRAR); assim como a operação em pilhas POP, DEQUEUE não adota nenhum argumento de elemento. A propriedade FIFO de uma fila faz com que ela funcione como uma fileira de pessoas em uma caixa registradora. A fila tem um início (ou cabeça) e um fim (ou cauda). Quando um elemento é inserido na fila, ocupa seu lugar no fim da fila, exatamente como um cliente que acabou de chegar ocupa um lugar no final da fileira.",
+        "D": "Se uma lista é ordenada, a ordem linear da lista corresponde à ordem linear de chaves armazenadas em elementos da lista; então, o elemento mínimo é o fim da lista, e o elemento máximo é o início. Se a lista é não ordenada, os elementos podem aparecer em qualquer ordem. Em uma lista circular, o ponteiro posterior ao início da lista aponta para o fim, e o ponteiro anterior ao fim da lista aponta para o início. Podemos imaginar uma lista circular como um anel de elementos."
+      },
+      "hint": "Cormen (Algoritmos): em uma lista ordenada, o mínimo é o INÍCIO e o máximo é o FIM; e na lista circular, o ponteiro ANTERIOR ao início aponta para o fim, e o POSTERIOR ao fim aponta para o início!",
+      "explanation": "Gabarito D (incorreta). A letra D inverte dois conceitos de Cormen: em uma lista ordenada crescente, o mínimo é o início (cabeça) e o máximo é o fim (cauda); e numa lista circular, o ponteiro `prev` (anterior) do início aponta para o fim, e o ponteiro `next` (posterior) do fim aponta para o início.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 46,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\"><em>Scrum</em> é um método de desenvolvimento ágil de <em>software</em> concebido por Jeff Sutherland e sua equipe de desenvolvimento no início dos anos 1990. Sobre as características desta metodologia pode-se afirmar que:</p>",
+      "options": {
+        "A": "Os princípios do <em>Scrum</em> estão alinhados com o Manifesto Ágil e orientam um <em>framework</em> iterativo e incremental que permite a entrega contínua de valor por meio de ciclos curtos chamados <em>Sprints</em>. Esses princípios incluem transparência, inspeção e adaptação.",
+        "B": "O <em>Backlog</em> é uma lista de atividades com prioridades dos requisitos ou funcionalidades do projeto que fornecem valor comercial ao cliente. Todos os itens devem ser adicionados a esse registro no início da fase de concepção do projeto.",
+        "C": "Os <em>Sprints</em> consistem em unidades de trabalho solicitadas para atingir um requisito estabelecido no registro de trabalho (<em>backlog</em>) e que precisa ser ajustado dentro de um prazo já fechado (janela de tempo) com duração obrigatória de 5 dias.",
+        "D": "As Reuniões <em>Scrum</em> são reuniões curtas (tipicamente 15 minutos), realizadas diariamente pela equipe <em>Scrum</em>. São feitas duas perguntas-chave que são respondidas pelos desenvolvedores: “O que você realizou desde a última reunião de equipe?” e “Quais obstáculos está encontrando?”."
+      },
+      "hint": "Pilares empíricos do Scrum: transparência, inspeção e adaptação! Em B, o Backlog é vivo (itens podem entrar a qualquer momento); em C, Sprints não têm duração obrigatória de 5 dias (até 1 mês); em D, faltou a 3ª pergunta clássica ('O que fará até a próxima reunião?').",
+      "explanation": "Gabarito A. Transparência, inspeção e adaptação são os três pilares do empirismo no Scrum. B erra ao engessar o Backlog na concepção; C erra ao fixar duração obrigatória de 5 dias; D omite a terceira pergunta clássica da Daily Scrum ('O que você planeja fazer até a próxima reunião?').",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 47,
+      "area": "CE",
+      "topic": "Governança de TI (COBIT / ITIL / CMMI)",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">De acordo com a ITIL (<em>Information Technology Infrastructure Library</em>), um serviço é um meio de entregar valor aos clientes, facilitando o atingimento dos resultados que os clientes desejam, tirando deles a propriedade dos custos e riscos específicos.</p><p class=\"font-medium text-slate-900\">Em relação às afirmações abaixo sobre a ITIL, é <strong>correto</strong> afirmar que:</p>",
+      "options": {
+        "A": "A ITIL é um agrupamento das melhores práticas utilizadas para o gerenciamento de serviços de tecnologia de informação de qualidade, obtidas por um grupo pequeno e restrito de colaboradores, após meses de observação prática, pesquisa e trabalho de profissionais de TI e processamento de dados em ambiente local.",
+        "B": "Segundo a ITIL, uma estratégia consiste em um plano que mostra como uma organização atingirá um conjunto de objetivos. Especificamente neste caso, uma estratégia de serviço deve definir como um provedor utilizará seus serviços para potencializar os resultados de negócio de seus clientes.",
+        "C": "A ITIL (<em>Information Technology Infrastructure Library</em>) define o Desenho de Serviço (<em>Service Design</em>) como a fase responsável por projetar serviços de TI apropriados e inovadores, garantindo que atendam aos requisitos atuais do negócio, não se atendo aos requisitos futuros.",
+        "D": "A ITIL não possui o conceito de Sistema de Gerenciamento do Conhecimento sobre Serviços, que poderia ser visto como uma base de conhecimento mais ampla, contendo informações tais como a experiência da equipe, requisitos, habilidades e expectativas dos fornecedores e parceiros, histórico de configurações etc."
+      },
+      "hint": "Elimine as restrições falsas: A ('grupo pequeno/meses/local' — foram anos e milhares de profissionais no mundo todo), C ('não se atendo aos requisitos futuros' — atende atuais E futuros), D ('não possui SKMS' — possui sim!).",
+      "explanation": "Gabarito B. Definição precisa de Estratégia de Serviço na ITIL. A reduz indevidamente a origem global e plurianual da ITIL; C erra porque o Desenho de Serviço considera requisitos atuais e futuros; D erra porque a ITIL define expressamente o SKMS (Sistema de Gerenciamento do Conhecimento sobre Serviços).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 48,
+      "area": "CE",
+      "topic": "Segurança da Informação",
+      "format": "Assertivas (I–V)",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as afirmativas abaixo quanto à segurança da informação.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>Uma porta dos fundos (<em>backdoor</em>) é uma falha de segurança propositalmente introduzida por um programador ou invasor, permitindo acesso autorizado ao sistema, geralmente contornando verificações normais de autenticação e controle de acesso.</li><li>Um vírus é um programa que pode reproduzir-se anexando o seu código a outro programa, de maneira análoga à reprodução dos vírus biológicos. Uma vez instalado na máquina da vítima, o vírus fica dormente até o programa infectado ser executado.</li><li><em>Spyware</em> é um <em>software</em> que, carregado sorrateiramente no PC sem o conhecimento do dono, executa no segundo plano fazendo coisas por trás das costas do proprietário. Alguns <em>spywares</em> mudam as configurações e desempenham outras atividades maliciosas e perturbadoras.</li><li>Um programa que se autorreplica, chamado verme, que explora erros, como por exemplo acesso não autorizado a máquinas, e replica a si mesmo em segundos, mas, no entanto, não consegue se replicar em outras máquinas mesmo tendo acesso.</li><li><em>Spyware</em> não deve ser confundido com <em>adware</em>, no qual vendedores de <em>softwares</em> legítimos (mas pequenos) oferecem duas versões do seu produto: uma gratuita com anúncios e uma paga sem anúncios.</li></ol><p class=\"font-medium text-slate-900\">Estão corretas <strong>apenas</strong> as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "I, III e IV.",
+        "C": "II, III e V.",
+        "D": "IV e V."
+      },
+      "hint": "Tanenbaum (Sistemas Operacionais Modernos): em I, backdoor permite acesso NÃO autorizado; em IV, o worm (verme) justamente SE REPLICA para outras máquinas pela rede!",
+      "explanation": "Gabarito C (II, III e V). I está errada porque backdoor permite acesso NÃO autorizado (contornando autenticação). IV está errada porque a característica central de um worm (verme) é justamente replicar-se automaticamente para outras máquinas na rede. II, III e V são trechos fiéis de Tanenbaum.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 49,
+      "area": "CE",
+      "topic": "Segurança da Informação",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">A segurança de redes é um assunto abrangente e inclui inúmeros tipos de problemas. Em sua forma mais simples, preocupa-se em impedir que pessoas mal-intencionadas leiam ou, pior ainda, modifiquem secretamente mensagens enviadas a outros destinatários.</p><p class=\"font-medium text-slate-900\">Considerando os princípios clássicos da segurança, formulados em 1975 por Jerome Saltzer e Michael Schroeder, é <strong>correto</strong> afirmar que o princípio</p>",
+      "options": {
+        "A": "da economia de mecanismo costuma ser parafraseado como o princípio da simplicidade e indica que sistemas complexos tendem a ter menos <em>bugs</em> do que sistemas simples.",
+        "B": "da separação de privilégios afirma que é melhor ter o sistema como um único componente com o POLA (<em>Principle Of Least Authority</em>) que muitos componentes com todos os privilégios combinados.",
+        "C": "do projeto aberto afirma, de modo claro e simples, que o projeto deve ser secreto e generaliza o que é conhecido como princípio de Kerckhoffs da criptografia.",
+        "D": "da menor autoridade, frequentemente conhecido como POLA (<em>Principle Of Least Authority</em>), afirma que qualquer (sub)sistema deve ter autoridade (privilégio) suficiente para executar sua tarefa e nada mais."
+      },
+      "hint": "A, B e C estão invertidas: sistemas SIMPLES têm menos bugs; separação prefere vários componentes com menos privilégios; projeto aberto afirma que o projeto NÃO deve ser secreto!",
+      "explanation": "Gabarito D. O Princípio do Menor Privilégio / Menor Autoridade (POLA) estabelece que cada componente deve possuir apenas os privilégios estritamente necessários para sua função. A inverte simples/complexos; B inverte único/múltiplos componentes; C contradiz o projeto aberto (o projeto deve ser público, não secreto).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 50,
+      "area": "CE",
+      "topic": "Banco de Dados e Modelagem",
+      "format": "Preenchimento de Lacunas",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">O termo Mineração de Dados refere-se à mineração ou à descoberta de novas informações em termos de padrões ou regras com base em grandes quantidades de dados. Preencha as lacunas abaixo considerando as técnicas empregadas na Mineração de Dados.</p><p class=\"leading-relaxed mb-2\">As Regras de ____________ correlacionam a presença de um <em>itemset</em> com outra faixa de valores para um conjunto de variáveis diverso. Já a técnica ____________ tem como objetivo trabalhar partindo de um conjunto existente de eventos ou transações para atribuir rótulos a novos dados com base em um conjunto de treinamento pré-existente. A técnica conhecida como ____________ considera que determinada população de eventos ou itens pode ser particionada (segmentada) em conjuntos de elementos “semelhantes”.</p><p class=\"font-medium text-slate-900\">A sequência de palavras que preenche corretamente as lacunas é:</p>",
+      "options": {
+        "A": "Classificação / Associação / Agrupamento",
+        "B": "Associação / Agrupamento / Classificação",
+        "C": "Associação / Classificação / Agrupamento",
+        "D": "Agrupamento / Associação / Classificação"
+      },
+      "hint": "Itemset = Regras de Associação; atribuir rótulos com conjunto de treinamento = Classificação; segmentar em grupos semelhantes = Agrupamento (Clustering).",
+      "explanation": "Gabarito C (Associação / Classificação / Agrupamento). Regras de Associação lidam com itemsets (ex.: cesta de compras); Classificação é aprendizado supervisionado que atribui rótulos com base em treinamento; Agrupamento (clustering) particiona elementos semelhantes sem rótulos prévios.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 51,
+      "area": "CE",
+      "topic": "Banco de Dados e Modelagem",
+      "format": "Verdadeiro ou Falso",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Sobre os estágios do processamento de consultas, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>( ) Converter a consulta para algum formato interno é considerado o primeiro estágio do processo. Envolve a conversão da consulta original em uma representação interna mais adequada à manipulação pela máquina, eliminando ambiguidades e verificando sua correção sintática e semântica.</li><li>( ) Na segunda etapa do processamento, responsável pela conversão para a forma canônica, o otimizador executa transformações algébricas que buscam tornar a consulta mais eficiente. Algumas dessas otimizações são sempre benéficas.</li><li>( ) O terceiro estágio do processo de otimização envolve a elaboração de um conjunto de planos de consulta, seguida pela escolha do melhor (isto é, o mais oneroso) desses planos.</li><li>( ) No último estágio do processamento, o banco de dados executa a consulta escolhida conforme o plano de execução definido, sem a necessidade de acelerar ou manipular os dados necessários para gerar o resultado esperado.</li></ul>",
+      "options": {
+        "A": "(V); (V); (F); (F).",
+        "B": "(F); (F); (V); (V).",
+        "C": "(F); (V); (V); (F).",
+        "D": "(V); (F); (V); (F)."
+      },
+      "hint": "Na 3ª assertiva, o melhor plano é o MENOS oneroso (menor custo), não o 'mais oneroso'! Na 4ª, o SGBD obviamente acessa/manipula os dados para gerar o resultado.",
+      "explanation": "Gabarito A — (V); (V); (F); (F). Os 4 estágios de C.J. Date são: (1) converter para formato interno (V), (2) converter para forma canônica com otimizações algébricas (V), (3) escolher planos candidatos de MENOR custo — não o 'mais oneroso' (F), e (4) gerar código e executar acessando/manipulando os dados (F).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 52,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Verdadeiro ou Falso",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Sobre as condições para a ocorrência de um <em>deadlock</em>, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>( ) Entende-se como exclusão mútua quando pelo menos um recurso deve ser mantido em modalidade não compartilhável; isto é, apenas um processo de cada vez pode usar o recurso. Se outro processo solicitar esse recurso, o processo solicitante deve ser atrasado até que o recurso tenha sido liberado.</li><li>( ) A retenção e espera é a situação em que um processo deve estar de posse de pelo menos um recurso enquanto aguarda a liberação de recursos adicionais que, no momento, estejam sendo retidos por outros processos.</li><li>( ) Os recursos não podem ser interceptados; isto é, um recurso não pode ser liberado em hipótese alguma, nem mesmo voluntariamente pelo processo que o retém, a menos que esse processo tenha completado sua tarefa. Isso é conhecido como Inexistência de Preempção.</li><li>( ) A condição de espera circular não implica na condição de retenção e espera e, portanto, todas as condições para a ocorrência de <em>deadlocks</em> são totalmente independentes.</li></ul>",
+      "options": {
+        "A": "(F); (F); (V); (V).",
+        "B": "(F); (V); (V); (F).",
+        "C": "(V); (F); (V); (F).",
+        "D": "(V); (V); (F); (F)."
+      },
+      "hint": "Silberschatz: na 3ª, na inexistência de preempção, o recurso SÓ pode ser liberado voluntariamente pelo processo (a frase disse 'nem mesmo voluntariamente'!). Na 4ª, espera circular IMPLICA retenção e espera (não são totalmente independentes).",
+      "explanation": "Gabarito D — (V); (V); (F); (F). As duas primeiras definem corretamente Exclusão Mútua e Retenção e Espera. A 3ª é falsa porque na Não Preempção o recurso PODE ser liberado voluntariamente pelo processo que o detém. A 4ª é falsa porque Silberschatz observa explicitamente que a espera circular implica retenção e espera, logo as 4 condições não são totalmente independentes.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 53,
+      "area": "CE",
+      "topic": "Segurança da Informação",
+      "format": "Assertivas (I–V)",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as afirmativas abaixo quanto à criptografia.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>A criptografia é usada para manter o segredo e a integridade da informação, quando ela é exposta a ataques em potencial; por exemplo, durante a transmissão em redes vulneráveis à intromissão e à falsificação da mensagem.</li><li>A criptografia é usada no suporte de mecanismos de autenticação da comunicação entre pares de principais. Um principal que cifra uma mensagem com êxito, usando uma chave em particular, pode supor que a mensagem é autêntica mesmo ela não tendo uma soma de verificação correta, ou algum outro valor esperado, se for usado o modo de criptografia com encadeamento de blocos.</li><li>A criptografia é usada para implementar um mecanismo conhecido como assinatura digital. Isso simula a função das assinaturas convencionais, verificando com um outro elemento se uma mensagem, ou um documento, é uma cópia inalterada do que foi produzido pelo signatário.</li><li>Um domínio de proteção é um ambiente de execução compartilhado por um conjunto de processos: ele contém um conjunto de pares &lt;recurso, direitos&gt;, listando os recursos que podem ser acessados por todos os processos em execução dentro do domínio e especificando as operações permitidas em cada recurso.</li><li>Credenciais são um conjunto de evidências fornecidas por um principal ao solicitar acesso a um recurso. No caso mais simples, um certificado de uma autoridade relevante é suficiente mesmo sem informar a identidade do principal, e isso seria usado para verificar as permissões do principal em uma lista de controle de acesso.</li></ol><p class=\"font-medium text-slate-900\">Estão corretas <strong>apenas</strong> as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "I, III e IV.",
+        "C": "II, III e V.",
+        "D": "IV e V."
+      },
+      "hint": "Coulouris (Sistemas Distribuídos): em II, para supor autenticidade ao decifrar, a mensagem PRECISA conter soma de verificação ou valor esperado! Em V, o certificado precisa justamente informar/atestar a IDENTIDADE do principal!",
+      "explanation": "Gabarito B (I, III e IV). Trechos diretos de Coulouris. II está errada porque decifrar com êxito só comprova autenticidade se a mensagem contiver uma soma de verificação válida ou valor esperado. V está errada porque o certificado da autoridade deve declarar a identidade do principal para consulta na ACL.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 54,
+      "area": "CE",
+      "topic": "Programação Java e POO",
+      "format": "Assinale a Incorreta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">Sobre o tratamento de exceções em Java, é <strong>incorreto</strong> afirmar que:</p>",
+      "options": {
+        "A": "É relativamente comum que um bloco <code>try</code> seja seguido por vários blocos <code>catch</code> para tratar vários tipos de exceção. Se os corpos dos vários blocos <code>catch</code> forem distintos, usa-se o recurso <em>multi-catch</em> (introduzido no Java SE 7) para capturar esses tipos de exceção em uma única rotina de tratamento <code>catch</code> e realizar a mesma tarefa.",
+        "B": "Se um programa tiver apenas uma <em>thread</em>, uma exceção não capturada fará com que ele seja encerrado. Se um programa tiver múltiplas <em>threads</em>, uma exceção não capturada encerrará apenas a <em>thread</em> em que ocorreu a exceção.",
+        "C": "A cláusula <code>throws</code> especifica as exceções que o método pode lançar se ocorrerem problemas. Essa cláusula, que deve aparecer após a lista de parâmetros e antes do corpo do método, contém uma lista separada por vírgulas dos tipos de exceção. Essas exceções podem ser lançadas por instruções no corpo do método ou por métodos chamados a partir daí.",
+        "D": "Todos os tipos de exceção, que são subclasses diretas ou indiretas da classe <code>RuntimeException</code> (pacote <code>java.lang</code>), são exceções não verificadas. Elas geralmente são causadas por defeitos no código do seu programa. Exemplos de exceção não verificadas incluem: <code>ArrayIndexOutOfBoundsExceptions</code> e <code>ArithmeticExceptions</code>."
+      },
+      "hint": "Deitel (Java: Como Programar): o recurso multi-catch (`catch (Tipo1 | Tipo2 e)`) é usado quando os corpos dos blocos catch são IDÊNTICOS, não 'distintos'!",
+      "explanation": "Gabarito A (incorreta). O recurso multi-catch do Java SE 7 é utilizado quando os corpos de vários blocos `catch` são IDÊNTICOS (para evitar duplicação de código ao realizar o mesmo tratamento), e não quando são 'distintos'.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 55,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Verdadeiro ou Falso",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Durante o processo de validação de requisitos, diferentes tipos de conferências devem ser executados nos requisitos do documento. Sobre essas técnicas, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p><ul class=\"space-y-1.5 mb-2 list-none pl-0\"><li>( ) Na conferência da validade, confere-se se os requisitos refletem as reais necessidades dos usuários do sistema. No entanto, os requisitos de usuário não podem mudar ao longo do tempo devido a eventuais novas demandas, <em>feedback</em> ou restrições identificadas durante o desenvolvimento.</li><li>( ) Durante a conferência da consistência, os requisitos em hipótese alguma podem ser conflitantes, isto é, podem ocorrer restrições contraditórias ou descrições diferentes da mesma função do sistema. Essa etapa do processo nem sempre é capaz de identificar problemas de conflitos de requisitos.</li><li>( ) Na conferência da completude o documento de requisitos deve incluir aqueles que definem todas as funções e as restrições pretendidas pelo usuário do sistema.</li><li>( ) Durante a conferência do realismo utiliza-se o conhecimento das tecnologias existentes, os requisitos devem ser conferidos para assegurar que possam ser implementados dentro do orçamento proposto para o sistema.</li></ul>",
+      "options": {
+        "A": "(F); (F); (V); (V).",
+        "B": "(F); (V); (V); (F).",
+        "C": "(V); (F); (V); (F).",
+        "D": "(V); (V); (F); (F)."
+      },
+      "hint": "Sommerville: requisitos de usuário PODEM mudar ao longo do tempo (1ª F); na consistência, NÃO deve haver restrições contraditórias — a 2ª frase se contradiz internamente (2ª F). Completude e Realismo (3ª e 4ª) são verdadeiras!",
+      "explanation": "Gabarito A — (F); (F); (V); (V). A 1ª é falsa porque requisitos mudam ao longo do desenvolvimento. A 2ª é falsa por afirmar 'podem ocorrer restrições contraditórias' na definição de consistência (justamente o que NÃO deve ocorrer). A 3ª (completude) e a 4ª (realismo) estão corretas segundo Sommerville.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 56,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Assertivas (I–V)",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Analise as afirmativas abaixo quanto à Qualidade de Software.</p><ol class=\"list-[upper-roman] pl-6 space-y-1.5 mb-2\"><li>O controle de qualidade engloba um conjunto de ações de engenharia de <em>software</em> que ajudam a garantir que cada produto resultante atinja suas metas de qualidade. No entanto, não é possível rever os modelos de modo a garantir que sejam completos e consistentes.</li><li>A garantia da qualidade estabelece a infraestrutura que suporta métodos sólidos de engenharia de <em>software</em>, gerenciamento racional de projeto e ações de controle de qualidade, mas nem todos são fundamentais para a construção de <em>software</em> de alta qualidade. Além disso, a garantia da qualidade consiste em um conjunto de funções de auditoria e de relatórios que possibilitam uma avaliação da efetividade e da completude das ações de controle de qualidade.</li><li>Se um gerente de projeto usar estimativas para verificar que as datas de entrega são plausíveis, as dependências de cronograma forem entendidas e a equipe resistir à tentação de usar atalhos e o planejamento de riscos for conduzido de modo que problemas não gerem caos, a qualidade do <em>software</em> será afetada de forma positiva.</li><li>A qualidade de <em>software</em> é o resultado de um bom gerenciamento de projeto e uma prática consistente de engenharia de <em>software</em>. O gerenciamento e a prática são aplicados no contexto de quatro atividades amplas que ajudam uma equipe de <em>software</em> a atingir alto padrão de qualidade: métodos de engenharia de <em>software</em>, técnicas de gerenciamento de projeto, ações de controle de qualidade e processos de garantia da qualidade.</li><li>A qualidade de <em>software</em> normalmente é influenciada pelas decisões técnicas, mas não por decisões administrativas. As melhores práticas de engenharia de <em>software</em> podem ser subvertidas por decisões técnicas inadequadas, mas ações de gerenciamento de projeto não impactam na qualidade do <em>software</em>.</li></ol><p class=\"font-medium text-slate-900\">Estão corretas <strong>apenas</strong> as afirmativas</p>",
+      "options": {
+        "A": "I, II e IV.",
+        "B": "III e IV.",
+        "C": "II, III e V.",
+        "D": "IV e V."
+      },
+      "hint": "Pressman (Engenharia de Software): I erra ao dizer que não é possível rever modelos; II erra ao dizer 'nem todos são fundamentais'; V contradiz III e IV ao negar o impacto do gerenciamento de projeto!",
+      "explanation": "Gabarito B (III e IV). Segundo Pressman, I é falsa (modelos SÃO revisados para completude e consistência); II é falsa (todos os três pilares são cruciais); V é falsa (decisões administrativas e gerenciamento de projeto impactam diretamente a qualidade, como afirmam III e IV).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 57,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Assinale a Incorreta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">No que concerne aos conceitos básicos de <em>Business Process Modeling</em> (BPMN), é <strong>incorreto</strong> afirmar que:</p>",
+      "options": {
+        "A": "Os retângulos com os cantos arredondados representam atividades. Uma atividade pode ser executada por um ser humano ou por um serviço automatizado.",
+        "B": "Os círculos representam eventos discretos. Um evento é algo que acontece durante um processo de negócio. Um círculo simples é utilizado para representar um evento inicial e um círculo em negrito é utilizado para representar um evento final.",
+        "C": "Um losango é utilizado para representar um <em>gateway</em>. Um <em>gateway</em> é um estágio no processo em que alguma escolha é feita.",
+        "D": "Uma seta tracejada mostra a sequência de atividades. Já uma seta sólida representa o fluxo de mensagens entre as atividades."
+      },
+      "hint": "Em BPMN, seta SÓLIDA = fluxo de sequência (ordem das atividades); seta TRACEJADA = fluxo de mensagens!",
+      "explanation": "Gabarito D (incorreta). Na notação BPMN, os tipos de seta estão invertidos em D: a seta SÓLIDA representa o fluxo de sequência de atividades, enquanto a seta TRACEJADA representa o fluxo de mensagens (entre pools/participantes).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 58,
+      "area": "CE",
+      "topic": "Governança de TI (COBIT / ITIL / CMMI)",
+      "format": "Associação de Colunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">O CMMI é categorizado em cinco níveis de maturidade: Inicial, Gerenciado, Definido, Gerenciado Quantitativamente e, por fim, Otimizado. Considerando as características verificadas em cada fase de maturidade da organização, associe os níveis às respectivas características.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3 text-sm\"><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Níveis</div><p>(1) Inicial</p><p>(2) Gerenciado</p><p>(3) Definido</p><p>(4) Gerenciado quantitativamente</p><p>(5) Otimizado</p></div><div class=\"bg-slate-50 p-3 rounded-lg border border-slate-200\"><div class=\"font-semibold mb-1\">Características</div><p>( ) Os processos são definidos e unificados em uma base organizacional.</p><p>( ) Não existe gerenciamento de processos organizado e tudo depende da competência individual das pessoas envolvidas.</p><p>( ) Há controle de processos a nível de projeto individual, mas não há uma padronização organizacional.</p><p>( ) Não apenas controla processos, mas se reinventa constantemente, usando dados e inovação para buscar excelência.</p><p>( ) Os processos são gerenciados com base em evidências quantitativas.</p></div></div><p class=\"font-medium text-slate-900\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(3); (1); (2); (5); (4).",
+        "B": "(1); (3); (5); (2); (4).",
+        "C": "(5); (2); (1); (4); (3).",
+        "D": "(2); (1); (3); (5); (4)."
+      },
+      "hint": "Definido (3) = base organizacional; Inicial (1) = ad hoc / competência individual; Gerenciado (2) = nível de projeto; Otimizado (5) = melhoria contínua e inovação; Gerenciado quantitativamente (4) = evidências quantitativas.",
+      "explanation": "Gabarito A — (3); (1); (2); (5); (4). Nível 3 (Definido): padronização organizacional; Nível 1 (Inicial): ad hoc, depende de heróis individuais; Nível 2 (Gerenciado): gerenciado por projeto; Nível 5 (Otimizado): melhoria contínua e inovação; Nível 4 (Gerenciado Quantitativamente): controle estatístico/quantitativo.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 59,
+      "area": "CE",
+      "topic": "Redes de Computadores",
+      "format": "Preenchimento de Lacunas",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2\">Preencha as lacunas abaixo e marque a opção que apresenta a sequência correta.</p><p class=\"leading-relaxed\">As redes com padrão _________ podem ser usadas em dois modos. O modo mais popular é conectar clientes, como <em>laptops</em> e <em>smartphones</em>, a outra rede, como uma intranet da empresa ou a Internet. Em 2013, o IEEE publicou o padrão _________ que usa canais de 80 MHz e 160 MHz, modulação 256-QAM e MU-MIMO (<em>Multi-User MIMO</em>), com até oito fluxos e outros avanços para aumentar a taxa de <em>bits</em> até um máximo teórico de 7 Gbps. O padrão _________ introduz o OFDMA (<em>Orthogonal Frequency Division Multiple Access</em>), permitindo que um alocador central reserve unidades de recursos de comprimento variável para cada estação de transmissão, melhorando a eficiência espectral e reduzindo a disputa pelo meio em implantações densas.</p>",
+      "options": {
+        "A": "802.11 / 802.11ax / 802.11ac",
+        "B": "802.11 / 802.11ac / 802.11ax",
+        "C": "802.11ac / 802.11 / 802.11ax",
+        "D": "802.11ax / 802.11ac / 802.11"
+      },
+      "hint": "Família Wi-Fi = 802.11; Wi-Fi 5 (2013, 80/160 MHz, 256-QAM, MU-MIMO) = 802.11ac; Wi-Fi 6 (OFDMA) = 802.11ax!",
+      "explanation": "Gabarito B (802.11 / 802.11ac / 802.11ax). Família Wi-Fi: 802.11; padrão de 2013 (Wi-Fi 5) com canais de 80/160 MHz e 256-QAM: 802.11ac; padrão que introduz OFDMA (Wi-Fi 6): 802.11ax.",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    },
+    {
+      "id": 60,
+      "area": "CE",
+      "topic": "Governança de TI (COBIT / ITIL / CMMI)",
+      "format": "Assinale a Incorreta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"leading-relaxed\">Considerando os princípios do <em>Control Objectives for Information and related Technology</em> (COBIT 5), é <strong>incorreto</strong> afirmar que:</p>",
+      "options": {
+        "A": "Segundo o CobiT, toda empresa deve ter a geração de valor para as suas partes interessadas como um objetivo de governança e deve buscá-lo por meio da entrega de benefícios, otimizando os riscos e os custos dos recursos. A governança está ligada às atividades de negociação e decisão, considerando as necessidades das várias partes interessadas envolvidas.",
+        "B": "O CobiT 5 não concentra o seu foco apenas na área de TI, mas sim na governança e no gerenciamento da informação e da tecnologia relacionadas onde quer que estejam, cobrindo a empresa de ponta a ponta. Nesse sentido, integra a governança empresarial de TI ao contexto da governança corporativa e endereça todos os serviços de TI e processos de negócio (internos e externos).",
+        "C": "O CobiT 5 não pode ser considerado um <em>framework</em> integrado único, nem um conector estratégico entre os principais <em>frameworks</em> e normas do mercado, como ITIL, ISO/IEC 27001, ISO/IEC 38500 e PMBOK, em suas versões mais atualizadas. Além disso, ele não fornece uma fonte consistente, estruturada e abrangente de diretrizes para a governança e gestão de TI.",
+        "D": "O CobiT 5 diferencia claramente os conceitos de governança e gerenciamento, como disciplinas que envolvem diferentes tipos de atividades e estruturas organizacionais, e que servem a propósitos distintos. Além disso, o CobiT 5 descreve sete categorias de habilitadores de TI, que possuem grande influência no sucesso da governança e do gerenciamento da TI."
+      },
+      "hint": "Um dos 5 princípios do COBIT 5 é justamente 'Aplicar um framework único integrado' (alinhado com ITIL, ISO 27001, ISO 38500, PMBOK)!",
+      "explanation": "Gabarito C (incorreta). O Princípio 3 do COBIT 5 é exatamente 'Aplicar um framework único integrado', funcionando como integrador de normas e frameworks de mercado (ITIL, ISO/IEC 27001, ISO/IEC 38500, PMBOK, TOGAF).",
+      "examYear": 2026,
+      "examId": "EAOAP_2026_ANS_A"
+    }
+  ]
+}

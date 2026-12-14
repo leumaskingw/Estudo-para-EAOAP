@@ -1,0 +1,1155 @@
+{
+  "schemaVersion": "1.0",
+  "examId": "EAOAP_2027_ANS_A",
+  "examName": "EAOAP 2027 — Análise de Sistemas (Versão A)",
+  "year": 2027,
+  "specialty": "Análise de Sistemas (ANS)",
+  "version": "A",
+  "totalQuestions": 60,
+  "annulledQuestionIds": [
+    49,
+    55
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "area": "GIT",
+      "topic": "Formação de Palavras",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-3\">Considere o poema a seguir para responder às questões 01 e 02.</p><blockquote class=\"bg-slate-50 border-l-4 border-sky-600 px-4 py-3 my-3 rounded-r-lg text-slate-800 italic\"><div class=\"font-semibold not-italic text-slate-900 mb-1.5\">Consoada</div><div class=\"leading-relaxed\">Quando a Indesejada das gentes chegar<br>(Não sei se dura ou caroável),<br>talvez eu tenha medo.<br>Talvez sorria, ou diga:<br>— Alô, iniludível!<br>O meu dia foi bom, pode a noite descer.<br>(A noite com os seus sortilégios.)<br>Encontrará lavrado o campo, a casa limpa,<br>A mesa posta,<br>Com cada coisa em seu lugar.</div><div class=\"text-xs not-italic text-slate-500 mt-2\">(BANDEIRA, Manuel. Libertinagem, 1930)</div></blockquote><p class=\"mt-3 font-medium text-slate-900\">No verso “— Alô, iniludível!”, do poema Consoada, a palavra “iniludível” resulta de um processo de formação que se caracteriza corretamente como:</p>",
+      "options": {
+        "A": "derivação parassintética.",
+        "B": "composição por justaposição.",
+        "C": "composição por aglutinação.",
+        "D": "derivação por sufixação e prefixação."
+      },
+      "hint": "Teste retirar o prefixo 'in-' e depois o sufixo '-vel'. A palavra intermediária ('iludível') existe no português?",
+      "explanation": "Gabarito D. Em 'iniludível', parte-se de 'iludir' → 'iludível' (existe!) → 'iniludível'. Como a palavra existe sem o prefixo, o acréscimo de prefixo e sufixo NÃO é simultâneo (o que descarta parassíntese, letra A); trata-se de derivação prefixal e sufixal.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 2,
+      "area": "GIT",
+      "topic": "Interpretação e Variação Linguística",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">O título do poema Consoada, de Manuel Bandeira, dialoga diretamente com seu conteúdo temático. Segundo o Dicionário Houaiss da Língua Portuguesa, o termo “consoada” designa, entre outros sentidos, a refeição leve feita à noite, especialmente na véspera de Natal, associada à ideia de espera e preparação. Considerando essa definição e a leitura integral do poema, a relação entre o título e o texto estabelece-se principalmente porque:</p>",
+      "options": {
+        "A": "o poema descreve literalmente uma refeição noturna, enfatizando hábitos alimentares tradicionais do eu lírico, e, com isso, hábitos inerentes ao monastério.",
+        "B": "o título funciona como ironia, pois a morte, apresentada no poema, rompe de forma abrupta e violenta a tranquilidade da cena doméstica.",
+        "C": "a consoada atua como símbolo de preparação serena para a chegada da morte, concebida como visita inevitável e acolhida com ordem e aceitação.",
+        "D": "o termo reforça a dimensão religiosa do poema, associando diretamente a morte ao nascimento de Cristo e à redenção cristã."
+      },
+      "hint": "Observe o tom dos versos finais: 'campo lavrado', 'casa limpa', 'mesa posta'. Há violência ou aceitação serena?",
+      "explanation": "Gabarito C. O eu lírico aguarda a 'Indesejada das gentes' (a morte) com serenidade e ordem ('a casa limpa, a mesa posta'). Assim como a consoada simboliza espera tranquila, o poema trata a morte como visita inevitável acolhida com paz.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 3,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Considere a frase abaixo. “O relatório técnico, <strong><u>que foi elaborado pela comissão responsável após meses de análise minuciosa dos dados coletados em diferentes regiões do país</u></strong>, apresentou conclusões divergentes das inicialmente esperadas.” Com base na análise sintática da oração destacada, assinale a alternativa correta.</p>",
+      "options": {
+        "A": "A oração “que foi elaborado pela comissão responsável após meses de análise minuciosa dos dados coletados em diferentes regiões do país” é uma oração subordinada adjetiva restritiva, pois delimita o sentido do termo “relatório técnico”.",
+        "B": "A oração “que foi elaborado pela comissão responsável após meses de análise minuciosa dos dados coletados em diferentes regiões do país” exerce valor sintático de aposto explicativo, funcionando como oração subordinada adjetiva explicativa.",
+        "C": "A oração “que foi elaborado pela comissão responsável após meses de análise minuciosa dos dados coletados em diferentes regiões do país” é uma oração subordinada substantiva explicativa, pois acrescenta uma informação acessória ao período.",
+        "D": "A oração “que foi elaborado pela comissão responsável após meses de análise minuciosa dos dados coletados em diferentes regiões do país” estabelece relação de coordenação explicativa, introduzida pelo pronome relativo “que”."
+      },
+      "hint": "A oração destacada está isolada entre vírgulas e introduzida pelo pronome relativo 'que'.",
+      "explanation": "Gabarito B. Introduzida pelo pronome relativo 'que' e separada por vírgulas, trata-se de oração subordinada adjetiva explicativa — que, segundo a gramática normativa, equivale sintaticamente a um aposto explicativo do antecedente 'relatório técnico'.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 4,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Determinados verbos da Língua Portuguesa apresentam flexão defectiva, isto é, não são tradicionalmente conjugados em todas as pessoas, tempos ou modos. Em geral, tais restrições decorrem de fatores fonéticos ou do uso consagrado pela tradição gramatical, motivo pelo qual algumas formas verbais são evitadas na norma-padrão. Considerando a norma-padrão da Língua Portuguesa e o comportamento dos verbos defectivos, assinale a alternativa em que a forma verbal destacada está empregada corretamente.</p>",
+      "options": {
+        "A": "É improvável que os artistas <strong><u>coloram</u></strong> o painel antes do prazo estabelecido.",
+        "B": "Caso a empresa <strong><u>reaveja</u></strong> os valores pagos indevidamente, poderá regularizar o balanço.",
+        "C": "Se os dois atletas <strong><u>competirem</u></strong> novamente amanhã, o público comparecerá em grande número.",
+        "D": "O professor solicitou que os alunos <strong><u>demulam</u></strong> o argumento apresentado no texto."
+      },
+      "hint": "Lembre-se de que 'colorir', 'reaver' e 'demolir' são defectivos no presente do subjuntivo (não têm 1ª pessoa do presente do indicativo).",
+      "explanation": "Gabarito C. 'Competir' conjuga-se regularmente no futuro do subjuntivo ('se eles competirem'). Já 'colorir' e 'demolir' são defectivos (não possuem presente do subjuntivo: 'coloram'/'demulam' não existem na norma-padrão), e 'reaver' segue 'haver' apenas nas formas em que há a letra 'v' (logo, não existe 'reaveja').",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 5,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise os períodos a seguir.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. O discurso foi tão convincente <strong><u>que</u></strong> a assembleia aprovou o projeto por unanimidade.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. Ele continuou defendendo a proposta, <strong><u>embora</u></strong> soubesse da rejeição iminente.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. O relatório foi redigido <strong><u>segundo</u></strong> determinam as normas técnicas vigentes.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. O atleta persistiu no treinamento, <strong><u>ainda que</u></strong> estivesse lesionado.</div>\n<p class=\"mb-2.5 leading-relaxed\">Considerando o valor semântico, assinale a alternativa que apresenta corretamente a classificação das conjunções destacadas.</p>",
+      "options": {
+        "A": "I – concessiva; II – consecutiva; III – conformativa; IV – concessiva.",
+        "B": "I – consecutiva; II – concessiva; III – conformativa; IV – concessiva.",
+        "C": "I – conformativa; II – concessiva; III – consecutiva; IV – consecutiva.",
+        "D": "I – consecutiva; II – conformativa; III – concessiva; IV – conformativa."
+      },
+      "hint": "Em I, observe a correlação 'tão... que' (consequência). Em II e IV, 'embora' e 'ainda que' expressam oposição vencida.",
+      "explanation": "Gabarito B. I: 'tão... que' = consecutiva; II: 'embora' = concessiva; III: 'segundo' = conformativa; IV: 'ainda que' = concessiva.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 6,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Assinale a Incorreta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">A questão refere-se ao fragmento do conto A nova Califórnia, de Lima Barreto. O carteiro, cujo velho sonho era a formatura do filho, viu logo ali meios de consegui-la. Castrioto, o escrivão do juiz de paz, que o ano passado conseguiu comprar uma casa, mas ainda não pudera cercar, pensou no muro, que lhe devia proteger a horta e a criação. Pelos olhos do sitiante Marques, que andava desde anos atrapalhado para arranjar um pasto, passou logo o prado verde do Costa, onde seus bois engordariam e ganhariam forças [..]</p>\n<p class=\"text-xs text-slate-500 mt-1 mb-3\">Fonte: BARRETO, Lima. A nova Califórnia. In: MORICONI, Ítalo (Org.).</p>\n<p class=\"mb-2.5 leading-relaxed\">Os cem melhores contos brasileiros do século. Rio de Janeiro: Objetiva, 2001. p. 40. Com base na análise sintática do período, especialmente quanto à classificação das orações coordenadas e subordinadas presentes no fragmento, assinale a alternativa incorreta.</p>",
+      "options": {
+        "A": "“mas ainda não pudera cercar&quot;, é classificada como oração coordenada sindética adversativa.",
+        "B": "“passou logo o prado verde do Costa”, é classificada como oração coordenada sindética conclusiva.",
+        "C": "“cujo velho sonho era a formatura do filho”, é classificada como oração subordinada adjetiva explicativa.",
+        "D": "&quot;que andava desde anos atrapalhado para arranjar um pasto&quot;, é classificada como oração subordinada adjetiva explicativa."
+      },
+      "hint": "Verifique se 'logo' em 'passou logo o prado verde do Costa' é conjunção conclusiva ou advérbio de tempo ('imediatamente').",
+      "explanation": "Gabarito B (incorreta). Na frase 'Pelos olhos do sitiante Marques [...] passou logo o prado verde', 'logo' é advérbio de tempo (= imediatamente), e a oração é a oração principal do período, não uma coordenada sindética conclusiva.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 7,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Assinale a Incorreta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Leia o texto abaixo.</p>\n<div class=\"font-bold text-slate-900 text-base mt-3 mb-1\">Polícia encontra livro roubado de Borges</div>\n<p class=\"mb-2.5 leading-relaxed\">A Polícia Federal da Argentina encontrou um exemplar da primeira edição de um livro de poemas de Jorge Luis Borges publicado em 1925 e que havia sido roubado. A obra está avaliada em US$ 10 mil, e estava em uma barraca numa feira de livros de Buenos Aires, segundo informações do jornal Clarín. O exemplar de Luna de Enfrente pertencia ao colecionador Horacio Porcel e foi roubada [sic] dele há menos de um ano. O livro traz uma dedicatória de Borges ao escritor argentino Ricardo Güiraldes.</p>\n<p class=\"text-xs text-slate-500 mt-1 mb-3\">Fonte: Folha de São Paulo, 20 set. 2004. p. E8.</p>\n<p class=\"mb-2.5 leading-relaxed\">Considerando os aspectos sintáticos e semânticos da expressão “de Borges”, assinale a alternativa incorreta.</p>",
+      "options": {
+        "A": "Caso o título fosse reescrito como “Polícia encontra livro de Borges roubado”, a ambiguidade seria completamente eliminada.",
+        "B": "A ambiguidade decorre da possibilidade de o termo “de Borges” relacionar-se semanticamente ao substantivo “livro”, e não ao particípio “roubado”.",
+        "C": "A construção permite dupla interpretação, porque o sintagma preposicionado “de Borges” pode exercer função de adjunto adnominal tanto com valor de autoria quanto de posse.",
+        "D": "A interpretação de que o livro teria sido roubado do escritor Jorge Luis Borges decorre da leitura em que o sintagma preposicionado assume valor de complemento nominal associado ao particípio “roubado”."
+      },
+      "hint": "Ao reescrever como 'livro de Borges roubado', 'de Borges' ainda pode indicar autoria (escrito por Borges) OU posse (pertencente a Borges)?",
+      "explanation": "Gabarito A (incorreta). Mesmo reescrito como 'livro de Borges roubado', permanece a ambiguidade entre 'livro de autoria de Borges' e 'livro pertencente a Borges'. Logo, a ambiguidade NÃO é completamente eliminada.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 8,
+      "area": "GIT",
+      "topic": "Colocação Pronominal e Pontuação",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Assinale a alternativa cujo enunciado apresenta corretamente a colocação do pronome em relação ao verbo, à luz da norma-padrão, considerando fatores de atração, tempos verbais e a estrutura sintática do período.</p>",
+      "options": {
+        "A": "Mal <strong><u>me haviam informado</u></strong> do ocorrido, resolvi intervir.",
+        "B": "Jamais <strong><u>haver-me-ia perdoado</u></strong> se não tentasse.",
+        "C": "Não <strong><u>convencer-se-ão</u></strong> facilmente os jurados.",
+        "D": "Quando <strong><u>explicar-lhe-emos</u></strong> os detalhes, tudo ficará claro."
+      },
+      "hint": "Palavras negativas ('Jamais', 'Não') e conjunções subordinativas ('Mal', 'Quando') atraem o pronome (próclise obrigatória), proibindo mesóclise ou ênclise.",
+      "explanation": "Gabarito A. 'Mal' (conjunção temporal) atrai o pronome para antes do verbo auxiliar: 'Mal me haviam informado'. Em B ('Jamais'), C ('Não') e D ('Quando'), há fator de próclise obrigatória, o que torna a mesóclise incorreta.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 9,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Assinale a alternativa em que a forma verbal destacada está empregada corretamente, de acordo com a norma-padrão da Língua Portuguesa.</p>",
+      "options": {
+        "A": "Só aceitarei a proposta se você <strong><u>ver</u></strong> todos os documentos antes.",
+        "B": "Quando eu <strong><u>puser</u></strong> o projeto em prática, avisarei a equipe.",
+        "C": "Caso ele <strong><u>fazer</u></strong> o pagamento hoje, liberaremos o material.",
+        "D": "Não sairemos enquanto você não <strong><u>trazer</u></strong> a autorização assinada."
+      },
+      "hint": "Teste o futuro do subjuntivo dos verbos irregulares: vir → vier, ver → vir, pôr → puser, fazer → fizer, trazer → trouxer.",
+      "explanation": "Gabarito B. 'Quando eu puser' é a forma correta do futuro do subjuntivo de 'pôr'. As demais erram a flexão: o correto seria 'se você vir' (A), 'caso ele faça' (C — presente do subjuntivo com 'caso') e 'enquanto você não trouxer' (D).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 10,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Múltipla Escolha Direta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">As regras de concordância verbal admitem variações condicionadas por fatores sintáticos e semânticos, especialmente quando o núcleo do sujeito apresenta valor coletivo, partitivo ou expressões de quantidade. Em textos formais, o reconhecimento dessas estruturas é essencial para a adequação à norma-padrão. Com base nessas considerações, assinale a alternativa em que a concordância verbal está correta, segundo a norma- padrão da Língua Portuguesa.</p>",
+      "options": {
+        "A": "A maioria dos participantes concordou com as propostas dos candidatos que ali residia.",
+        "B": "Fazem cinco anos que a instituição foi fundada, apesar das enchentes terem sido recentes.",
+        "C": "O eclipse lunar acontece todo ano, e existe muitos fatores que explicam o fenômeno.",
+        "D": "Mais de um pesquisador levantou a mesma hipótese a ser defendida pelos autores."
+      },
+      "hint": "Atenção ao verbo 'fazer' indicando tempo decorrido (impessoal), ao verbo 'existir' (pessoal) e à expressão 'mais de um' (regra geral: singular).",
+      "explanation": "Gabarito D. 'Mais de um pesquisador levantou' concorda no singular (regra geral). Erros nas demais: em A, 'candidatos que ali residiam' (plural); em B, 'Faz cinco anos' (impessoal); em C, 'existem muitos fatores' ('existir' concorda com o sujeito).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 11,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Preenchimento de Lacunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise o trecho a seguir, à luz das normas da gramática culta referentes à concordância nominal. “Durante a inspeção, constatou-se que as salas estavam _____ limpas, as normas eram _____ claras para todos, e as atas seguem _____ ao processo administrativo. Os servidores permaneceram _____ após o expediente.” Com base nas regras de concordância nominal, assinale a alternativa que preenche corretamente as lacunas, na ordem em que aparecem no texto.</p>",
+      "options": {
+        "A": "meio − bastante − anexas − sós",
+        "B": "meios − bastantes − anexas − sós",
+        "C": "meios − bastante − anexos − só",
+        "D": "meio − bastantes − anexos – só"
+      },
+      "hint": "'Meio' e 'bastante' modificando adjetivos ('limpas', 'claras') são advérbios (invariáveis). 'Anexo' e 'só' concordam com os substantivos.",
+      "explanation": "Gabarito A. 'Meio' (= um pouco, advérbio) é invariável; 'bastante' (= muito, advérbio) é invariável; 'anexas' (adjetivo) concorda com 'atas'; 'sós' (= sozinhos, adjetivo) concorda com 'servidores'.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 12,
+      "area": "GIT",
+      "topic": "Fonologia e Acentuação",
+      "format": "Assertivas (I–V)",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">As normas de acentuação gráfica passaram por ajustes com o Acordo Ortográfico vigente. Essas alterações ainda geram dúvidas no uso formal da língua. Com base nessas regras, analise as afirmativas a seguir.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. O público aprovou a estreia do novo heroi da série.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. A assembleia discutiu a ideia apresentada pelo relator.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. O voo atrasou por causa do mau tempo.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. A plateia reagiu com entusiasmo à apresentação.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">V. O pólo industrial da região cresceu rapidamente.</div>\n<p class=\"mb-2.5 leading-relaxed\">Assinale a alternativa que indica as afirmativas em que a acentuação está de acordo com o atual padrão ortográfico da Língua Portuguesa.</p>",
+      "options": {
+        "A": "I, III e IV.",
+        "B": "II, III e IV.",
+        "C": "I, II, III e IV.",
+        "D": "I e V."
+      },
+      "hint": "Ditongos abertos éi/ói perderam o acento apenas em paroxítonas (ideia, assembleia, plateia), mas mantiveram em oxítonas (herói). 'Voo' e 'polo' perderam o acento.",
+      "explanation": "Gabarito B (II, III e IV corretas). I está errada porque 'herói' é oxítona terminada em ditongo aberto e mantém o acento. V está errada porque 'polo' perdeu o acento diferencial no Novo Acordo Ortográfico. II (assembleia/ideia), III (voo) e IV (plateia) estão corretas.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 13,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Observe os verbos destacados e, em seguida, assinale a opção que apresenta, respectivamente, a classificação correta, aplicada ao contexto da sentença. Aquele homem <strong><u>era</u></strong> um visionário que <strong><u>vivia</u></strong> uma vida simples, pois acreditava que <strong><u>devia</u></strong> sua gratidão aos amigos antes de finalmente <strong><u>morrer</u></strong> em paz.</p>",
+      "options": {
+        "A": "Transitivo direto; transitivo direto; intransitivo e transitivo direto e indireto.",
+        "B": "Verbo de ligação; transitivo direto; transitivo direto e indireto e intransitivo.",
+        "C": "Intransitivo; transitivo direto e indireto; transitivo direto e verbo de ligação.",
+        "D": "Verbo de ligação; intransitivo; transitivo direto e indireto e transitivo direto."
+      },
+      "hint": "Analise cada verbo no contexto: 'era um visionário' (estado), 'vivia uma vida simples' (objeto direto cognato), 'devia gratidão aos amigos' (dois complementos), 'morrer em paz' (adjunto adverbial).",
+      "explanation": "Gabarito B. 'Era' = verbo de ligação; 'vivia' (uma vida simples) = transitivo direto (objeto direto interno/cognato); 'devia' (sua gratidão [OD] aos amigos [OI]) = transitivo direto e indireto; 'morrer' (em paz = adjunto adverbial) = intransitivo.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 14,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Considere o período abaixo: “Os concorrentes demonstram que exames qualificatórios <strong>têm</strong> desdobramentos inevitáveis na qualidade de vida a curto prazo.” Em relação ao verbo “têm”, assinale a alternativa que classifica corretamente o seu sujeito, considerando a estrutura sintática do período e a norma-padrão da Língua Portuguesa.</p>",
+      "options": {
+        "A": "Sujeito simples, expresso por um núcleo substantivo acompanhado de adjunto adnominal.",
+        "B": "Sujeito composto, formado por núcleo e adjunto flexionados no plural.",
+        "C": "Sujeito oracional, representado por uma oração subordinada substantiva.",
+        "D": "Sujeito indeterminado, como próprio do verbo “ter” no sentido de denominar existência."
+      },
+      "hint": "Pergunte ao verbo 'têm': o que tem desdobramentos inevitáveis? Quantos núcleos há nesse sujeito?",
+      "explanation": "Gabarito A. O sujeito de 'têm' é 'exames qualificatórios', que possui um único núcleo substantivo ('exames') acompanhado do adjunto adnominal ('qualificatórios') — portanto, sujeito simples.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 15,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Considere o período abaixo: “Os concorrentes demonstram <strong>que</strong> exames qualificatórios têm desdobramentos inevitáveis na qualidade de vida a curto prazo.” Conforme a análise sintática do período composto, assinale a alternativa correta.</p>",
+      "options": {
+        "A": "O período é composto por coordenação, sendo a oração introduzida por “que” classificada como coordenada sindética explicativa.",
+        "B": "A oração “que exames qualificatórios têm desdobramentos inevitáveis na qualidade de vida a curto prazo” é subordinada substantiva completiva nominal, exercendo função de complemento do termo “demonstram”.",
+        "C": "O período é composto por subordinação, e a oração introduzida por “que” exerce função de objeto direto do termo “demonstram”.",
+        "D": "A oração principal é estruturalmente incompleta, exigindo complemento preposicionado para a correção sintática do período."
+      },
+      "hint": "Quem demonstra, demonstra ALGO (verbo transitivo direto). Substitua a oração iniciada por 'que' por 'ISSO'.",
+      "explanation": "Gabarito C. 'Os concorrentes demonstram ISSO.' Trata-se de período composto por subordinação, em que a oração subordinada substantiva objetiva direta funciona como objeto direto de 'demonstram'.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 16,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise os versos de Luiz Gonzaga Jr. e assinale a alternativa que apresenta a sequência correta quanto à classificação dos pronomes destacados.</p>\n<div class=\"italic text-slate-800 pl-4 border-l-2 border-sky-400 my-0.5\">Começaria <strong>tudo</strong> <strong>outra</strong> vez</div>\n<div class=\"italic text-slate-800 pl-4 border-l-2 border-sky-400 my-0.5\">Se preciso fosse, <strong>meu</strong> amor.</div>\n<p class=\"text-xs text-slate-500 mt-1 mb-3\">Fonte: COMEÇARIA TUDO OUTRA VEZ. Gravadora: Odeon Catálogo: EMCB 7014. Ano: 1976. Artista(s): Gonzaguinha.</p>",
+      "options": {
+        "A": "Pronome adjetivo; pronome adjetivo; pronome adjetivo.",
+        "B": "Pronome substantivo; pronome adjetivo; pronome adjetivo.",
+        "C": "Pronome adjetivo; pronome substantivo; pronome substantivo.",
+        "D": "Pronome substantivo; pronome substantivo; pronome substantivo."
+      },
+      "hint": "Pronome substantivo substitui um nome (fica sozinho); pronome adjetivo acompanha/determina um substantivo ('outra vez', 'meu amor').",
+      "explanation": "Gabarito B. 'Tudo' não acompanha substantivo (pronome indefinido substantivo). 'Outra' acompanha 'vez' (pronome indefinido adjetivo) e 'meu' acompanha 'amor' (pronome possessivo adjetivo).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 17,
+      "area": "GIT",
+      "topic": "Interpretação e Variação Linguística",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Leia o texto a seguir.</p>\n<div class=\"font-bold text-slate-900 text-base mt-3 mb-1\">Nossa língua brasileira</div>\n<p class=\"mb-2.5 leading-relaxed\">Fui dar um passeio por Rondônia. Lá pelas tantas, comecei a perceber que não estava entendendo a conversa do povo. Eu, que falo o português do centro-oeste mineiro, achei toada na fala da região. Cheguei numa beira de porto e pus sentido na prosa em redor. Decorei alguma coisa, que divido agora com o leitor. [...] Eis meu relato: O regatão saltou do alvarenga onde estava morcegando e berrou:</p>\n<p class=\"mb-2.5 leading-relaxed\">— Açaí, cajarana, cupuaçu e pupunha! Loção contra carapanã, mucuim, mutuca e pium. Vai levar, patrão? [...] Procurei um táxi, mas desanimei ao ouvir o informante dizer:</p>\n<p class=\"mb-2.5 leading-relaxed\">— Aqui, BK é só pra quem tá bamburrado. Tu tá? E saiu rindo, apontando para mim e falando:</p>\n<p class=\"mb-2.5 leading-relaxed\">— Brabo aqui vai de catraia! [...] Logo que pude, abri buraqueira (fugi) para não ser forçado a fazer uso de uma assistência (ambulância) com destino a um hospício; nem para ser submetido a um baculejo (revista policial). Claro! Do jeito que fiquei, talvez pensassem que eu estava bodado (maluco) [...]. Logo eu, que sou tão virado (trabalhador)! É uma faceta (epa!) da nossa língua... brasileira ou portuguesa?</p>\n<p class=\"text-xs text-slate-500 mt-1 mb-3\">Fonte: Wilson Liberato. O Pergaminho, 21 out. 2000.</p>\n<p class=\"mb-2.5 leading-relaxed\">Com base na leitura do texto, assinale a alternativa correta em relação aos elementos linguísticos que exemplificam a variação da língua brasileira.</p>",
+      "options": {
+        "A": "Termos como “alvarenga”, “catraia” e “regatão” estão associados ao universo da navegação fluvial e ao cotidiano ribeirinho. Assim, o texto evidencia uma variação linguística relacionada ao campo de atividade ou profissão dos falantes.",
+        "B": "Expressões como “bamburrado”, “bodado” e “virado” indicam formas de linguagem populares utilizadas em contextos informais. Nesse caso, o texto exemplifica uma variação linguística de natureza social, ligada ao nível de escolaridade ou ao grupo social dos falantes.",
+        "C": "Palavras como “carapanã”, “regatão” e “bamburrado” são típicas do vocabulário utilizado em regiões da Amazônia, como Rondônia. O estranhamento do narrador ao não compreender essas expressões evidencia uma variação linguística de natureza regional, relacionada ao espaço geográfico.",
+        "D": "O uso de palavras como “brabo”, “bamburrado” e “baculejo” demonstra marcas de informalidade próprias da linguagem cotidiana. Nesse sentido, o texto evidencia uma variação linguística de registro, relacionada ao grau de formalidade empregado pelos falantes em diferentes situações comunicativas."
+      },
+      "hint": "O narrador (mineiro) viaja para Rondônia e estranha o vocabulário amazônico. Qual eixo da variação linguística é o foco central do texto?",
+      "explanation": "Gabarito C. O estranhamento do narrador mineiro ao visitar Rondônia e ouvir termos amazônicos como 'carapanã', 'regatão' e 'bamburrado' ilustra classicamente a variação diatópica (regional/geográfica).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 18,
+      "area": "GIT",
+      "topic": "Fonologia e Acentuação",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "adjusted",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Considerando a correspondência fonêmica na norma-padrão do português brasileiro, bem como os valores fonológicos assumidos por grafemas em diferentes contextos, determine o número total de fonemas presentes nas palavras “canhestro” e “ressabiado”. O número total de fonemas é, respectivamente:</p>",
+      "options": {
+        "A": "7 e 9.",
+        "B": "8 e 8.",
+        "C": "8 e 9.",
+        "D": "9 e 10."
+      },
+      "hint": "Conte os dígrafos: em 'canhestro', há 'nh' (9 letras, 1 dígrafo = 8 fonemas). Em 'ressabiado', há 'ss' (10 letras, 1 dígrafo = 9 fonemas).",
+      "explanation": "Gabarito C (8 e 9) — ATENÇÃO: gabarito ajustado oficialmente pós-recurso! 'c-a-nh-e-s-t-r-o' tem 9 letras e 1 dígrafo consonantal ('nh') = 8 fonemas. 'r-e-ss-a-b-i-a-d-o' tem 10 letras e 1 dígrafo consonantal ('ss') = 9 fonemas. (Não há dígrafo vocálico em 'canhestro' porque o 'n' pertence ao dígrafo 'nh' da sílaba seguinte: ca-nhes-tro).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 19,
+      "area": "GIT",
+      "topic": "Colocação Pronominal e Pontuação",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Leia as orações a seguir e assinale a alternativa correta quanto à diferença de sentido provocada pelo uso da vírgula.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. O professor disse que, depois da aula, não gosta de conversar com os estudantes.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. O professor disse, depois da aula, que não gosta de conversar com os estudantes.</div>",
+      "options": {
+        "A": "Em I, o adjunto adverbial &quot;depois da aula&quot; modifica a oração principal, indicando o momento da fala do professor, enquanto em II ele modifica apenas o verbo &quot;conversar&quot;, restringindo o hábito do docente.",
+        "B": "Em ambas as orações, a pontuação exerce uma função meramente estilística de realce, de modo que o deslocamento do adjunto adverbial não interfere na estrutura semântica, preservando o sentido de que a aversão do professor à conversa ocorre especificamente no período pós-aula.",
+        "C": "Em l, a vírgula enfatiza o adjunto adverbial “depois da aula”, refere-se ao verbo “conversar”, ou seja, afirma-se que o professor não gosta de conversar após o término da aula. Em Il, a vírgula enfatiza o adjunto adverbial “depois da aula” refere-se ao verbo “dizer”, indicando o momento em que ele disse que não gosta de conversar.",
+        "D": "Em I, a vírgula enfatiza o adjunto adverbial “depois da aula” e ele se refere ao verbo “dizer”, ou seja, afirma-se que o professor disse não gostar de conversar após o término da aula. Em II, a vírgula enfatiza o adjunto adverbial “depois da aula” e ele se refere ao verbo “conversar”, indicando o momento em que ele não gosta de conversar."
+      },
+      "hint": "Veja de qual lado da conjunção 'que' o termo 'depois da aula' está: dentro da oração subordinada (I) ou dentro da principal (II).",
+      "explanation": "Gabarito C. Em I ('disse que, depois da aula, não gosta de conversar'), o adjunto está dentro da subordinada e modifica o hábito de conversar. Em II ('disse, depois da aula, que...'), o adjunto está na principal e indica o momento em que o professor falou.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 20,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">“A equipe técnica veio analisando os relatórios até que a auditoria externa pudesse aprovar o seu trabalho.” Assinale a alternativa em que o período acima é integralmente transposto para a voz passiva, respeitando sua estrutura sintática.</p>",
+      "options": {
+        "A": "Os relatórios vieram sendo analisados pela equipe técnica até que o seu trabalho pudesse ser aprovado pela auditoria externa.",
+        "B": "Os relatórios vieram sendo analisados pela equipe técnica até que pudesse ser aprovado os trabalhos pela auditoria externa.",
+        "C": "Os relatórios foram sendo analisados pela equipe técnica até que o trabalho seja aprovado pela auditoria externa.",
+        "D": "Os relatórios foram sendo analisados pela equipe técnica até que o trabalho pudesse ser aprovado pela auditoria externa."
+      },
+      "hint": "Mantenha exatamente os mesmos tempos verbais da ativa: 'veio analisando' → 'vieram sendo analisados'; 'pudesse aprovar' → 'pudesse ser aprovado'.",
+      "explanation": "Gabarito A. Transposição fiel dos tempos compostos e locuções: 'veio analisando os relatórios' → 'Os relatórios vieram sendo analisados'; 'pudesse aprovar o seu trabalho' → 'o seu trabalho pudesse ser aprovado'. Em B há erro de concordância ('pudesse ser aprovado os trabalhos'); C e D alteram o verbo auxiliar ('foram' em vez de 'vieram').",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 21,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Associação de Colunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Associe as colunas, relacionando as expressões às respectivas frases, onde são empregadas corretamente.</p>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Expressões</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(1) ACERCA DE</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(2) CERCA DE</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(3) HÁ CERCA DE</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(4) A CERCA DE</div>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Frases</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Conversamos ________ uma melhor solução para o problema.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) ________ uma semana conversamos sobre uma melhor solução para o problema.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Disseram ________cem mil telespectadores.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) ________cem mil veículos saíram de São Paulo neste feriado.</div>\n<p class=\"mb-2.5 leading-relaxed\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(1); (3); (4); (2).",
+        "B": "(4); (1); (2); (3).",
+        "C": "(2); (3); (1); (4).",
+        "D": "(3); (2); (4); (1)."
+      },
+      "hint": "Acerca de = sobre; há cerca de = tempo passado aproximado; a cerca de = distância/preposição 'a' + aproximadamente; cerca de = aproximadamente.",
+      "explanation": "Gabarito A — (1); (3); (4); (2). 'Conversamos acerca de (sobre)...'; 'Há cerca de uma semana (tempo decorrido)...'; 'Disseram a cerca de cem mil (quem diz, diz A alguém)...'; 'Cerca de cem mil veículos (aproximadamente)...'.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 22,
+      "area": "GIT",
+      "topic": "Semântica e Emprego de Termos",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Leia a oração abaixo.</p>\n<div class=\"bg-slate-50 border-l-4 border-sky-600 px-4 py-2.5 my-3 rounded-r-lg font-medium text-slate-900\"><strong><u>Os</u></strong> que aqui se deparam desejam ser selecionados.</div>\n<p class=\"mb-2.5 leading-relaxed\">O termo destacado é um:</p>",
+      "options": {
+        "A": "artigo definido.",
+        "B": "pronome indefinido.",
+        "C": "pronome demonstrativo.",
+        "D": "pronome pessoal oblíquo."
+      },
+      "hint": "Experimente substituir 'Os' por 'Aqueles': 'Aqueles que aqui se deparam desejam ser selecionados.'",
+      "explanation": "Gabarito C. Sempre que 'o, a, os, as' puderem ser substituídos por 'aquele(s), aquela(s), aquilo' (geralmente antes do pronome relativo 'que' ou da preposição 'de'), são classificados como pronomes demonstrativos.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 23,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Assertivas (I–V)",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Leia o texto abaixo.</p>\n<div class=\"font-bold text-slate-900 text-base mt-3 mb-1\">Aula de filosofia</div>\n<p class=\"mb-2.5 leading-relaxed\">Eu só te poderia dar uma noção do nada se não tivéssemos nascido. Agora é tarde, é muito tarde, minha filha... Ah, deliciosamente tarde!</p>\n<p class=\"text-xs text-slate-500 mt-1 mb-3\">Fonte: QUINTANA, Mário. Caderno H. Porto Alegre: Globo, 1983. p. 68.</p>\n<p class=\"mb-2.5 leading-relaxed\">Considerando a estrutura sintática do texto acima e os conceitos de semântica e sintaxe, analise as assertivas a seguir.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. “Deliciosamente” é classificado como um advérbio de modo e está modificando o advérbio “tarde”.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. “Só” é classificada como uma palavra denotativa e indica exclusão e nesse contexto poderia ser substituída pelo termo “apenas”.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. “Muito” é classificado como um advérbio de intensidade e está modificando o advérbio “tarde”.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. O termo “deliciosamente” expressa um julgamento e nesse caso, o advérbio é considerado um modalizador.</div>\n<p class=\"mb-2.5 leading-relaxed\">Sobre as assertivas acima, é correto afirmar que</p>",
+      "options": {
+        "A": "todas são verdadeiras.",
+        "B": "apenas I e II são verdadeiras.",
+        "C": "apenas III e IV são verdadeiras.",
+        "D": "apenas I, II e III são verdadeiras."
+      },
+      "hint": "Verifique cada afirmação cuidadosamente: advérbio pode modificar outro advérbio ('muito tarde', 'deliciosamente tarde'); 'só' = 'apenas' é palavra denotativa de exclusão.",
+      "explanation": "Gabarito A (todas são verdadeiras). I: 'deliciosamente' (modo) modifica 'tarde'; II: 'só' (= apenas) é palavra denotativa de exclusão; III: 'muito' (intensidade) modifica 'tarde'; IV: 'deliciosamente' expressa avaliação/julgamento do enunciador, atuando como advérbio modalizador.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 24,
+      "area": "GIT",
+      "topic": "Colocação Pronominal e Pontuação",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">A vírgula é um sinal de pontuação que desempenha diversas funções na organização sintática do período, podendo indicar a separação de termos coordenados, o isolamento de elementos explicativos ou a marcação de deslocamentos dentro da oração. Entretanto, seu emprego inadequado pode provocar ambiguidade ou violar relações sintáticas fundamentais, como a ligação entre sujeito e predicado ou entre verbo e complemento. Considerando essas normas da pontuação na Língua Portuguesa, assinale a alternativa em que a vírgula está empregada corretamente.</p>",
+      "options": {
+        "A": "Os candidatos que estudaram com antecedência obtiveram, nas avaliações mais recentes, desempenho superior à média geral.",
+        "B": "Os candidatos, que estudaram com antecedência obtiveram desempenho superior à média geral nas avaliações mais recentes.",
+        "C": "Os candidatos que estudaram, com antecedência nas avaliações mais recentes, obtiveram desempenho superior à média geral.",
+        "D": "Os candidatos que estudaram com antecedência, obtiveram desempenho superior à média geral nas avaliações mais recentes."
+      },
+      "hint": "Nunca separe sujeito de verbo com uma única vírgula, nem abra vírgula sem fechá-la em orações intercaladas ou adjuntos deslocados.",
+      "explanation": "Gabarito A. O adjunto adverbial deslocado ('nas avaliações mais recentes') está corretamente isolado entre vírgulas sem quebrar a estrutura sintática. B abre vírgula e não fecha; C desloca a vírgula quebrando 'estudaram com antecedência'; D separa sujeito ('Os candidatos que estudaram com antecedência') do verbo ('obtiveram').",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 25,
+      "area": "GIT",
+      "topic": "Formação de Palavras",
+      "format": "Associação de Colunas",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Associe as colunas relacionando a palavra ao seu respectivo processo de formação.</p>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Palavras</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(1) Choro</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(2) Camelódromo</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(3) Boteco</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(4) Porquê</div>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Processo de formação</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Hibridismo.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Abreviação.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Derivação imprópria.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Derivação regressiva.</div>\n<p class=\"mb-2.5 leading-relaxed\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(1); (4); (3); (2).",
+        "B": "(2); (3); (4); (1).",
+        "C": "(4); (2); (1); (3).",
+        "D": "(3); (1); (2); (4)."
+      },
+      "hint": "Camelódromo (português/francês + grego 'dromos') = hibridismo; boteco (de botequim) = abreviação/redução; porquê (conjunção substantivada) = derivação imprópria; choro (de chorar) = regressiva.",
+      "explanation": "Gabarito B — (2); (3); (4); (1). Hibridismo: camelódromo (2); Abreviação/redução: boteco < botequim (3); Derivação imprópria (conversão): o porquê (4); Derivação regressiva (deverbal): choro < chorar (1).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 26,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Marque a opção em que todos os verbos seguem a mesma conjugação de colorir, conforme norma-padrão da Língua Portuguesa.</p>",
+      "options": {
+        "A": "abolir, ruir, urgir, falir.",
+        "B": "agir, cair, sumir, demolir.",
+        "C": "fundir, trair, ressarcir, escandir.",
+        "D": "atribuir, retorquir, escandir, florir."
+      },
+      "hint": "'Colorir' é verbo defectivo (não possui 1ª pessoa do singular do presente do indicativo nem presente do subjuntivo). Procure o grupo composto apenas por defectivos.",
+      "explanation": "Gabarito A. 'Abolir', 'ruir', 'urgir' e 'falir' são todos verbos defectivos como 'colorir' (não apresentam determinadas formas no presente do indicativo/subjuntivo). Nas demais opções há verbos regulares/completos (como agir, cair, sumir, fundir, trair, atribuir).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 27,
+      "area": "GIT",
+      "topic": "Interpretação e Variação Linguística",
+      "format": "Assinale a Incorreta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">A questão refere-se ao fragmento da crônica de João Ubaldo Ribeiro. Com mais de 50 anos de escrevinhação nas costas, descobri algumas ideias que muita gente faz da vida de um escritor. Por exemplo, tem quem ache que os escritores, notadamente entre eles mesmos, só falam difícil, uma proparoxítona para abrir, uma mesóclise para dar classe e um tetrassílabo para arrematar. “Em teu parecer, meu impertérrito amigo”, perguntaria eu ao Rubem Fonseca, durante nosso almoço periódico, “abater-se-á hoje, sobre a nossa urbe, uma formidanda intempérie?” Ao que o Zé Rubem reagiria com uma anástrofe, um mais-que-perfeito fazendo as vezes do imperfeito do subjuntivo e uma aliteração final show de bola, coisa de craque mesmo. “Augure do tempo fora eu, pressagiá-lo-ia libentissimamente”, responderia ele. “Todavia, de tal não me trato.” E assim iríamos almoço afora, discutindo elevadíssimos assuntos, em linguagem só compreensível por indivíduos especiais.</p>\n<p class=\"text-xs text-slate-500 mt-1 mb-3\">Fonte: João Ubaldo Ribeiro. Vida de escritor. O Estado de S. Paulo, 3 jul. 2011. Disponível em:</p>\n<p class=\"mb-2.5 leading-relaxed\">https://www.google.com/search?q=http://www.estadao.com.br/noticias/impresso,vida-de-escritor.htm&amp;authuser=2. Acesso em: 14 mar. 2026. Com base na leitura do fragmento apresentado, assinale a alternativa incorreta no que se refere aos recursos utilizados pelo autor para a construção do efeito de humor.</p>",
+      "options": {
+        "A": "O autor explora a variação linguística como recurso estilístico, gerando humor ao intercalar o registro coloquial e informal com uma linguagem arcaizante e de rigor gramatical extremo, visível no emprego de termos como &quot;impertérrito&quot; e &quot;abater-se-á&quot;.",
+        "B": "O autor também utiliza metalinguagem, ao mencionar termos técnicos da gramática e da estilística (como proparoxítona, mesóclise e tetrassílabo) como se fossem recursos usados para dar sofisticação à fala. O humor surge porque esses elementos da língua são tratados de forma exagerada, como símbolos de erudição.",
+        "C": "As expressões “elevadíssimos assuntos” e “linguagem só compreensível por indivíduos especiais” reforçam o tom irônico do texto ao contrastar a banalidade do tema real da conversa (a previsão do tempo) com o vocabulário empolado utilizado, satirizando a pretensão de superioridade e o elitismo intelectual de certos círculos literários.",
+        "D": "O efeito de humor é construído pelo contraste entre o uso de termos técnicos da gramática (como &quot;anástrofe&quot; e &quot;mais-que-perfeito&quot;) e a fluidez da linguagem cotidiana; no entanto, esse recurso corre o risco de tornar o texto excessivamente acadêmico, o que pode prejudicar o caráter literário e satírico da crônica ao distanciar o leitor comum que busca uma oralidade mais acessível."
+      },
+      "hint": "Procure a alternativa que contradiz o efeito real da crônica, afirmando que o humor 'prejudica o caráter literário e satírico'.",
+      "explanation": "Gabarito D (incorreta). O uso exagerado de termos gramaticais e arcaísmos ao lado de expressões coloquiais ('show de bola', 'coisa de craque') é justamente o motor do humor satírico da crônica — e NÃO um defeito acadêmico que prejudica seu caráter literário.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 28,
+      "area": "GIT",
+      "topic": "Verbos e Concordância",
+      "format": "Associação de Colunas",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Associe as colunas abaixo, preenchendo as lacunas das orações com a forma verbal correspondente da primeira coluna. Em seguida, assinale a alternativa que apresenta a sequência correta dessa associação.</p>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Formas Verbais</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(1) detém</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(2) mantêm</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(3) intervém</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(4) mantém</div>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Orações</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Piloto ________ na manobra do volante.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Eles tentam fugir, mas não conseguem: uma estranha força os ________ imóveis.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) A FAB ________ a maior esquadrilha do Brasil.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) A sintaxe de regência ocupa-se das relações de dependência que as palavras ________ na frase.</div>",
+      "options": {
+        "A": "(2); (1); (4); (3).",
+        "B": "(4); (2); (3); (1).",
+        "C": "(1); (3); (2); (4).",
+        "D": "(3); (4); (1); (2)."
+      },
+      "hint": "Derivados de 'ter' e 'vir' (deter, manter, intervir) recebem acento agudo na 3ª pessoa do singular (detém, mantém, intervém) e acento circunflexo na 3ª do plural (detêm, mantêm, intervêm).",
+      "explanation": "Gabarito D — (3); (4); (1); (2). 'Piloto [sing.] intervém (3)'; 'uma estranha força [sing.] os mantém (4)'; 'A FAB [sing.] detém (1)'; 'que as palavras [pl.] mantêm (2)'.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 29,
+      "area": "GIT",
+      "topic": "Sintaxe e Orações",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Leia as sentenças abaixo.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. “O ex-promotor tinha cerrados os olhos.” (Érico Veríssimo)</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. O ex-promotor tinha cerrado os olhos.</div>\n<p class=\"mb-2.5 leading-relaxed\">Assinale a alternativa que analisa corretamente as propriedades gramaticais e semânticas das sentenças acima.</p>",
+      "options": {
+        "A": "Na sentença I, &quot;cerrados&quot; exerce a função de adjunto adnominal do substantivo &quot;olhos&quot;, indicando uma característica intrínseca ao objeto; na sentença II, &quot;cerrado&quot; é o núcleo de um predicado verbal onde o verbo &quot;ter&quot; mantém sua transitividade plena e sentido original de posse.",
+        "B": "Ambas as sentenças apresentam construções de voz passiva sintética, diferenciando-se apenas pela concordância atrativa. Na primeira, o adjetivo concorda com o núcleo do sujeito &quot;ex-promotor&quot; de forma indireta; na segunda, o verbo &quot;ter&quot; atua como auxiliar de um tempo composto do modo subjuntivo.",
+        "C": "Na sentença I, o termo &quot;cerrados&quot; é um adjetivo com função de predicativo do objeto direto, conferindo à sentença um aspecto de estado resultante; na sentença II, ocorre uma locução verbal de tempo composto (Pretérito Mais- que-perfeito do Indicativo), em que o particípio é invariável, priorizando o aspecto perfectivo da ação.",
+        "D": "A primeira construção é um exemplo de &quot;particípio absoluto&quot;, onde a concordância em gênero e número com o objeto direto é facultativa por razões estilísticas da literatura modernista; a segunda construção é a única gramaticalmente correta segundo a norma culta para indicar ações passadas anteriores a outras também passadas."
+      },
+      "hint": "Note a concordância: em I, 'cerrados' flexiona concordando com 'os olhos' (estado resultante = predicativo do objeto); em II, 'tinha cerrado' é invariável (tempo composto).",
+      "explanation": "Gabarito C. Em I ('tinha cerrados os olhos'), 'cerrados' concorda com o objeto direto e funciona como predicativo do objeto (estado resultante). Em II ('tinha cerrado os olhos'), 'tinha cerrado' é tempo composto (pretérito mais-que-perfeito composto do indicativo) com particípio invariável.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 30,
+      "area": "GIT",
+      "topic": "Interpretação e Variação Linguística",
+      "format": "Assinale a Incorreta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Leia a tira humorística de Mort Walker.</p>\n<div class=\"my-3 bg-white border border-slate-200 rounded-xl p-2 shadow-sm\"><img src=\"user_uploaded_files/ttl=63d/tool_generated/q30_tira_recruta_zero.png\" alt=\"Tira humorística Recruta Zero de Mort Walker\" class=\"w-full max-w-2xl mx-auto rounded-lg\" /></div>\n<p class=\"text-xs text-slate-500 mt-1 mb-3\">Fonte: Mort Walker. Recruta Zero. O Estado de São Paulo, São Paulo, 1 out. 2004.</p>\n<p class=\"mb-2.5 leading-relaxed\">Após a leitura da tira humorística, assinale a alternativa incorreta quanto à adequação da linguagem à situação comunicativa, considerando os elementos que contribuem para a eficiência da comunicação entre os interlocutores.</p>",
+      "options": {
+        "A": "O falante estava indignado com a péssima qualidade da comida, mas, para evitar confusão, ele, intencionalmente, construiu a frase de modo que o cozinheiro não a entendesse mesmo. Nessa hipótese, ele teria usado a frase apenas para extravasar sua irritação.",
+        "B": "No segundo quadrinho, o falante empregou a variedade padrão da língua, escolhendo palavras que seu ouvinte não conhecia; ou seja, esse falante não &quot;ajustou&quot;, não adequou sua linguagem ao seu interlocutor. Isso impediu que o cozinheiro entendesse a pergunta.",
+        "C": "No terceiro quadrinho, o cozinheiro demonstra ter compreendido perfeitamente a pergunta feita pelo interlocutor e responde diretamente à crítica sobre a comida, explicando quem preparou o prato. Assim, não há problema de adequação linguística ou falha de comunicação entre os personagens.",
+        "D": "O falante foi incapaz de adequar a linguagem ao ouvinte; ele não percebe que, ao fazer a pergunta ao cozinheiro, deveria ter usado a variedade coloquial, popular da língua, falando de um modo mais simples. Assim, por exemplo: &quot;Quem foi o indivíduo nocivo que preparou essa massa podre e nojenta?&quot;, ou de uma forma mais simples ainda: &quot;Quem foi o maluco que fez essa porcaria?&quot;."
+      },
+      "hint": "Observe a resposta do cozinheiro no 3º quadrinho: 'Sim, obrigado! Foi a minha mãe!' — ele entendeu a crítica ou achou que era um elogio?",
+      "explanation": "Gabarito C (incorreta). Na tira, o Recruta Zero/personagem usa vocabulário rebuscado demais para criticar a comida, e o cozinheiro (Cuca) NÃO entende a crítica — acha que é um elogio e agradece citando a mãe. Portanto, houve sim falha de adequação linguística e de comunicação.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 31,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">De acordo com Tanenbaum, a técnica de gerenciamento de memória virtual que permite que o espaço de endereçamento de um programa seja maior do que a memória física disponível, dividindo o programa em blocos de tamanho fixo que são carregados sob demanda, é denominada</p>",
+      "options": {
+        "A": "segmentação pura.",
+        "B": "paginação (paging).",
+        "C": "alocação contígua.",
+        "D": "swapping de processos."
+      },
+      "hint": "A palavra-chave no enunciado é 'blocos de tamanho fixo' (páginas e quadros de página). Segmentação usa blocos de tamanho variável.",
+      "explanation": "Gabarito B. Segundo Tanenbaum (Sistemas Operacionais Modernos), a paginação (paging) divide o espaço de endereçamento virtual em blocos de tamanho fixo (páginas) mapeados para quadros físicos (page frames) sob demanda. Segmentação usa blocos de tamanho variável.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 32,
+      "area": "CE",
+      "topic": "Arquitetura de Computadores",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">No que diz respeito ao desempenho e ao projeto de processadores, especificamente sobre arquiteturas RISC (Reduced Instruction Set Computer) e CISC (Complex Instruction Set Computer), assinale a alternativa correta.</p>",
+      "options": {
+        "A": "As máquinas RISC geralmente possuem instruções de tamanho fixo, frequentemente projetadas para execução em um único ciclo de máquina.",
+        "B": "Nas máquinas CISC, as instruções são sempre simples e executadas exclusivamente em um único ciclo de clock.",
+        "C": "Em arquiteturas RISC, o número de registradores de propósito geral é reduzido, pois a maior parte das operações é realizada diretamente na memória.",
+        "D": "As máquinas RISC dependem fortemente de microprogramas complexos armazenados em memória de controle (ROM) para interpretar suas instruções."
+      },
+      "hint": "RISC = instruções simples, tamanho fixo, arquitetura load/store, muitos registradores e execução em 1 ciclo (pipeline). CISC = instruções complexas, tamanho variável, microprogramação em ROM.",
+      "explanation": "Gabarito A. Processadores RISC possuem conjunto reduzido de instruções de tamanho fixo, projetadas para execução em um único ciclo de clock via pipeline, com grande número de registradores e controle hardwired (não microprogramado em ROM como CISC).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 33,
+      "area": "CE",
+      "topic": "Arquitetura de Computadores",
+      "format": "Assertivas (I–V)",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise as afirmativas abaixo sobre a tecnologia RAID (Redundant Array of Independent Disks) e sua aplicação no desempenho e confiabilidade de sistemas de armazenamento.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. O RAID nível 0 (striping) oferece excelente desempenho de leitura e escrita, porém não provê redundância de dados.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. No RAID nível 1 (espelhamento), a capacidade total disponível para o usuário é a soma das capacidades de todos os discos do arranjo.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. O RAID nível 5 utiliza paridade distribuída entre os discos, permitindo que o sistema continue operacional mesmo após a falha de um dos discos.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. A principal desvantagem do RAID nível 10 (ou 1+0) é que ele exige que todos os discos sejam obrigatoriamente de tecnologia SSD para funcionar.</div>\n<p class=\"mb-2.5 leading-relaxed\">Estão corretas apenas as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "I e III.",
+        "C": "II e III.",
+        "D": "II e IV."
+      },
+      "hint": "No RAID 1 (espelhamento), os discos guardam cópias idênticas — logo a capacidade útil é metade (não a soma). RAID 10 funciona com HDD ou SSD.",
+      "explanation": "Gabarito B (I e III corretas). I: Verdadeira (RAID 0 faz striping sem redundância). II: Falsa (no RAID 1 com 2 discos, a capacidade útil é a de 1 disco, não a soma). III: Verdadeira (RAID 5 usa paridade distribuída e tolera falha de 1 disco). IV: Falsa (RAID 10 não exige SSDs).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 34,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Múltipla Escolha Direta",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">No contexto da gerência de memória em sistemas operacionais, considere os mecanismos utilizados para acelerar a tradução de endereços virtuais em endereços físicos e assinale a alternativa correta.</p>",
+      "options": {
+        "A": "O TLB (Translation Lookaside Buffer) funciona como uma memória cache para entradas recentemente utilizadas da tabela de páginas, e, em caso de falta de página, o sistema operacional deve buscar a página no disco.",
+        "B": "O barramento do sistema funciona como cache da tabela de páginas, enquanto as páginas ausentes são recuperadas diretamente de registradores do processador.",
+        "C": "A Unidade Lógica e Aritmética (ULA) mantém uma cópia da tabela de páginas, enquanto faltas de página são resolvidas na cache L2.",
+        "D": "A BIOS é responsável por armazenar entradas da tabela de páginas e recuperar páginas faltantes a partir do barramento local."
+      },
+      "hint": "Qual estrutura de hardware armazena em cache as traduções recentes de página virtual → quadro físico dentro da MMU?",
+      "explanation": "Gabarito A. O TLB (Translation Lookaside Buffer) é uma cache associativa rápida na MMU para entradas da tabela de páginas. Quando ocorre falta de página (page fault), o SO é acionado para carregar a página a partir do armazenamento secundário (disco).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 35,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">De acordo com Silberschatz, uma thread é a unidade básica de utilização da CPU e compartilha com outras threads pertencentes ao mesmo processo diversos recursos, entre os quais se incluem</p>",
+      "options": {
+        "A": "o contador de programa e o conjunto de registradores.",
+        "B": "o estado da pilha (stack) e o identificador do thread (TID).",
+        "C": "a seção de código, a seção de dados e os arquivos abertos.",
+        "D": "o contexto de escalonamento individual e os registros de ponto flutuante."
+      },
+      "hint": "Em Silberschatz, o que é PRIVATIVO de cada thread (PC, registradores, pilha/stack, TID) versus o que é COMPARTILHADO no processo?",
+      "explanation": "Gabarito C. Threads do mesmo processo compartilham seção de código, seção de dados (heap/variáveis globais) e recursos do SO como arquivos abertos e sinais. Cada thread possui seus próprios contador de programa (PC), registradores, pilha (stack) e TID.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 36,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Assertivas (I–V)",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise as afirmativas abaixo sobre as condições necessárias para a ocorrência de um deadlock (impasse) em um sistema, conforme a teoria de Silberschatz.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. Exclusão mútua: pelo menos um recurso deve ser mantido em modo não compartilhável.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. Posse e espera: um processo deve estar segurando pelo menos um recurso e esperando para adquirir recursos adicionais que estão detidos por outros processos.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. Preempção obrigatória: o sistema operacional deve ter o poder de retirar um recurso de um processo a qualquer momento para evitar a espera.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. Espera circular: deve existir um conjunto {𝑃0, 𝑃1, … , 𝑃𝑛} de processos em espera, tal que 𝑃0 espera por um recurso de 𝑃1, 𝑃1 por 𝑃2, e assim sucessivamente até 𝑃𝑛 esperar por um recurso de 𝑃0.</div>\n<p class=\"mb-2.5 leading-relaxed\">Estão corretas apenas as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "II e III.",
+        "C": "I, II e IV.",
+        "D": "I, III e IV."
+      },
+      "hint": "Quais são as 4 condições de Coffman (Silberschatz) para deadlock? Atenção ao item III: é 'preempção obrigatória' ou 'NÃO preempção'?",
+      "explanation": "Gabarito C (I, II e IV corretas). As 4 condições necessárias para deadlock são: Exclusão mútua (I), Posse e espera (II), NÃO preempção (o item III inverteu para 'preempção obrigatória', ficando falso) e Espera circular (IV).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 37,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Associação de Colunas",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Associe os algoritmos de escalonamento da CPU com suas respectivas características de funcionamento e desempenho.</p>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Algoritmo</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(1) FCFS (First-Come, First-Served)</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(2) SJF (Shortest-Job-First)</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(3) RR (Round Robin)</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(4) Filas Multiníveis com Feedback</div>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Característica</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Minimiza o tempo de espera médio, mas pode causar inanição (starvation) de processos longos.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Projetado para sistemas de tempo compartilhado, define um limite de tempo chamado quantum.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Simples de implementar, mas sofre do &quot;efeito comboio&quot; quando processos curtos esperam por um longo.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Permite que processos se movam entre filas, separando processos com diferentes características de surto de CPU.</div>\n<p class=\"mb-2.5 leading-relaxed\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(1); (3); (2); (4).",
+        "B": "(2); (3); (1); (4).",
+        "C": "(3); (2); (4); (1).",
+        "D": "(2); (1); (3); (4)."
+      },
+      "hint": "Associe cada assinatura clássica: SJF → menor tempo médio / starvation; RR → quantum; FCFS → efeito comboio; Filas Multiníveis com Feedback → migração entre filas.",
+      "explanation": "Gabarito B — (2); (3); (1); (4). (2) SJF minimiza o tempo de espera médio mas pode gerar starvation; (3) Round Robin usa quantum; (1) FCFS sofre do efeito comboio; (4) Filas Multiníveis com Feedback permitem mover processos entre filas.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 38,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Preenchimento de Lacunas",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Preencha as lacunas abaixo. Quando um sistema de paginação sob demanda gasta mais tempo realizando a troca de páginas (paging) do que executando instruções dos processos de fato, diz-se que o sistema está em __________. Para mitigar esse problema, o sistema operacional pode utilizar o modelo de __________, que define o conjunto de páginas que um processo está usando ativamente em um determinado momento. A sequência de palavras que preenche corretamente as lacunas é:</p>",
+      "options": {
+        "A": "inanição / segmentação",
+        "B": "deadlock / paginação pura",
+        "C": "interrupção / memória real",
+        "D": "thrashing / working-set"
+      },
+      "hint": "Qual é o termo clássico de SO para a hiperpaginação (mais tempo trocando páginas do que executando) e o conjunto de trabalho ativo do processo?",
+      "explanation": "Gabarito D (thrashing / working-set). Thrashing ocorre quando a taxa de faltas de página domina o tempo de CPU. O modelo de working-set (conjunto de trabalho), de Denning/Silberschatz, estima as páginas ativas necessárias para evitar o thrashing.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 39,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Assinale a Incorreta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">No que concerne aos algoritmos de escalonamento de braço de disco magnético para otimização de desempenho, é incorreto afirmar que:</p>",
+      "options": {
+        "A": "o algoritmo FCFS (First-Come, First-Served) atende às requisições na ordem de chegada, sendo considerado justo, embora normalmente não resulte no menor tempo médio de busca (seek time).",
+        "B": "o algoritmo SSTF (Shortest-Seek-Time-First) seleciona a requisição com o menor tempo de busca a partir da posição atual, garantindo a ausência de inanição (starvation).",
+        "C": "o algoritmo SCAN (também conhecido como algoritmo do elevador) move o braço do disco em uma direção, atendendo às requisições ao longo do caminho, e ao terminar nessa direção inverte o sentido do movimento.",
+        "D": "o algoritmo C-SCAN (Circular SCAN) percorre o disco em apenas um sentido e, ao alcançar a extremidade, retorna ao início sem atender requisições durante o retorno, proporcionando tempos de espera mais uniformes."
+      },
+      "hint": "O SSTF (Shortest-Seek-Time-First) escolhe sempre a requisição mais próxima — o que acontece com requisições em trilhas distantes se chegarem sempre novas requisições próximas?",
+      "explanation": "Gabarito B (incorreta). O SSTF é análogo ao SJF: por priorizar sempre a trilha mais próxima da cabeça de leitura, pode causar inanição (starvation) de requisições em extremidades distantes do disco — portanto NÃO garante ausência de starvation.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 40,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Asserção-Razão (PORQUE)",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Observe as assertivas abaixo e, em seguida, assinale a alternativa correta.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. A alocação indexada de arquivos resolve o problema da fragmentação externa e da declaração antecipada do tamanho máximo do arquivo, características da alocação contígua.</div>\n<div class=\"my-2 text-center font-bold tracking-widest text-xs uppercase text-sky-800 bg-sky-50 py-1 rounded\">PORQUE</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. Na alocação indexada, cada arquivo possui seu próprio bloco de índices, que é um array de endereços de blocos em disco, permitindo o acesso direto a qualquer parte do arquivo.</div>",
+      "options": {
+        "A": "As duas são verdadeiras, e a II justifica a I.",
+        "B": "As duas são verdadeiras, mas a II não justifica a I.",
+        "C": "I é verdadeira, e II é falsa.",
+        "D": "I é falsa, e II é verdadeira."
+      },
+      "hint": "Na alocação indexada, todos os ponteiros de blocos do arquivo ficam reunidos em um bloco de índice. Isso elimina a necessidade de blocos contíguos?",
+      "explanation": "Gabarito A. Ambas são verdadeiras e a II justifica a I: justamente por manter um bloco de índices com endereços de blocos espalhados no disco, a alocação indexada suporta acesso direto sem fragmentação externa e sem precisar declarar previamente o tamanho máximo do arquivo.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 41,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">A estrutura de dados na qual o elemento removido do conjunto é o que foi inserido mais recentemente, implementando uma política conhecida como LIFO (last-in, first-out), é denominada</p>",
+      "options": {
+        "A": "fila (queue).",
+        "B": "pilha (stack).",
+        "C": "lista ligada (linked list).",
+        "D": "árvore binária (binary tree)."
+      },
+      "hint": "LIFO = Last-In, First-Out (último a entrar, primeiro a sair). Pense em uma pilha de pratos.",
+      "explanation": "Gabarito B (pilha / stack). A pilha implementa política LIFO (inserção e remoção no topo). A fila (queue) implementa FIFO (First-In, First-Out).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 42,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Assertivas (I–V)",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise as afirmativas abaixo sobre as propriedades de uma Árvore Binária de Busca (BST).</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. Para qualquer nó 𝑥, se 𝑦 é um nó na subárvore esquerda de 𝑥, então a chave de 𝑦 é maior ou igual à chave de 𝑥.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. O percurso em ordem (in-order tree walk) de uma árvore binária de busca imprime as chaves em ordem crescente.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. O tempo de execução das operações básicas como inserção e busca em uma BST é proporcional à altura da árvore.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. No pior caso, a altura de uma árvore binária de busca com 𝑛 nós é Θ(n).</div>\n<p class=\"mb-2.5 leading-relaxed\">Estão corretas apenas as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "II e III.",
+        "C": "I, III e IV.",
+        "D": "II, III e IV."
+      },
+      "hint": "Releia a afirmativa I com atenção: na subárvore ESQUERDA de x, as chaves são MAIORES ou MENORES que x?",
+      "explanation": "Gabarito D (II, III e IV corretas). I é falsa porque na BST toda chave na subárvore esquerda é MENOR ou igual à chave de x (maiores ficam à direita). II (in-order imprime em ordem crescente), III (complexidade O(h)) e IV (pior caso árvore degenerada: Θ(n)) são verdadeiras (Cormen).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 43,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Verdadeiro ou Falso",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Sobre as estruturas de listas ligadas, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Em uma lista duplamente ligada, cada nó possui um objeto, uma chave e dois ponteiros: next e prev.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Para buscar um elemento com uma chave 𝑘 em uma lista ligada de 𝑛 elementos, o tempo de execução no pior caso é O(1).</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Em uma lista circular, o ponteiro next do último elemento aponta para o primeiro elemento da lista.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) A inserção de um novo elemento no início de uma lista ligada com sentinela consome tempo constante O(1).</div>",
+      "options": {
+        "A": "(V); (F); (V); (V).",
+        "B": "(V); (V); (F); (F).",
+        "C": "(F); (F); (V); (V).",
+        "D": "(V); (F); (F); (V)."
+      },
+      "hint": "Em uma lista ligada, não há acesso aleatório por índice: buscar uma chave k no pior caso exige percorrer todos os n nós → O(n), não O(1).",
+      "explanation": "Gabarito A — (V); (F); (V); (V). 1ª V (nó com next e prev); 2ª F (busca linear no pior caso é O(n), não O(1)); 3ª V (em lista circular o último aponta para o primeiro); 4ª V (inserção no início com sentinela altera ponteiros em O(1)).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 44,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Associação de Colunas",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Associe as estruturas de dados às suas respectivas operações de remoção ou características de acesso.</p>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Estrutura</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(1) Fila</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(2) Pilha</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(3) Tabela Hash</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(4) Árvore</div>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Característica / Operação</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Operação DEQUEUE remove o elemento que está no conjunto há mais tempo.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) O acesso aos elementos é feito através de uma chave e uma função de espelhamento.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Operação POP remove o elemento do topo da estrutura.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Estrutura hierárquica onde cada nó possui no máximo dois filhos (se for binária).</div>\n<p class=\"mb-2.5 leading-relaxed\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(2); (3); (1); (4).",
+        "B": "(1); (2); (4); (3).",
+        "C": "(1); (3); (2); (4).",
+        "D": "(4); (3); (2); (1)."
+      },
+      "hint": "DEQUEUE pertence à Fila; função de espalhamento (hash) à Tabela Hash; POP à Pilha; hierárquica com até 2 filhos à Árvore.",
+      "explanation": "Gabarito C — (1); (3); (2); (4). (1) Fila usa DEQUEUE; (3) Tabela Hash usa chave + função de espalhamento (a prova grafou 'espelhamento'); (2) Pilha usa POP; (4) Árvore é hierárquica.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 45,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Assinale a Incorreta",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">No contexto das estruturas de dados pilhas, filas e listas, é incorreto afirmar que:</p>",
+      "options": {
+        "A": "a pilha segue o princípio LIFO (Last In, First Out), em que o último elemento inserido é o primeiro a ser removido.",
+        "B": "a fila segue o princípio FIFO (First In, First Out), em que o primeiro elemento inserido é o primeiro a ser removido.",
+        "C": "em uma lista encadeada simples, cada elemento normalmente armazena um valor e uma referência para o próximo elemento da lista.",
+        "D": "em uma fila, as operações de inserção e remoção ocorrem sempre no mesmo extremo da estrutura, caracterizando o comportamento semelhante ao de uma pilha."
+      },
+      "hint": "Em uma FILA, inserção ocorre no fim (tail/rear) e remoção ocorre no início (head/front) — extremos OPOSTOS, não no mesmo extremo!",
+      "explanation": "Gabarito D (incorreta). Em uma fila (FIFO), inserções (enqueue) ocorrem na cauda e remoções (dequeue) ocorrem na cabeça — extremos distintos. Inserção e remoção no mesmo extremo caracterizam a pilha (LIFO).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 46,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Preenchimento de Lacunas",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Preencha as lacunas abaixo. Ao implementar uma fila utilizando um arranjo, utilizamos dois atributos: head (cabeça) e tail (cauda). Quando um elemento é inserido através da operação __________, ele é colocado na posição tail. Se tentarmos inserir um elemento em uma fila cheia, ocorre um erro conhecido como __________. A sequência de palavras que preenche corretamente as lacunas é:</p>",
+      "options": {
+        "A": "PUSH / underflow",
+        "B": "ENQUEUE / overflow",
+        "C": "POP / overflow",
+        "D": "DEQUEUE / underflow"
+      },
+      "hint": "Na terminologia de Cormen para filas: qual é a operação de inserção e qual o erro ao tentar inserir em uma estrutura cheia?",
+      "explanation": "Gabarito B (ENQUEUE / overflow). ENQUEUE insere um elemento na posição tail da fila; tentar inserir em uma fila cheia causa overflow (transbordamento). Tentar remover de uma estrutura vazia causa underflow.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 47,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Asserção-Razão (PORQUE)",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Observe as assertivas abaixo e, em seguida, assinale a alternativa correta.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. Uma árvore rubro-negra com 𝑛 nós internos tem altura no máximo 2 𝑙𝑔 (𝑛 + 1) .</div>\n<div class=\"my-2 text-center font-bold tracking-widest text-xs uppercase text-sky-800 bg-sky-50 py-1 rounded\">PORQUE</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. As propriedades das árvores rubro-negras garantem que nenhum caminho da raiz até uma folha seja mais do que duas vezes mais longo que qualquer outro caminho, mantendo a árvore aproximadamente balanceada.</div>",
+      "options": {
+        "A": "As duas são verdadeiras, e a II justifica a I.",
+        "B": "As duas são verdadeiras, mas a II não justifica a I.",
+        "C": "I é verdadeira, e II é falsa.",
+        "D": "I é falsa, e II é verdadeira."
+      },
+      "hint": "Em Cormen (Cap. 13 - Árvores Rubro-Negras), o lema clássico limita a altura a 2 lg(n+1) exatamente por causa da propriedade da altura negra.",
+      "explanation": "Gabarito A. Ambas são verdadeiras e II justifica I. As propriedades de coloração das árvores rubro-negras impedem que qualquer caminho da raiz à folha tenha mais que o dobro do comprimento de outro, assegurando altura h ≤ 2 lg(n + 1) e operações em O(lg n).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 48,
+      "area": "CE",
+      "topic": "Programação Java e POO",
+      "format": "Múltipla Escolha Direta",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">O conceito que permite referenciar objetos de subclasses como se fossem objetos de sua superclasse, possibilitando que o programa determine em tempo de execução qual método chamar com base no tipo do objeto, é denominado</p>",
+      "options": {
+        "A": "encapsulamento.",
+        "B": "sobrecarga de métodos.",
+        "C": "polimorfismo.",
+        "D": "herança simples."
+      },
+      "hint": "Vinculação dinâmica (dynamic binding) em tempo de execução ao referenciar uma subclasse pelo tipo da superclasse é a definição clássica de qual pilar da POO?",
+      "explanation": "Gabarito C (polimorfismo). O polimorfismo permite tratar objetos de subclasses por meio de referências da superclasse, resolvendo em tempo de execução (despacho dinâmico) qual implementação sobrescrita do método invocar.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 49,
+      "area": "CE",
+      "topic": "Programação Java e POO",
+      "format": "Assinale a Incorreta",
+      "answer": "#",
+      "status": "annulled",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">No que concerne ao tratamento de exceções em Java, é incorreto afirmar que:</p>",
+      "options": {
+        "A": "o bloco finally é executado independentemente de ter ocorrido ou não uma exceção no bloco try.",
+        "B": "uma exceção do tipo Checked (verificada) deve ser obrigatoriamente capturada ou declarada na cláusula throws do método.",
+        "C": "a classe Throwable é a superclasse direta de todas as exceções e erros em Java.",
+        "D": "um bloco try pode ser seguido por múltiplos blocos catch, desde que a exceção mais genérica (como Exception) seja colocada no primeiro bloco."
+      },
+      "hint": "QUESTÃO ANULADA OFICIALMENTE (#). Mesmo assim, analise: em Java, colocar Exception no primeiro catch causa erro de compilação (unreachable catch), e Throwable é superclasse direta de Exception e Error.",
+      "explanation": "Questão ANULADA oficialmente no Gabarito Definitivo Ajustado (# — ponto atribuído a todos os candidatos). Tecnicamente, a banca pretendia cobrar a letra D como incorreta (em Java, exceções mais específicas devem vir ANTES das mais genéricas como Exception, sob pena de erro de compilação). Contudo, a letra C também é imprecisa ao dizer que Throwable é superclasse 'direta' de todas as exceções e erros (ela é superclasse direta de Exception e Error, e indireta das subclasses) e a letra A ignora casos extremos como System.exit().",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 50,
+      "area": "CE",
+      "topic": "Programação Java e POO",
+      "format": "Preenchimento de Lacunas",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Preencha as lacunas abaixo. Em Java, os objetos da classe String são considerados __________, o que significa que seu conteúdo não pode ser alterado após a criação. Para situações em que é necessária a manipulação intensiva de sequências de caracteres com alterações frequentes de conteúdo, a classe __________ é mais eficiente por permitir modificações in-place. A sequência de palavras que preenche corretamente as lacunas é:</p>",
+      "options": {
+        "A": "dinâmicos / ArrayList",
+        "B": "imutáveis / StringBuilder",
+        "C": "estáticos / Scanner",
+        "D": "constantes / Character"
+      },
+      "hint": "Objetos String em Java não podem ser modificados após criados. Qual classe mutável (não sincronizada, mais rápida) substitui concatenações repetidas?",
+      "explanation": "Gabarito B (imutáveis / StringBuilder). Em Java, objetos String são imutáveis (cada concatenação cria novo objeto). Para manipulações intensivas in-place, utiliza-se StringBuilder (ou StringBuffer quando se exige thread-safety).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 51,
+      "area": "CE",
+      "topic": "Programação Java e POO",
+      "format": "Associação de Colunas",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Associe as palavras-chave de controle de fluxo em Java com suas respectivas funções dentro da linguagem.</p>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Palavra-chave</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(1) Break</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(2) Continue</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(3) Switch</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(4) Default</div>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Função</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Salta as instruções restantes no corpo da iteração atual e inicia a próxima iteração do laço.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Utilizada para sair imediatamente de uma estrutura de repetição ou de um bloco switch.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Estrutura de seleção múltipla que testa o valor de uma variável em relação a constantes.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Caso opcional em uma estrutura de seleção múltipla executado se nenhum outro caso coincidir.</div>\n<p class=\"mb-2.5 leading-relaxed\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(2); (1); (3); (4).",
+        "B": "(1); (2); (4); (3).",
+        "C": "(2); (3); (1); (4).",
+        "D": "(4); (1); (3); (2)."
+      },
+      "hint": "Continue pula para a próxima iteração; Break sai imediatamente do laço/switch; Switch seleciona entre constantes; Default é o caso de fallback.",
+      "explanation": "Gabarito A — (2); (1); (3); (4). (2) Continue salta para a próxima iteração; (1) Break encerra o laço ou switch; (3) Switch faz seleção múltipla; (4) Default é o ramo opcional quando nenhum case coincide.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 52,
+      "area": "CE",
+      "topic": "Programação Java e POO",
+      "format": "Assertivas (I–V)",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise as afirmativas abaixo sobre a programação concorrente em Java, segundo a obra de Deitel.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. A interface Runnable exige a implementação do método run(), mas não fornece o método start().</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. Para iniciar a execução de um thread criado a partir da classe Thread, deve-se chamar o método run() diretamente no código principal.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. O estado de um thread que está aguardando o processador para ser executado é chamado de RUNNABLE.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. O método sleep() da classe Thread é utilizado para encerrar permanentemente a execução de um thread de baixa prioridade.</div>\n<p class=\"mb-2.5 leading-relaxed\">Estão corretas apenas as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "I e III.",
+        "C": "II e IV.",
+        "D": "III e IV."
+      },
+      "hint": "Cuidado com II e IV: para iniciar uma nova thread chama-se start() (não run() diretamente), e sleep() apenas pausa temporariamente (não encerra permanentemente).",
+      "explanation": "Gabarito B (I e III corretas). I: Verdadeira (Runnable define apenas run()). II: Falsa (chamar run() executa na thread atual; para criar nova thread usa-se start()). III: Verdadeira (segundo Deitel/JVM, uma thread pronta/executando está no estado RUNNABLE). IV: Falsa (sleep() coloca a thread em TIMED_WAITING temporariamente).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 53,
+      "area": "CE",
+      "topic": "Programação Java e POO",
+      "format": "Asserção-Razão (PORQUE)",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Observe as assertivas abaixo e, em seguida, assinale a alternativa correta.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. Em Java, uma classe que implementa uma interface deve fornecer implementações concretas para todos os métodos declarados nessa interface (a menos que a classe seja abstrata).</div>\n<div class=\"my-2 text-center font-bold tracking-widest text-xs uppercase text-sky-800 bg-sky-50 py-1 rounded\">PORQUE</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. As interfaces em Java permitem que uma classe herde o comportamento e o estado de múltiplas superclasses, contornando a ausência de herança múltipla de classes.</div>",
+      "options": {
+        "A": "As duas são verdadeiras, e a II justifica a I.",
+        "B": "As duas são verdadeiras, mas a II não justifica a I.",
+        "C": "I é verdadeira, e II é falsa.",
+        "D": "I é falsa, e II é verdadeira."
+      },
+      "hint": "Em Java, interfaces permitem herdar ESTADO (atributos de instância) de múltiplas superclasses? Lembre-se: atributos em interfaces são public static final (constantes).",
+      "explanation": "Gabarito C (I é verdadeira, e II é falsa). Uma classe concreta que implementa uma interface precisa implementar seus métodos abstratos (I verdadeira). Porém, II é falsa porque interfaces em Java NÃO permitem herdar estado (variáveis de instância) de múltiplas superclasses — elas definem contratos/comportamentos (e constantes estáticas).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 54,
+      "area": "CE",
+      "topic": "Programação Java e POO",
+      "format": "Verdadeiro ou Falso",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Sobre o acesso a dados e arquivos em Java através de JDBC e I/O, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     )  A interface ResultSet é utilizada para percorrer os dados retornados por uma consulta SQL no banco de dados.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     )  O objeto PreparedStatement é preferível ao Statement simples, pois ajuda a prevenir ataques de Injeção de SQL (SQL Injection).</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     )  Em Java, um fluxo de entrada (InputStream) é utilizado exclusivamente para escrever dados em arquivos de texto formatados.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     )  A classe File é utilizada para abrir o conteúdo de um arquivo para leitura automática sem a necessidade de outras classes de fluxo.</div>",
+      "options": {
+        "A": "(F); (F); (V); (V).",
+        "B": "(F); (V); (F); (V).",
+        "C": "(V); (F); (V); (F).",
+        "D": "(V); (V); (F); (F)."
+      },
+      "hint": "InputStream serve para LEITURA de bytes (não escrita de texto formatado), e a classe File representa metadados/caminho do arquivo (não lê o conteúdo sozinha).",
+      "explanation": "Gabarito D — (V); (V); (F); (F). 1ª V (ResultSet percorre resultados de consultas SQL); 2ª V (PreparedStatement parametriza consultas e mitiga SQL Injection); 3ª F (InputStream é fluxo de entrada/leitura de bytes, não escrita); 4ª F (File representa caminho/metadados e exige fluxos como FileInputStream/BufferedReader para leitura).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 55,
+      "area": "CE",
+      "topic": "Linguagem C (Fora do Edital / Anulada)",
+      "format": "Múltipla Escolha Direta",
+      "answer": "#",
+      "status": "annulled",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">No contexto da programação em linguagem C, considere o uso de alocação dinâmica de memória por meio de funções da biblioteca padrão, assinale a alternativa correta.</p>",
+      "options": {
+        "A": "A função malloc aloca um bloco de memória e inicializa automaticamente todos os seus bytes com valor zero.",
+        "B": "A função calloc aloca memória para múltiplos elementos e inicializa todos os bytes alocados com valor zero.",
+        "C": "A função free deve ser utilizada apenas para liberar memória alocada na pilha (stack).",
+        "D": "A função realloc pode ser utilizada apenas para reduzir o tamanho de um bloco de memória previamente alocado."
+      },
+      "hint": "QUESTÃO ANULADA OFICIALMENTE (#) por recurso — Linguagem C não constava no conteúdo programático de ANS. Tecnicamente, lembre da diferença entre malloc (lixo de memória) e calloc (zera os bytes).",
+      "explanation": "Questão ANULADA oficialmente no Gabarito Definitivo Ajustado (# — ponto atribuído a todos os candidatos), pois a Linguagem C não integrava o edital de ANS (focado em Java). Para fins de estudo técnico: a alternativa correta em C seria B (calloc aloca memória para múltiplos elementos e inicializa todos os bytes com zero; malloc não inicializa; free libera memória do heap, não da stack; realloc pode aumentar ou reduzir o bloco).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 56,
+      "area": "CE",
+      "topic": "Estruturas de Dados e Algoritmos",
+      "format": "Assertivas (I–V)",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise as afirmativas abaixo sobre os métodos de caminhamento em árvores binárias.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. No caminhamento prefixado (ou pré-ordem), a raiz de cada subárvore é visitada antes de seus filhos esquerdo e direito.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. O caminhamento central (ou ordem simétrica) em uma árvore binária de pesquisa resulta na visita dos nós em ordem crescente de suas chaves.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. No caminhamento pós-fixado (ou pós-ordem), os filhos a esquerda e direita são visitados somente após a visita da raiz.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. O caminhamento em largura utiliza uma estrutura de pilha para garantir que os nós de um mesmo nível sejam visitados sequencialmente.</div>\n<p class=\"mb-2.5 leading-relaxed\">Estão corretas apenas as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "II e III.",
+        "C": "III e IV.",
+        "D": "I, III e IV."
+      },
+      "hint": "Em pós-ordem (III), a raiz é visitada por ÚLTIMO (não antes dos filhos). E busca em largura (IV) usa FILA (queue), não pilha!",
+      "explanation": "Gabarito A (I e II corretas). I: Verdadeira (pré-ordem = Raiz → Esq → Dir). II: Verdadeira (em-ordem/central na BST visita chaves em ordem crescente). III: Falsa (pós-ordem visita filhos antes da raiz). IV: Falsa (caminhamento em largura/BFS usa FILA, não pilha).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 57,
+      "area": "CE",
+      "topic": "Sistemas Operacionais",
+      "format": "Associação de Colunas",
+      "answer": "D",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Relacione os conceitos de multithreading às suas respectivas descrições.</p>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Conceito</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(1) Thread</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(2) Mutex</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(3) Deadlock</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(4) Race Condition</div>\n<div class=\"font-semibold text-xs uppercase tracking-wider text-sky-800 mt-3 mb-1\">Descrição</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Situação em que duas ou mais threads acessam e modificam dados compartilhados simultaneamente, podendo gerar resultados imprevisíveis.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Unidade de execução leve dentro de um processo, capaz de executar tarefas concorrentemente com outras unidades de execução.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Mecanismo de sincronização utilizado para garantir que apenas uma thread acesse uma seção crítica por vez.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) Situação em que duas ou mais threads ficam bloqueadas indefinidamente esperando por recursos que estão sendo mantidos umas pelas outras.</div>\n<p class=\"mb-2.5 leading-relaxed\">A sequência correta dessa associação é:</p>",
+      "options": {
+        "A": "(1); (2); (4); (3).",
+        "B": "(2); (1); (3); (4).",
+        "C": "(2); (3); (1); (4).",
+        "D": "(4); (1); (2); (3)."
+      },
+      "hint": "Race condition = acesso concorrente descontrolado a dado compartilhado; Thread = unidade leve de execução; Mutex = exclusão mútua em seção crítica; Deadlock = bloqueio mútuo indefinido.",
+      "explanation": "Gabarito D — (4); (1); (2); (3). (4) Race Condition; (1) Thread; (2) Mutex; (3) Deadlock.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 58,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Múltipla Escolha Direta",
+      "answer": "B",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">De acordo com Sommerville, no método ágil Scrum, as iterações de desenvolvimento são unidades de tempo fixas (geralmente de 2 a 4 semanas) chamadas de</p>",
+      "options": {
+        "A": "backlogs.",
+        "B": "sprints.",
+        "C": "scrum meetings.",
+        "D": "user stories."
+      },
+      "hint": "No Scrum (Sommerville), como se chamam os ciclos iterativos de duração fixa (time-boxed) de 2 a 4 semanas?",
+      "explanation": "Gabarito B (sprints). Segundo Sommerville (Engenharia de Software), sprints são as iterações de tempo fixo (tipicamente 2 a 4 semanas) no Scrum. Backlog é a lista priorizada de requisitos/tarefas; user stories são descrições curtas de funcionalidades.",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 59,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Assertivas (I–V)",
+      "answer": "A",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Analise as afirmativas abaixo sobre os diagramas da UML (Unified Modeling Language) utilizados na modelagem de sistemas, segundo Sommerville.</p>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">I. O Diagrama de Casos de Uso descreve as interações entre um sistema e seu ambiente (atores humanos ou outros sistemas).</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">II. O Diagrama de Sequência é um modelo dinâmico que mostra a série de interações entre objetos durante a execução de um caso de uso.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">III. O Diagrama de Classes é um modelo dinâmico que descreve o comportamento temporal e a ordem das mensagens enviadas entre os objetos do sistema.</div>\n<div class=\"pl-3 border-l-2 border-slate-200 my-1.5 text-slate-800\">IV. O Diagrama de Atividades é utilizado exclusivamente para modelar a arquitetura física de implantação dos componentes de hardware.</div>\n<p class=\"mb-2.5 leading-relaxed\">Estão corretas apenas as afirmativas</p>",
+      "options": {
+        "A": "I e II.",
+        "B": "I e III.",
+        "C": "II e IV.",
+        "D": "III e IV."
+      },
+      "hint": "Diagrama de Classes é um modelo ESTÁTICO (estrutural), não dinâmico; e Diagrama de Atividades modela fluxos de trabalho/processos (hardware físico é Diagrama de Implantação/Deployment).",
+      "explanation": "Gabarito A (I e II corretas). I: Verdadeira (Casos de Uso mostram interações entre atores e sistema). II: Verdadeira (Sequência é diagrama comportamental/dinâmico de interações temporais). III: Falsa (Classes é diagrama estrutural/estático). IV: Falsa (Atividades modela fluxo de controle/processos; implantação física é Deployment Diagram).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    },
+    {
+      "id": 60,
+      "area": "CE",
+      "topic": "Engenharia de Software e UML",
+      "format": "Verdadeiro ou Falso",
+      "answer": "C",
+      "status": "normal",
+      "stemHtml": "<p class=\"mb-2.5 leading-relaxed\">Sobre os processos de verificação, validação e testes de software descritos por Sommerville, informe verdadeiro (V) ou falso (F) para as assertivas abaixo e, em seguida, marque a opção que apresenta a sequência correta.</p>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) A validação tem como objetivo demonstrar que o sistema está em conformidade com sua especificação (o sistema foi construído corretamente?).</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) O Teste de Unidade foca no teste de componentes individuais, como funções ou métodos de classes, de forma isolada.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) O Teste de Aceitação é uma fase de teste de sistema na qual os usuários finais testam o software para decidir se ele está pronto para implantação.</div>\n<div class=\"pl-3 py-0.5 text-slate-800 font-normal\">(     ) O Teste de Regressão consiste em executar novamente testes anteriores para garantir que mudanças recentes no código não introduziram novos defeitos.</div>",
+      "options": {
+        "A": "(V); (V); (F); (V).",
+        "B": "(F); (F); (V); (V).",
+        "C": "(F); (V); (V); (V).",
+        "D": "(V); (F); (F); (F)."
+      },
+      "hint": "Atenção clássica de Sommerville (Boehm): Verificação = 'construímos o produto corretamente?' (especificação); Validação = 'construímos o produto CERTO?' (necessidades do cliente).",
+      "explanation": "Gabarito C — (F); (V); (V); (V). 1ª Falsa: a definição descrita ('conformidade com a especificação / construído corretamente') é de VERIFICAÇÃO, e não de validação (que verifica se atende às necessidades reais do cliente). 2ª, 3ª e 4ª são verdadeiras (Testes de Unidade, Aceitação e Regressão).",
+      "examYear": 2027,
+      "examId": "EAOAP_2027_ANS_A"
+    }
+  ]
+}

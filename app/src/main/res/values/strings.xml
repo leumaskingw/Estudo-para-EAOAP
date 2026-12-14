@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Mentor EAOAP</string>
+    <string name="app_subtitle">EAOAP 2027 · ANS (Versão A)</string>
+    <string name="nav_practice">Praticar</string>
+    <string name="nav_analytics">Diagnóstico</string>
+    <string name="nav_notebook">Erros</string>
+    <string name="nav_essay">Redação</string>
+    <string name="action_backup">Backup JSON</string>
+    <string name="action_reset">Zerar progresso</string>
+    <string name="action_toggle_theme">Alternar modo escuro</string>
+    <string name="q30_strip_desc">Tira em quadrinhos Recruta Zero de Mort Walker da questão 30</string>
+    <string name="q41_der_desc">Diagrama de Entidades e Relacionamentos de Navathe (2018) da questão 41</string>
+    <string name="essay_banner_desc">Ilustração institucional de aeronave sobre floresta brasileira para a proposta de redação</string>
+</resources>
